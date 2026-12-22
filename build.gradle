@@ -1,0 +1,59 @@
+plugins {
+    id 'java'
+    id 'war'
+    id 'org.springframework.boot' version '3.3.3'
+    id 'io.spring.dependency-management' version '1.1.6'
+}
+
+group = 'pl.diabetes.calculator'
+version = '0.0.1-SNAPSHOT'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+configurations {
+    compileOnly {
+        extendsFrom annotationProcessor
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'org.apache.commons:commons-lang3:3.18.0'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa:3.3.3'
+    implementation 'org.springframework.boot:spring-boot-starter-web:3.3.3'
+    implementation 'org.springframework.boot:spring-boot-starter-security:3.3.3'
+    implementation 'org.springframework.boot:spring-boot-starter-mail:3.3.3'
+    implementation 'org.json:json:20240303'
+    implementation 'com.anthropic:anthropic-java:3.16.0'
+    // food search (docs §8.4): a Lucene 9 index (10 needs Java 21) of the base forms from the Polish Morfologik dictionary
+    implementation 'org.apache.lucene:lucene-core:9.12.0'
+    implementation 'org.apache.lucene:lucene-analysis-common:9.12.0'
+    implementation 'org.carrot2:morfologik-polish:2.1.9'
+    runtimeOnly 'org.postgresql:postgresql:42.7.3'
+    compileOnly 'org.projectlombok:lombok:1.18.34'
+    annotationProcessor 'org.projectlombok:lombok:1.18.34'
+    providedRuntime 'org.springframework.boot:spring-boot-starter-tomcat:3.3.3'
+    testImplementation 'org.springframework.boot:spring-boot-starter-test:3.3.3'
+    testImplementation 'com.squareup.okhttp3:mockwebserver:4.12.0'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.10.3'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}
+war {
+    metaInf { from 'src/main/resources/META-INF/context.xml' }
+    manifest {
+        attributes(
+                'Spring-Profile': 'prod'
+        )
+    }
+}

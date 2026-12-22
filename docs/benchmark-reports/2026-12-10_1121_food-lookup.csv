@@ -1,0 +1,1201 @@
+food,unit,portion,true_carbs,true_kcal,repeat,model,known,carbs,kcal,portion_grams,flag,failure,millis
+"pierniczek lukrowany",g,100,78.0,352.0,1,"Haiku",true,74.0,383.0,100.0,YELLOW,"",2773
+"pierniczek lukrowany",g,100,78.0,352.0,1,"G3.6 Flash",true,76.5,378.0,100.0,YELLOW,"",1500
+"pierniczek lukrowany",g,100,78.0,352.0,1,"G3.5 Lite",true,72.5,385.0,100.0,GREEN,"",819
+"pierniczek lukrowany",g,100,78.0,352.0,1,"G3.1 Lite",true,78.0,395.0,100.0,YELLOW,"",1806
+"pierniczek lukrowany",g,100,78.0,352.0,1,"Sonnet",true,77.0,370.0,100.0,YELLOW,"",2765
+"pierniczek lukrowany",g,100,78.0,352.0,1,"G3.7 Flash",true,73.5,352.0,100.0,GREEN,"",2454
+"pierniczek lukrowany",g,100,78.0,352.0,2,"Haiku",true,76.0,378.0,100.0,YELLOW,"",1598
+"pierniczek lukrowany",g,100,78.0,352.0,2,"G3.6 Flash",true,76.0,376.0,100.0,YELLOW,"",1378
+"pierniczek lukrowany",g,100,78.0,352.0,2,"G3.5 Lite",true,72.5,376.0,100.0,YELLOW,"",632
+"pierniczek lukrowany",g,100,78.0,352.0,2,"G3.1 Lite",true,76.5,385.0,100.0,YELLOW,"",3670
+"pierniczek lukrowany",g,100,78.0,352.0,2,"Sonnet",true,77.0,370.0,100.0,YELLOW,"",1668
+"pierniczek lukrowany",g,100,78.0,352.0,2,"G3.7 Flash",true,74.5,353.0,100.0,GREEN,"",2774
+"ser żółty",g,100,0.0,380.0,1,"Haiku",true,0.0,350.0,100.0,GREEN,"",2489
+"ser żółty",g,100,0.0,380.0,1,"G3.6 Flash",true,0.1,347.0,100.0,GREEN,"",1221
+"ser żółty",g,100,0.0,380.0,1,"G3.5 Lite",true,1.4,336.0,100.0,GREEN,"",872
+"ser żółty",g,100,0.0,380.0,1,"G3.1 Lite",true,1.5,350.0,100.0,GREEN,"",3347
+"ser żółty",g,100,0.0,380.0,1,"Sonnet",true,0.5,350.0,100.0,GREEN,"",1581
+"ser żółty",g,100,0.0,380.0,1,"G3.7 Flash",true,0.1,347.0,100.0,GREEN,"",1909
+"ser żółty",g,100,0.0,380.0,2,"Haiku",true,0.0,375.0,100.0,GREEN,"",1199
+"ser żółty",g,100,0.0,380.0,2,"G3.6 Flash",true,0.1,347.0,100.0,GREEN,"",1342
+"ser żółty",g,100,0.0,380.0,2,"G3.5 Lite",true,1.4,343.6,100.0,GREEN,"",513
+"ser żółty",g,100,0.0,380.0,2,"G3.1 Lite",true,1.5,355.0,100.0,GREEN,"",1080
+"ser żółty",g,100,0.0,380.0,2,"Sonnet",true,0.5,349.0,100.0,YELLOW,"",998
+"ser żółty",g,100,0.0,380.0,2,"G3.7 Flash",true,0.1,347.0,100.0,GREEN,"",2087
+"kopytka",g,100,26.0,125.0,1,"Haiku",true,24.0,126.0,100.0,YELLOW,"",1819
+"kopytka",g,100,26.0,125.0,1,"G3.6 Flash",true,29.1,142.0,100.0,GREEN,"",1080
+"kopytka",g,100,26.0,125.0,1,"G3.5 Lite",true,28.5,150.0,100.0,GREEN,"",617
+"kopytka",g,100,26.0,125.0,1,"G3.1 Lite",false,,,,,"brak odpowiedzi (przekroczono czas)",12005
+"kopytka",g,100,26.0,125.0,1,"Sonnet",true,31.0,150.0,100.0,YELLOW,"",1388
+"kopytka",g,100,26.0,125.0,1,"G3.7 Flash",true,31.0,152.0,100.0,GREEN,"",1606
+"kopytka",g,100,26.0,125.0,2,"Haiku",true,30.0,150.0,100.0,YELLOW,"",964
+"kopytka",g,100,26.0,125.0,2,"G3.6 Flash",true,32.5,163.0,100.0,GREEN,"",1239
+"kopytka",g,100,26.0,125.0,2,"G3.5 Lite",true,28.5,145.0,100.0,GREEN,"",664
+"kopytka",g,100,26.0,125.0,2,"G3.1 Lite",true,26.5,135.0,100.0,GREEN,"",2663
+"kopytka",g,100,26.0,125.0,2,"Sonnet",true,33.0,158.0,100.0,YELLOW,"",1247
+"kopytka",g,100,26.0,125.0,2,"G3.7 Flash",true,32.5,156.0,100.0,GREEN,"",1875
+"jajecznica",g,100,1.0,245.0,1,"Haiku",true,1.0,165.0,100.0,YELLOW,"",950
+"jajecznica",g,100,1.0,245.0,1,"G3.6 Flash",true,0.6,134.0,100.0,YELLOW,"",1102
+"jajecznica",g,100,1.0,245.0,1,"G3.5 Lite",true,0.8,147.0,100.0,GREEN,"",765
+"jajecznica",g,100,1.0,245.0,1,"G3.1 Lite",true,1.5,170.0,100.0,GREEN,"",1577
+"jajecznica",g,100,1.0,245.0,1,"Sonnet",true,1.5,176.0,100.0,YELLOW,"",1397
+"jajecznica",g,100,1.0,245.0,1,"G3.7 Flash",true,0.8,149.0,100.0,YELLOW,"",1550
+"jajecznica",g,100,1.0,245.0,2,"Haiku",true,1.0,160.0,100.0,YELLOW,"",939
+"jajecznica",g,100,1.0,245.0,2,"G3.6 Flash",true,0.7,146.0,100.0,YELLOW,"",1283
+"jajecznica",g,100,1.0,245.0,2,"G3.5 Lite",true,1.2,160.0,100.0,GREEN,"",580
+"jajecznica",g,100,1.0,245.0,2,"G3.1 Lite",true,1.5,140.0,100.0,YELLOW,"",2362
+"jajecznica",g,100,1.0,245.0,2,"Sonnet",true,1.5,173.0,100.0,YELLOW,"",930
+"jajecznica",g,100,1.0,245.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12003
+"drożdżówka z serem",g,100,48.0,292.0,1,"Haiku",true,38.0,301.0,100.0,YELLOW,"",1775
+"drożdżówka z serem",g,100,48.0,292.0,1,"G3.6 Flash",true,48.0,281.0,100.0,YELLOW,"",1363
+"drożdżówka z serem",g,100,48.0,292.0,1,"G3.5 Lite",true,51.0,320.0,100.0,GREEN,"",632
+"drożdżówka z serem",g,100,48.0,292.0,1,"G3.1 Lite",true,48.5,296.0,100.0,YELLOW,"",2605
+"drożdżówka z serem",g,100,48.0,292.0,1,"Sonnet",true,38.0,265.0,100.0,YELLOW,"",1579
+"drożdżówka z serem",g,100,48.0,292.0,1,"G3.7 Flash",true,50.2,303.0,100.0,GREEN,"",2097
+"drożdżówka z serem",g,100,48.0,292.0,2,"Haiku",true,38.0,283.0,100.0,YELLOW,"",1038
+"drożdżówka z serem",g,100,48.0,292.0,2,"G3.6 Flash",true,48.0,294.0,100.0,YELLOW,"",1369
+"drożdżówka z serem",g,100,48.0,292.0,2,"G3.5 Lite",true,51.0,320.0,100.0,GREEN,"",681
+"drożdżówka z serem",g,100,48.0,292.0,2,"G3.1 Lite",true,48.5,305.0,100.0,YELLOW,"",1329
+"drożdżówka z serem",g,100,48.0,292.0,2,"Sonnet",true,39.0,275.0,100.0,YELLOW,"",973
+"drożdżówka z serem",g,100,48.0,292.0,2,"G3.7 Flash",true,51.5,302.0,100.0,GREEN,"",2420
+"knoppers",g,100,52.0,546.0,1,"Haiku",true,54.0,510.0,100.0,YELLOW,"",1813
+"knoppers",g,100,52.0,546.0,1,"G3.6 Flash",true,52.3,547.0,100.0,GREEN,"",1171
+"knoppers",g,100,52.0,546.0,1,"G3.5 Lite",true,51.5,528.0,100.0,GREEN,"",731
+"knoppers",g,100,52.0,546.0,1,"G3.1 Lite",true,51.5,542.0,100.0,GREEN,"",1109
+"knoppers",g,100,52.0,546.0,1,"Sonnet",true,53.0,545.0,100.0,GREEN,"",964
+"knoppers",g,100,52.0,546.0,1,"G3.7 Flash",true,52.0,551.0,100.0,GREEN,"",2366
+"knoppers",g,100,52.0,546.0,2,"Haiku",true,53.0,523.0,100.0,GREEN,"",2284
+"knoppers",g,100,52.0,546.0,2,"G3.6 Flash",true,52.3,547.0,100.0,GREEN,"",1409
+"knoppers",g,100,52.0,546.0,2,"G3.5 Lite",true,51.9,535.0,100.0,GREEN,"",628
+"knoppers",g,100,52.0,546.0,2,"G3.1 Lite",true,50.0,543.0,100.0,GREEN,"",3624
+"knoppers",g,100,52.0,546.0,2,"Sonnet",true,55.0,530.0,100.0,YELLOW,"",979
+"knoppers",g,100,52.0,546.0,2,"G3.7 Flash",true,52.4,551.0,100.0,GREEN,"",3625
+"kasza gryczana",g,100,22.0,121.0,1,"Haiku",true,21.3,123.0,100.0,GREEN,"",1712
+"kasza gryczana",g,100,22.0,121.0,1,"G3.6 Flash",true,69.3,368.0,100.0,GREEN,"",1343
+"kasza gryczana",g,100,22.0,121.0,1,"G3.5 Lite",true,21.3,115.0,100.0,GREEN,"",793
+"kasza gryczana",g,100,22.0,121.0,1,"G3.1 Lite",true,21.3,105.0,100.0,GREEN,"",1147
+"kasza gryczana",g,100,22.0,121.0,1,"Sonnet",true,67.0,346.0,100.0,YELLOW,"",994
+"kasza gryczana",g,100,22.0,121.0,1,"G3.7 Flash",true,18.0,92.0,100.0,GREEN,"",1642
+"kasza gryczana",g,100,22.0,121.0,2,"Haiku",true,21.3,118.0,100.0,GREEN,"",830
+"kasza gryczana",g,100,22.0,121.0,2,"G3.6 Flash",true,69.3,367.0,100.0,GREEN,"",1169
+"kasza gryczana",g,100,22.0,121.0,2,"G3.5 Lite",true,21.3,110.0,100.0,GREEN,"",835
+"kasza gryczana",g,100,22.0,121.0,2,"G3.1 Lite",true,21.3,105.0,100.0,GREEN,"",4111
+"kasza gryczana",g,100,22.0,121.0,2,"Sonnet",true,67.0,346.0,100.0,YELLOW,"",981
+"kasza gryczana",g,100,22.0,121.0,2,"G3.7 Flash",true,18.0,105.0,100.0,GREEN,"",2039
+"Zupa pomidorowa z makaronem",g,100,17.0,158.0,1,"Haiku",true,6.0,48.0,100.0,YELLOW,"",1893
+"Zupa pomidorowa z makaronem",g,100,17.0,158.0,1,"G3.6 Flash",true,4.6,37.0,100.0,YELLOW,"",1417
+"Zupa pomidorowa z makaronem",g,100,17.0,158.0,1,"G3.5 Lite",true,8.5,70.0,100.0,GREEN,"",623
+"Zupa pomidorowa z makaronem",g,100,17.0,158.0,1,"G3.1 Lite",true,12.5,78.0,100.0,YELLOW,"",2744
+"Zupa pomidorowa z makaronem",g,100,17.0,158.0,1,"Sonnet",true,6.5,46.0,100.0,YELLOW,"",2793
+"Zupa pomidorowa z makaronem",g,100,17.0,158.0,1,"G3.7 Flash",true,6.2,46.0,100.0,GREEN,"",2105
+"Zupa pomidorowa z makaronem",g,100,17.0,158.0,2,"Haiku",true,5.5,41.0,100.0,YELLOW,"",957
+"Zupa pomidorowa z makaronem",g,100,17.0,158.0,2,"G3.6 Flash",true,6.2,45.0,100.0,YELLOW,"",844
+"Zupa pomidorowa z makaronem",g,100,17.0,158.0,2,"G3.5 Lite",true,9.5,68.0,100.0,GREEN,"",591
+"Zupa pomidorowa z makaronem",g,100,17.0,158.0,2,"G3.1 Lite",true,9.5,68.0,100.0,YELLOW,"",1308
+"Zupa pomidorowa z makaronem",g,100,17.0,158.0,2,"Sonnet",true,6.5,46.0,100.0,YELLOW,"",1447
+"Zupa pomidorowa z makaronem",g,100,17.0,158.0,2,"G3.7 Flash",true,6.2,46.0,100.0,GREEN,"",2159
+"kaszanka",g,100,13.0,195.0,1,"Haiku",true,24.0,304.0,100.0,YELLOW,"",1150
+"kaszanka",g,100,13.0,195.0,1,"G3.6 Flash",true,14.0,210.0,100.0,GREEN,"",1201
+"kaszanka",g,100,13.0,195.0,1,"G3.5 Lite",true,7.5,315.0,100.0,GREEN,"",598
+"kaszanka",g,100,13.0,195.0,1,"G3.1 Lite",true,12.0,260.0,100.0,GREEN,"",1340
+"kaszanka",g,100,13.0,195.0,1,"Sonnet",true,14.0,275.0,100.0,YELLOW,"",1431
+"kaszanka",g,100,13.0,195.0,1,"G3.7 Flash",true,13.0,221.0,100.0,GREEN,"",2698
+"kaszanka",g,100,13.0,195.0,2,"Haiku",true,24.0,300.0,100.0,YELLOW,"",2297
+"kaszanka",g,100,13.0,195.0,2,"G3.6 Flash",true,14.2,188.0,100.0,GREEN,"",898
+"kaszanka",g,100,13.0,195.0,2,"G3.5 Lite",true,6.5,324.0,100.0,GREEN,"",642
+"kaszanka",g,100,13.0,195.0,2,"G3.1 Lite",true,16.5,278.0,100.0,GREEN,"",3531
+"kaszanka",g,100,13.0,195.0,2,"Sonnet",true,14.0,275.0,100.0,YELLOW,"",1415
+"kaszanka",g,100,13.0,195.0,2,"G3.7 Flash",true,13.0,230.0,100.0,GREEN,"",1685
+"dżem truskawkowy wysokosłodzony",g,100,62.0,0.0,1,"Haiku",true,62.0,250.0,100.0,GREEN,"",965
+"dżem truskawkowy wysokosłodzony",g,100,62.0,0.0,1,"G3.6 Flash",true,60.0,243.0,100.0,GREEN,"",1747
+"dżem truskawkowy wysokosłodzony",g,100,62.0,0.0,1,"G3.5 Lite",true,64.0,260.0,100.0,GREEN,"",754
+"dżem truskawkowy wysokosłodzony",g,100,62.0,0.0,1,"G3.1 Lite",true,60.0,245.0,100.0,GREEN,"",1462
+"dżem truskawkowy wysokosłodzony",g,100,62.0,0.0,1,"Sonnet",true,62.0,250.0,100.0,GREEN,"",994
+"dżem truskawkowy wysokosłodzony",g,100,62.0,0.0,1,"G3.7 Flash",true,60.0,243.0,100.0,GREEN,"",2142
+"dżem truskawkowy wysokosłodzony",g,100,62.0,0.0,2,"Haiku",true,60.0,245.0,100.0,YELLOW,"",998
+"dżem truskawkowy wysokosłodzony",g,100,62.0,0.0,2,"G3.6 Flash",true,60.0,244.0,100.0,GREEN,"",1331
+"dżem truskawkowy wysokosłodzony",g,100,62.0,0.0,2,"G3.5 Lite",true,65.0,263.0,100.0,GREEN,"",732
+"dżem truskawkowy wysokosłodzony",g,100,62.0,0.0,2,"G3.1 Lite",true,62.5,253.0,100.0,GREEN,"",1213
+"dżem truskawkowy wysokosłodzony",g,100,62.0,0.0,2,"Sonnet",true,60.0,242.0,100.0,GREEN,"",947
+"dżem truskawkowy wysokosłodzony",g,100,62.0,0.0,2,"G3.7 Flash",true,60.0,243.0,100.0,GREEN,"",2015
+"pepsi cola",g,100,11.0,40.0,1,"Haiku",true,10.9,42.0,100.0,GREEN,"",892
+"pepsi cola",g,100,11.0,40.0,1,"G3.6 Flash",true,10.7,43.0,100.0,GREEN,"",1140
+"pepsi cola",g,100,11.0,40.0,1,"G3.5 Lite",true,10.6,42.0,100.0,GREEN,"",559
+"pepsi cola",g,100,11.0,40.0,1,"G3.1 Lite",true,11.0,44.0,100.0,GREEN,"",2452
+"pepsi cola",g,100,11.0,40.0,1,"Sonnet",true,10.6,42.0,100.0,GREEN,"",988
+"pepsi cola",g,100,11.0,40.0,1,"G3.7 Flash",true,7.0,28.0,100.0,GREEN,"",1855
+"pepsi cola",g,100,11.0,40.0,2,"Haiku",true,10.6,42.0,100.0,GREEN,"",1002
+"pepsi cola",g,100,11.0,40.0,2,"G3.6 Flash",true,10.7,43.0,100.0,GREEN,"",1017
+"pepsi cola",g,100,11.0,40.0,2,"G3.5 Lite",true,11.0,42.0,100.0,GREEN,"",805
+"pepsi cola",g,100,11.0,40.0,2,"G3.1 Lite",true,11.0,44.0,100.0,GREEN,"",2216
+"pepsi cola",g,100,11.0,40.0,2,"Sonnet",true,10.6,42.0,100.0,GREEN,"",991
+"pepsi cola",g,100,11.0,40.0,2,"G3.7 Flash",true,7.0,28.0,100.0,GREEN,"",2147
+"smażony filet z karpia",g,100,5.0,221.0,1,"Haiku",true,2.0,177.0,100.0,YELLOW,"",2079
+"smażony filet z karpia",g,100,5.0,221.0,1,"G3.6 Flash",true,7.5,214.0,100.0,YELLOW,"",1058
+"smażony filet z karpia",g,100,5.0,221.0,1,"G3.5 Lite",true,4.5,222.0,100.0,YELLOW,"",645
+"smażony filet z karpia",g,100,5.0,221.0,1,"G3.1 Lite",true,4.5,210.0,100.0,YELLOW,"",3552
+"smażony filet z karpia",g,100,5.0,221.0,1,"Sonnet",true,4.5,199.0,100.0,YELLOW,"",1317
+"smażony filet z karpia",g,100,5.0,221.0,1,"G3.7 Flash",true,4.5,202.0,100.0,YELLOW,"",1909
+"smażony filet z karpia",g,100,5.0,221.0,2,"Haiku",true,0.5,173.0,100.0,YELLOW,"",2102
+"smażony filet z karpia",g,100,5.0,221.0,2,"G3.6 Flash",true,7.5,201.0,100.0,YELLOW,"",1165
+"smażony filet z karpia",g,100,5.0,221.0,2,"G3.5 Lite",true,2.5,190.0,100.0,GREEN,"",575
+"smażony filet z karpia",g,100,5.0,221.0,2,"G3.1 Lite",true,5.5,196.8,100.0,YELLOW,"",2314
+"smażony filet z karpia",g,100,5.0,221.0,2,"Sonnet",true,5.0,187.0,100.0,YELLOW,"",1404
+"smażony filet z karpia",g,100,5.0,221.0,2,"G3.7 Flash",true,4.5,198.0,100.0,YELLOW,"",2105
+"Zupa pieczarkowa z makaronem",g,100,11.0,59.0,1,"Haiku",true,5.0,44.0,100.0,YELLOW,"",1599
+"Zupa pieczarkowa z makaronem",g,100,11.0,59.0,1,"G3.6 Flash",true,4.5,45.0,100.0,YELLOW,"",1133
+"Zupa pieczarkowa z makaronem",g,100,11.0,59.0,1,"G3.5 Lite",true,8.5,70.0,100.0,GREEN,"",702
+"Zupa pieczarkowa z makaronem",g,100,11.0,59.0,1,"G3.1 Lite",true,7.5,58.0,100.0,YELLOW,"",1670
+"Zupa pieczarkowa z makaronem",g,100,11.0,59.0,1,"Sonnet",true,5.5,50.0,100.0,YELLOW,"",1017
+"Zupa pieczarkowa z makaronem",g,100,11.0,59.0,1,"G3.7 Flash",true,4.6,45.0,100.0,YELLOW,"",1864
+"Zupa pieczarkowa z makaronem",g,100,11.0,59.0,2,"Haiku",true,5.0,44.0,100.0,YELLOW,"",1740
+"Zupa pieczarkowa z makaronem",g,100,11.0,59.0,2,"G3.6 Flash",true,4.5,45.0,100.0,YELLOW,"",1209
+"Zupa pieczarkowa z makaronem",g,100,11.0,59.0,2,"G3.5 Lite",true,7.5,67.0,100.0,YELLOW,"",597
+"Zupa pieczarkowa z makaronem",g,100,11.0,59.0,2,"G3.1 Lite",true,8.5,71.0,100.0,YELLOW,"",2072
+"Zupa pieczarkowa z makaronem",g,100,11.0,59.0,2,"Sonnet",true,5.5,47.0,100.0,YELLOW,"",1088
+"Zupa pieczarkowa z makaronem",g,100,11.0,59.0,2,"G3.7 Flash",true,4.6,45.0,100.0,YELLOW,"",2717
+"pizza Guseppe hawajska",g,100,30.0,223.0,1,"Haiku",true,26.0,230.0,100.0,YELLOW,"",1534
+"pizza Guseppe hawajska",g,100,30.0,223.0,1,"G3.6 Flash",true,27.0,227.0,100.0,GREEN,"",1250
+"pizza Guseppe hawajska",g,100,30.0,223.0,1,"G3.5 Lite",true,29.0,245.0,100.0,GREEN,"",735
+"pizza Guseppe hawajska",g,100,30.0,223.0,1,"G3.1 Lite",true,26.0,210.0,100.0,GREEN,"",2114
+"pizza Guseppe hawajska",g,100,30.0,223.0,1,"Sonnet",true,28.0,212.0,100.0,YELLOW,"",1606
+"pizza Guseppe hawajska",g,100,30.0,223.0,1,"G3.7 Flash",true,29.8,226.0,100.0,GREEN,"",2865
+"pizza Guseppe hawajska",g,100,30.0,223.0,2,"Haiku",true,27.0,230.0,100.0,YELLOW,"",2269
+"pizza Guseppe hawajska",g,100,30.0,223.0,2,"G3.6 Flash",true,27.0,207.0,100.0,GREEN,"",1303
+"pizza Guseppe hawajska",g,100,30.0,223.0,2,"G3.5 Lite",true,28.0,241.0,100.0,GREEN,"",622
+"pizza Guseppe hawajska",g,100,30.0,223.0,2,"G3.1 Lite",true,26.0,204.0,100.0,GREEN,"",1791
+"pizza Guseppe hawajska",g,100,30.0,223.0,2,"Sonnet",true,28.0,148.0,100.0,YELLOW,"",1052
+"pizza Guseppe hawajska",g,100,30.0,223.0,2,"G3.7 Flash",true,29.0,234.0,100.0,GREEN,"",3214
+"Milka choco cookies pieguski",g,100,62.0,499.0,1,"Haiku",true,60.0,480.0,100.0,YELLOW,"",2280
+"Milka choco cookies pieguski",g,100,62.0,499.0,1,"G3.6 Flash",true,64.0,504.0,100.0,GREEN,"",1185
+"Milka choco cookies pieguski",g,100,62.0,499.0,1,"G3.5 Lite",true,63.0,502.0,100.0,GREEN,"",629
+"Milka choco cookies pieguski",g,100,62.0,499.0,1,"G3.1 Lite",true,64.0,515.0,100.0,GREEN,"",1029
+"Milka choco cookies pieguski",g,100,62.0,499.0,1,"Sonnet",true,61.0,512.0,100.0,YELLOW,"",1782
+"Milka choco cookies pieguski",g,100,62.0,499.0,1,"G3.7 Flash",true,64.0,497.0,100.0,GREEN,"",3145
+"Milka choco cookies pieguski",g,100,62.0,499.0,2,"Haiku",true,61.0,485.0,100.0,YELLOW,"",1816
+"Milka choco cookies pieguski",g,100,62.0,499.0,2,"G3.6 Flash",true,64.0,500.0,100.0,GREEN,"",1248
+"Milka choco cookies pieguski",g,100,62.0,499.0,2,"G3.5 Lite",true,67.0,501.0,100.0,GREEN,"",651
+"Milka choco cookies pieguski",g,100,62.0,499.0,2,"G3.1 Lite",true,63.0,500.0,100.0,GREEN,"",1861
+"Milka choco cookies pieguski",g,100,62.0,499.0,2,"Sonnet",true,56.0,495.0,100.0,YELLOW,"",1357
+"Milka choco cookies pieguski",g,100,62.0,499.0,2,"G3.7 Flash",true,64.0,494.0,100.0,GREEN,"",4810
+"Kinder niespodzianka",g,100,52.0,564.0,1,"Haiku",true,56.0,557.0,100.0,YELLOW,"",2798
+"Kinder niespodzianka",g,100,52.0,564.0,1,"G3.6 Flash",true,52.3,579.0,100.0,GREEN,"",1089
+"Kinder niespodzianka",g,100,52.0,564.0,1,"G3.5 Lite",true,52.1,552.0,100.0,GREEN,"",662
+"Kinder niespodzianka",g,100,52.0,564.0,1,"G3.1 Lite",true,53.5,552.0,100.0,GREEN,"",3013
+"Kinder niespodzianka",g,100,52.0,564.0,1,"Sonnet",true,56.0,545.0,100.0,YELLOW,"",1320
+"Kinder niespodzianka",g,100,52.0,564.0,1,"G3.7 Flash",true,52.3,552.0,100.0,GREEN,"",3167
+"Kinder niespodzianka",g,100,52.0,564.0,2,"Haiku",true,56.0,550.0,100.0,YELLOW,"",2257
+"Kinder niespodzianka",g,100,52.0,564.0,2,"G3.6 Flash",true,52.3,552.0,100.0,GREEN,"",9320
+"Kinder niespodzianka",g,100,52.0,564.0,2,"G3.5 Lite",true,52.8,552.0,100.0,GREEN,"",694
+"Kinder niespodzianka",g,100,52.0,564.0,2,"G3.1 Lite",true,53.0,552.0,100.0,GREEN,"",1033
+"Kinder niespodzianka",g,100,52.0,564.0,2,"Sonnet",true,56.0,545.0,100.0,YELLOW,"",1188
+"Kinder niespodzianka",g,100,52.0,564.0,2,"G3.7 Flash",true,52.3,552.0,100.0,GREEN,"",2587
+"fasolka szparagowa",g,100,5.0,33.0,1,"Haiku",true,4.0,25.0,100.0,GREEN,"",1420
+"fasolka szparagowa",g,100,5.0,33.0,1,"G3.6 Flash",true,3.3,31.0,100.0,GREEN,"",1536
+"fasolka szparagowa",g,100,5.0,33.0,1,"G3.5 Lite",true,4.0,25.0,100.0,GREEN,"",597
+"fasolka szparagowa",g,100,5.0,33.0,1,"G3.1 Lite",true,3.1,24.0,100.0,GREEN,"",2803
+"fasolka szparagowa",g,100,5.0,33.0,1,"Sonnet",true,3.6,22.0,100.0,GREEN,"",973
+"fasolka szparagowa",g,100,5.0,33.0,1,"G3.7 Flash",true,4.0,31.0,100.0,GREEN,"",2875
+"fasolka szparagowa",g,100,5.0,33.0,2,"Haiku",true,4.0,26.0,100.0,GREEN,"",1281
+"fasolka szparagowa",g,100,5.0,33.0,2,"G3.6 Flash",true,4.2,31.0,100.0,GREEN,"",1133
+"fasolka szparagowa",g,100,5.0,33.0,2,"G3.5 Lite",true,4.6,31.0,100.0,GREEN,"",657
+"fasolka szparagowa",g,100,5.0,33.0,2,"G3.1 Lite",true,4.5,31.0,100.0,GREEN,"",1953
+"fasolka szparagowa",g,100,5.0,33.0,2,"Sonnet",true,3.6,22.0,100.0,GREEN,"",956
+"fasolka szparagowa",g,100,5.0,33.0,2,"G3.7 Flash",true,4.0,31.0,100.0,GREEN,"",1879
+"Nesquik",g,100,75.0,378.0,1,"Haiku",true,83.0,370.0,100.0,YELLOW,"",2780
+"Nesquik",g,100,75.0,378.0,1,"G3.6 Flash",true,78.6,377.0,100.0,GREEN,"",6241
+"Nesquik",g,100,75.0,378.0,1,"G3.5 Lite",true,75.0,375.0,100.0,GREEN,"",653
+"Nesquik",g,100,75.0,378.0,1,"G3.1 Lite",true,78.0,375.0,100.0,GREEN,"",2319
+"Nesquik",g,100,75.0,378.0,1,"Sonnet",true,75.0,360.0,100.0,YELLOW,"",1508
+"Nesquik",g,100,75.0,378.0,1,"G3.7 Flash",true,79.5,379.0,100.0,GREEN,"",3709
+"Nesquik",g,100,75.0,378.0,2,"Haiku",true,80.0,355.0,100.0,YELLOW,"",3035
+"Nesquik",g,100,75.0,378.0,2,"G3.6 Flash",true,78.2,377.0,100.0,GREEN,"",1411
+"Nesquik",g,100,75.0,378.0,2,"G3.5 Lite",true,75.0,380.0,100.0,GREEN,"",681
+"Nesquik",g,100,75.0,378.0,2,"G3.1 Lite",true,80.0,379.0,100.0,GREEN,"",2713
+"Nesquik",g,100,75.0,378.0,2,"Sonnet",true,77.0,357.0,100.0,YELLOW,"",1029
+"Nesquik",g,100,75.0,378.0,2,"G3.7 Flash",true,78.9,379.0,100.0,GREEN,"",2436
+"nugget",g,100,17.0,251.0,1,"Haiku",true,16.0,250.0,100.0,YELLOW,"",1694
+"nugget",g,100,17.0,251.0,1,"G3.6 Flash",true,16.0,241.0,100.0,YELLOW,"",1090
+"nugget",g,100,17.0,251.0,1,"G3.5 Lite",true,14.5,240.0,100.0,YELLOW,"",663
+"nugget",g,100,17.0,251.0,1,"G3.1 Lite",true,15.0,285.0,100.0,YELLOW,"",1764
+"nugget",g,100,17.0,251.0,1,"Sonnet",true,17.0,272.0,100.0,YELLOW,"",1145
+"nugget",g,100,17.0,251.0,1,"G3.7 Flash",true,16.0,286.0,100.0,YELLOW,"",3079
+"nugget",g,100,17.0,251.0,2,"Haiku",true,15.0,235.0,100.0,YELLOW,"",1963
+"nugget",g,100,17.0,251.0,2,"G3.6 Flash",true,16.0,250.0,100.0,GREEN,"",1415
+"nugget",g,100,17.0,251.0,2,"G3.5 Lite",true,15.0,246.0,100.0,YELLOW,"",591
+"nugget",g,100,17.0,251.0,2,"G3.1 Lite",true,16.0,263.0,100.0,YELLOW,"",2817
+"nugget",g,100,17.0,251.0,2,"Sonnet",true,17.0,272.0,100.0,YELLOW,"",1039
+"nugget",g,100,17.0,251.0,2,"G3.7 Flash",true,16.0,277.0,100.0,YELLOW,"",3415
+"pasta wawrzyniec z czerwoną papryką",g,100,7.0,200.0,1,"Haiku",true,10.0,120.0,100.0,YELLOW,"",2486
+"pasta wawrzyniec z czerwoną papryką",g,100,7.0,200.0,1,"G3.6 Flash",true,8.5,213.0,100.0,GREEN,"",1193
+"pasta wawrzyniec z czerwoną papryką",g,100,7.0,200.0,1,"G3.5 Lite",true,15.0,266.0,100.0,GREEN,"",612
+"pasta wawrzyniec z czerwoną papryką",g,100,7.0,200.0,1,"G3.1 Lite",true,16.0,276.0,100.0,GREEN,"",2638
+"pasta wawrzyniec z czerwoną papryką",g,100,7.0,200.0,1,"Sonnet",true,6.0,148.0,100.0,RED,"",1185
+"pasta wawrzyniec z czerwoną papryką",g,100,7.0,200.0,1,"G3.7 Flash",true,8.6,312.0,100.0,GREEN,"",4137
+"pasta wawrzyniec z czerwoną papryką",g,100,7.0,200.0,2,"Haiku",true,6.0,194.0,100.0,YELLOW,"",2476
+"pasta wawrzyniec z czerwoną papryką",g,100,7.0,200.0,2,"G3.6 Flash",true,6.2,241.0,100.0,GREEN,"",1568
+"pasta wawrzyniec z czerwoną papryką",g,100,7.0,200.0,2,"G3.5 Lite",true,11.0,260.0,100.0,GREEN,"",647
+"pasta wawrzyniec z czerwoną papryką",g,100,7.0,200.0,2,"G3.1 Lite",true,16.0,245.0,100.0,GREEN,"",2245
+"pasta wawrzyniec z czerwoną papryką",g,100,7.0,200.0,2,"Sonnet",true,6.0,120.0,100.0,RED,"",1605
+"pasta wawrzyniec z czerwoną papryką",g,100,7.0,200.0,2,"G3.7 Flash",true,7.7,278.0,100.0,GREEN,"",5259
+"ryba",g,100,0.0,78.0,1,"Haiku",true,0.0,96.0,100.0,YELLOW,"",1071
+"ryba",g,100,0.0,78.0,1,"G3.6 Flash",true,0.0,124.0,100.0,YELLOW,"",1609
+"ryba",g,100,0.0,78.0,1,"G3.5 Lite",true,0.0,87.0,100.0,YELLOW,"",665
+"ryba",g,100,0.0,78.0,1,"G3.1 Lite",true,0.0,90.0,100.0,YELLOW,"",1144
+"ryba",g,100,0.0,78.0,1,"Sonnet",true,0.0,110.0,100.0,RED,"",1743
+"ryba",g,100,0.0,78.0,1,"G3.7 Flash",true,0.0,102.0,100.0,YELLOW,"",2002
+"ryba",g,100,0.0,78.0,2,"Haiku",true,0.0,96.0,100.0,YELLOW,"",891
+"ryba",g,100,0.0,78.0,2,"G3.6 Flash",true,0.0,124.0,100.0,YELLOW,"",1061
+"ryba",g,100,0.0,78.0,2,"G3.5 Lite",true,0.0,87.0,100.0,YELLOW,"",774
+"ryba",g,100,0.0,78.0,2,"G3.1 Lite",true,0.0,105.0,100.0,YELLOW,"",2165
+"ryba",g,100,0.0,78.0,2,"Sonnet",true,0.0,117.0,100.0,RED,"",926
+"ryba",g,100,0.0,78.0,2,"G3.7 Flash",true,0.0,88.0,100.0,YELLOW,"",4082
+"jajecznica z dwóch jaj na szynce",g,100,1.0,220.0,1,"Haiku",true,1.0,155.0,100.0,YELLOW,"",2356
+"jajecznica z dwóch jaj na szynce",g,100,1.0,220.0,1,"G3.6 Flash",true,0.7,154.0,100.0,YELLOW,"",1150
+"jajecznica z dwóch jaj na szynce",g,100,1.0,220.0,1,"G3.5 Lite",true,1.2,174.0,100.0,YELLOW,"",695
+"jajecznica z dwóch jaj na szynce",g,100,1.0,220.0,1,"G3.1 Lite",true,1.2,165.0,100.0,YELLOW,"",1517
+"jajecznica z dwóch jaj na szynce",g,100,1.0,220.0,1,"Sonnet",true,1.0,163.0,100.0,YELLOW,"",950
+"jajecznica z dwóch jaj na szynce",g,100,1.0,220.0,1,"G3.7 Flash",true,0.7,155.1,100.0,GREEN,"",7253
+"jajecznica z dwóch jaj na szynce",g,100,1.0,220.0,2,"Haiku",true,0.8,159.0,100.0,YELLOW,"",3037
+"jajecznica z dwóch jaj na szynce",g,100,1.0,220.0,2,"G3.6 Flash",true,0.7,154.0,100.0,YELLOW,"",1212
+"jajecznica z dwóch jaj na szynce",g,100,1.0,220.0,2,"G3.5 Lite",true,0.8,158.0,100.0,GREEN,"",776
+"jajecznica z dwóch jaj na szynce",g,100,1.0,220.0,2,"G3.1 Lite",true,1.2,154.0,100.0,YELLOW,"",1123
+"jajecznica z dwóch jaj na szynce",g,100,1.0,220.0,2,"Sonnet",true,1.0,170.0,100.0,YELLOW,"",933
+"jajecznica z dwóch jaj na szynce",g,100,1.0,220.0,2,"G3.7 Flash",true,0.7,155.1,100.0,GREEN,"",1715
+"jogurt grecki",g,100,5.0,117.0,1,"Haiku",true,3.6,130.0,100.0,GREEN,"",989
+"jogurt grecki",g,100,5.0,117.0,1,"G3.6 Flash",true,3.6,118.0,100.0,GREEN,"",1183
+"jogurt grecki",g,100,5.0,117.0,1,"G3.5 Lite",true,4.0,126.0,100.0,GREEN,"",655
+"jogurt grecki",g,100,5.0,117.0,1,"G3.1 Lite",true,4.0,146.0,100.0,GREEN,"",1378
+"jogurt grecki",g,100,5.0,117.0,1,"Sonnet",true,4.0,120.0,100.0,YELLOW,"",1286
+"jogurt grecki",g,100,5.0,117.0,1,"G3.7 Flash",true,3.5,119.0,100.0,GREEN,"",3259
+"jogurt grecki",g,100,5.0,117.0,2,"Haiku",true,3.6,130.0,100.0,GREEN,"",962
+"jogurt grecki",g,100,5.0,117.0,2,"G3.6 Flash",true,3.6,118.0,100.0,GREEN,"",1206
+"jogurt grecki",g,100,5.0,117.0,2,"G3.5 Lite",true,4.0,122.0,100.0,GREEN,"",687
+"jogurt grecki",g,100,5.0,117.0,2,"G3.1 Lite",true,4.0,126.0,100.0,GREEN,"",3232
+"jogurt grecki",g,100,5.0,117.0,2,"Sonnet",true,4.0,119.0,100.0,YELLOW,"",1194
+"jogurt grecki",g,100,5.0,117.0,2,"G3.7 Flash",true,3.5,119.0,100.0,GREEN,"",2735
+"cebularz",g,100,39.0,246.0,1,"Haiku",true,40.0,275.0,100.0,YELLOW,"",1840
+"cebularz",g,100,39.0,246.0,1,"G3.6 Flash",true,48.5,284.0,100.0,YELLOW,"",1134
+"cebularz",g,100,39.0,246.0,1,"G3.5 Lite",true,50.0,302.0,100.0,GREEN,"",597
+"cebularz",g,100,39.0,246.0,1,"G3.1 Lite",true,48.5,305.0,100.0,GREEN,"",1638
+"cebularz",g,100,39.0,246.0,1,"Sonnet",true,42.0,254.0,100.0,YELLOW,"",1033
+"cebularz",g,100,39.0,246.0,1,"G3.7 Flash",true,48.0,276.0,100.0,GREEN,"",2006
+"cebularz",g,100,39.0,246.0,2,"Haiku",true,45.0,264.0,100.0,YELLOW,"",1672
+"cebularz",g,100,39.0,246.0,2,"G3.6 Flash",true,51.2,278.0,100.0,YELLOW,"",1265
+"cebularz",g,100,39.0,246.0,2,"G3.5 Lite",true,48.0,310.0,100.0,GREEN,"",612
+"cebularz",g,100,39.0,246.0,2,"G3.1 Lite",true,48.0,289.0,100.0,GREEN,"",2977
+"cebularz",g,100,39.0,246.0,2,"Sonnet",true,42.0,254.0,100.0,YELLOW,"",947
+"cebularz",g,100,39.0,246.0,2,"G3.7 Flash",true,48.0,272.0,100.0,GREEN,"",2879
+"kasza jaglana ugotowana",g,100,22.0,112.0,1,"Haiku",true,21.3,119.0,100.0,GREEN,"",966
+"kasza jaglana ugotowana",g,100,22.0,112.0,1,"G3.6 Flash",true,21.3,105.0,100.0,GREEN,"",1256
+"kasza jaglana ugotowana",g,100,22.0,112.0,1,"G3.5 Lite",true,23.7,121.0,100.0,GREEN,"",633
+"kasza jaglana ugotowana",g,100,22.0,112.0,1,"G3.1 Lite",true,23.7,119.0,100.0,GREEN,"",3220
+"kasza jaglana ugotowana",g,100,22.0,112.0,1,"Sonnet",true,23.7,119.0,100.0,GREEN,"",986
+"kasza jaglana ugotowana",g,100,22.0,112.0,1,"G3.7 Flash",true,22.4,119.0,100.0,GREEN,"",4528
+"kasza jaglana ugotowana",g,100,22.0,112.0,2,"Haiku",true,21.3,119.0,100.0,GREEN,"",1010
+"kasza jaglana ugotowana",g,100,22.0,112.0,2,"G3.6 Flash",true,21.3,105.0,100.0,GREEN,"",1306
+"kasza jaglana ugotowana",g,100,22.0,112.0,2,"G3.5 Lite",true,23.7,121.0,100.0,GREEN,"",674
+"kasza jaglana ugotowana",g,100,22.0,112.0,2,"G3.1 Lite",true,23.7,119.0,100.0,GREEN,"",3672
+"kasza jaglana ugotowana",g,100,22.0,112.0,2,"Sonnet",true,23.7,119.0,100.0,GREEN,"",972
+"kasza jaglana ugotowana",g,100,22.0,112.0,2,"G3.7 Flash",true,22.4,119.0,100.0,GREEN,"",3360
+"piwo",g,100,4.0,49.0,1,"Haiku",true,3.5,43.0,100.0,GREEN,"",1116
+"piwo",g,100,4.0,49.0,1,"G3.6 Flash",true,3.8,43.0,100.0,GREEN,"",1259
+"piwo",g,100,4.0,49.0,1,"G3.5 Lite",true,4.6,43.0,100.0,GREEN,"",721
+"piwo",g,100,4.0,49.0,1,"G3.1 Lite",true,3.5,42.0,100.0,GREEN,"",2285
+"piwo",g,100,4.0,49.0,1,"Sonnet",true,3.3,43.0,100.0,GREEN,"",1063
+"piwo",g,100,4.0,49.0,1,"G3.7 Flash",true,3.6,43.0,100.0,GREEN,"",2247
+"piwo",g,100,4.0,49.0,2,"Haiku",true,3.6,43.0,100.0,GREEN,"",953
+"piwo",g,100,4.0,49.0,2,"G3.6 Flash",true,3.8,43.0,100.0,GREEN,"",1254
+"piwo",g,100,4.0,49.0,2,"G3.5 Lite",true,4.6,43.0,100.0,GREEN,"",610
+"piwo",g,100,4.0,49.0,2,"G3.1 Lite",true,3.5,42.0,100.0,GREEN,"",1040
+"piwo",g,100,4.0,49.0,2,"Sonnet",true,3.3,43.0,100.0,GREEN,"",932
+"piwo",g,100,4.0,49.0,2,"G3.7 Flash",true,3.5,43.0,100.0,GREEN,"",5165
+"zupa krupnik",g,100,6.0,38.0,1,"Haiku",true,5.5,46.0,100.0,YELLOW,"",1681
+"zupa krupnik",g,100,6.0,38.0,1,"G3.6 Flash",true,4.6,38.0,100.0,YELLOW,"",1293
+"zupa krupnik",g,100,6.0,38.0,1,"G3.5 Lite",true,8.5,60.0,100.0,GREEN,"",665
+"zupa krupnik",g,100,6.0,38.0,1,"G3.1 Lite",true,7.5,48.0,100.0,YELLOW,"",1678
+"zupa krupnik",g,100,6.0,38.0,1,"Sonnet",true,6.5,52.0,100.0,YELLOW,"",1531
+"zupa krupnik",g,100,6.0,38.0,1,"G3.7 Flash",true,6.2,51.0,100.0,YELLOW,"",2448
+"zupa krupnik",g,100,6.0,38.0,2,"Haiku",true,5.5,52.0,100.0,YELLOW,"",2218
+"zupa krupnik",g,100,6.0,38.0,2,"G3.6 Flash",true,7.0,49.0,100.0,YELLOW,"",1102
+"zupa krupnik",g,100,6.0,38.0,2,"G3.5 Lite",true,7.5,58.0,100.0,GREEN,"",639
+"zupa krupnik",g,100,6.0,38.0,2,"G3.1 Lite",true,7.5,52.0,100.0,YELLOW,"",1635
+"zupa krupnik",g,100,6.0,38.0,2,"Sonnet",true,6.5,50.0,100.0,YELLOW,"",1010
+"zupa krupnik",g,100,6.0,38.0,2,"G3.7 Flash",true,6.2,50.0,100.0,YELLOW,"",8529
+"Kopiec kreta",g,100,26.0,304.0,1,"Haiku",true,48.0,374.0,100.0,YELLOW,"",1836
+"Kopiec kreta",g,100,26.0,304.0,1,"G3.6 Flash",true,38.5,322.0,100.0,YELLOW,"",1332
+"Kopiec kreta",g,100,26.0,304.0,1,"G3.5 Lite",true,38.5,374.0,100.0,YELLOW,"",634
+"Kopiec kreta",g,100,26.0,304.0,1,"G3.1 Lite",true,42.5,350.0,100.0,YELLOW,"",2967
+"Kopiec kreta",g,100,26.0,304.0,1,"Sonnet",false,,,,,"",979
+"Kopiec kreta",g,100,26.0,304.0,1,"G3.7 Flash",true,31.0,286.0,100.0,YELLOW,"",4207
+"Kopiec kreta",g,100,26.0,304.0,2,"Haiku",true,42.0,360.0,100.0,YELLOW,"",1769
+"Kopiec kreta",g,100,26.0,304.0,2,"G3.6 Flash",true,41.2,336.0,100.0,YELLOW,"",1482
+"Kopiec kreta",g,100,26.0,304.0,2,"G3.5 Lite",true,42.5,352.0,100.0,YELLOW,"",550
+"Kopiec kreta",g,100,26.0,304.0,2,"G3.1 Lite",true,45.0,360.0,100.0,YELLOW,"",1499
+"Kopiec kreta",g,100,26.0,304.0,2,"Sonnet",false,,,,,"",940
+"Kopiec kreta",g,100,26.0,304.0,2,"G3.7 Flash",true,31.0,290.0,100.0,YELLOW,"",5171
+"gyros",g,100,7.0,126.0,1,"Haiku",true,20.0,254.0,100.0,YELLOW,"",878
+"gyros",g,100,7.0,126.0,1,"G3.6 Flash",true,2.5,151.0,100.0,YELLOW,"",1277
+"gyros",g,100,7.0,126.0,1,"G3.5 Lite",true,4.5,192.0,100.0,YELLOW,"",550
+"gyros",g,100,7.0,126.0,1,"G3.1 Lite",true,1.5,170.0,100.0,YELLOW,"",2169
+"gyros",g,100,7.0,126.0,1,"Sonnet",true,2.0,193.0,100.0,YELLOW,"",1103
+"gyros",g,100,7.0,126.0,1,"G3.7 Flash",true,2.5,223.0,100.0,YELLOW,"",5963
+"gyros",g,100,7.0,126.0,2,"Haiku",true,22.0,245.0,100.0,YELLOW,"",798
+"gyros",g,100,7.0,126.0,2,"G3.6 Flash",true,2.5,183.0,100.0,YELLOW,"",1472
+"gyros",g,100,7.0,126.0,2,"G3.5 Lite",true,4.5,192.0,100.0,YELLOW,"",553
+"gyros",g,100,7.0,126.0,2,"G3.1 Lite",true,2.5,174.0,100.0,YELLOW,"",2124
+"gyros",g,100,7.0,126.0,2,"Sonnet",true,2.0,193.0,100.0,YELLOW,"",961
+"gyros",g,100,7.0,126.0,2,"G3.7 Flash",true,1.5,170.0,100.0,YELLOW,"",3140
+"Kebab pita",g,100,20.0,273.0,1,"Haiku",true,22.0,222.0,100.0,YELLOW,"",1869
+"Kebab pita",g,100,20.0,273.0,1,"G3.6 Flash",true,18.5,179.0,100.0,YELLOW,"",1226
+"Kebab pita",g,100,20.0,273.0,1,"G3.5 Lite",true,22.0,218.0,100.0,YELLOW,"",678
+"Kebab pita",g,100,20.0,273.0,1,"G3.1 Lite",true,18.5,195.0,100.0,YELLOW,"",2955
+"Kebab pita",g,100,20.0,273.0,1,"Sonnet",true,17.0,181.0,100.0,YELLOW,"",1681
+"Kebab pita",g,100,20.0,273.0,1,"G3.7 Flash",true,18.5,213.0,100.0,YELLOW,"",7524
+"Kebab pita",g,100,20.0,273.0,2,"Haiku",true,15.0,186.0,100.0,YELLOW,"",2354
+"Kebab pita",g,100,20.0,273.0,2,"G3.6 Flash",true,18.5,179.0,100.0,YELLOW,"",1052
+"Kebab pita",g,100,20.0,273.0,2,"G3.5 Lite",true,22.5,220.0,100.0,YELLOW,"",704
+"Kebab pita",g,100,20.0,273.0,2,"G3.1 Lite",true,18.5,208.5,100.0,YELLOW,"",1999
+"Kebab pita",g,100,20.0,273.0,2,"Sonnet",true,19.0,190.0,100.0,YELLOW,"",1028
+"Kebab pita",g,100,20.0,273.0,2,"G3.7 Flash",true,18.5,195.0,100.0,YELLOW,"",2137
+"Chleb",g,100,53.0,245.0,1,"Haiku",true,49.0,245.0,100.0,YELLOW,"",790
+"Chleb",g,100,53.0,245.0,1,"G3.6 Flash",true,51.5,253.0,100.0,GREEN,"",2323
+"Chleb",g,100,53.0,245.0,1,"G3.5 Lite",true,48.0,240.0,100.0,GREEN,"",548
+"Chleb",g,100,53.0,245.0,1,"G3.1 Lite",true,48.0,245.0,100.0,GREEN,"",2145
+"Chleb",g,100,53.0,245.0,1,"Sonnet",true,48.0,245.0,100.0,YELLOW,"",974
+"Chleb",g,100,53.0,245.0,1,"G3.7 Flash",true,51.5,248.0,100.0,GREEN,"",1587
+"Chleb",g,100,53.0,245.0,2,"Haiku",true,49.0,245.0,100.0,YELLOW,"",853
+"Chleb",g,100,53.0,245.0,2,"G3.6 Flash",true,51.5,255.0,100.0,GREEN,"",1297
+"Chleb",g,100,53.0,245.0,2,"G3.5 Lite",true,48.0,240.0,100.0,GREEN,"",682
+"Chleb",g,100,53.0,245.0,2,"G3.1 Lite",true,48.0,245.0,100.0,GREEN,"",7456
+"Chleb",g,100,53.0,245.0,2,"Sonnet",true,48.0,245.0,100.0,YELLOW,"",1024
+"Chleb",g,100,53.0,245.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12001
+"baleron",g,100,1.0,171.0,1,"Haiku",true,1.0,296.0,100.0,YELLOW,"",1802
+"baleron",g,100,1.0,171.0,1,"G3.6 Flash",true,1.0,226.0,100.0,GREEN,"",1336
+"baleron",g,100,1.0,171.0,1,"G3.5 Lite",true,0.5,213.0,100.0,GREEN,"",636
+"baleron",g,100,1.0,171.0,1,"G3.1 Lite",true,0.5,200.0,100.0,GREEN,"",2575
+"baleron",g,100,1.0,171.0,1,"Sonnet",true,0.5,257.0,100.0,YELLOW,"",1308
+"baleron",g,100,1.0,171.0,1,"G3.7 Flash",true,0.8,245.0,100.0,GREEN,"",2807
+"baleron",g,100,1.0,171.0,2,"Haiku",true,1.0,285.0,100.0,YELLOW,"",2126
+"baleron",g,100,1.0,171.0,2,"G3.6 Flash",true,1.0,235.0,100.0,GREEN,"",1375
+"baleron",g,100,1.0,171.0,2,"G3.5 Lite",true,1.0,252.0,100.0,GREEN,"",611
+"baleron",g,100,1.0,171.0,2,"G3.1 Lite",true,1.5,196.0,100.0,GREEN,"",3521
+"baleron",g,100,1.0,171.0,2,"Sonnet",true,0.5,240.0,100.0,YELLOW,"",922
+"baleron",g,100,1.0,171.0,2,"G3.7 Flash",true,0.8,243.0,100.0,GREEN,"",1976
+"drożdżówka",g,100,46.0,254.0,1,"Haiku",true,44.0,305.0,100.0,YELLOW,"",2298
+"drożdżówka",g,100,46.0,254.0,1,"G3.6 Flash",true,56.0,317.0,100.0,YELLOW,"",1375
+"drożdżówka",g,100,46.0,254.0,1,"G3.5 Lite",true,52.0,350.0,100.0,YELLOW,"",602
+"drożdżówka",g,100,46.0,254.0,1,"G3.1 Lite",true,52.0,310.0,100.0,YELLOW,"",3614
+"drożdżówka",g,100,46.0,254.0,1,"Sonnet",true,49.0,307.0,100.0,YELLOW,"",1235
+"drożdżówka",g,100,46.0,254.0,1,"G3.7 Flash",true,56.2,331.0,100.0,YELLOW,"",4510
+"drożdżówka",g,100,46.0,254.0,2,"Haiku",true,46.0,295.0,100.0,YELLOW,"",1637
+"drożdżówka",g,100,46.0,254.0,2,"G3.6 Flash",true,56.0,335.0,100.0,YELLOW,"",1540
+"drożdżówka",g,100,46.0,254.0,2,"G3.5 Lite",true,52.0,343.0,100.0,YELLOW,"",664
+"drożdżówka",g,100,46.0,254.0,2,"G3.1 Lite",true,52.0,317.0,100.0,YELLOW,"",1586
+"drożdżówka",g,100,46.0,254.0,2,"Sonnet",true,49.0,307.0,100.0,YELLOW,"",1399
+"drożdżówka",g,100,46.0,254.0,2,"G3.7 Flash",true,56.2,323.0,100.0,YELLOW,"",5812
+"naleśniki",g,100,34.0,212.0,1,"Haiku",true,22.0,190.0,100.0,YELLOW,"",3949
+"naleśniki",g,100,34.0,212.0,1,"G3.6 Flash",true,28.0,181.0,100.0,YELLOW,"",1056
+"naleśniki",g,100,34.0,212.0,1,"G3.5 Lite",true,28.5,183.0,100.0,GREEN,"",534
+"naleśniki",g,100,34.0,212.0,1,"G3.1 Lite",true,24.5,158.0,100.0,YELLOW,"",3043
+"naleśniki",g,100,34.0,212.0,1,"Sonnet",true,28.0,205.0,100.0,YELLOW,"",1453
+"naleśniki",g,100,34.0,212.0,1,"G3.7 Flash",true,28.0,212.0,100.0,GREEN,"",4640
+"naleśniki",g,100,34.0,212.0,2,"Haiku",true,21.0,171.0,100.0,YELLOW,"",1622
+"naleśniki",g,100,34.0,212.0,2,"G3.6 Flash",true,24.5,180.0,100.0,YELLOW,"",974
+"naleśniki",g,100,34.0,212.0,2,"G3.5 Lite",true,26.5,170.0,100.0,YELLOW,"",642
+"naleśniki",g,100,34.0,212.0,2,"G3.1 Lite",true,25.0,165.0,100.0,YELLOW,"",1004
+"naleśniki",g,100,34.0,212.0,2,"Sonnet",true,26.0,206.0,100.0,YELLOW,"",1325
+"naleśniki",g,100,34.0,212.0,2,"G3.7 Flash",true,28.0,212.0,100.0,GREEN,"",1903
+"sos pomidorowy do pizzy",g,100,7.0,40.0,1,"Haiku",true,6.0,50.0,100.0,YELLOW,"",1295
+"sos pomidorowy do pizzy",g,100,7.0,40.0,1,"G3.6 Flash",true,6.5,43.0,100.0,GREEN,"",1146
+"sos pomidorowy do pizzy",g,100,7.0,40.0,1,"G3.5 Lite",true,7.5,63.0,100.0,GREEN,"",560
+"sos pomidorowy do pizzy",g,100,7.0,40.0,1,"G3.1 Lite",true,7.5,55.0,100.0,YELLOW,"",2128
+"sos pomidorowy do pizzy",g,100,7.0,40.0,1,"Sonnet",true,8.0,56.0,100.0,YELLOW,"",1628
+"sos pomidorowy do pizzy",g,100,7.0,40.0,1,"G3.7 Flash",true,6.2,48.0,100.0,GREEN,"",4021
+"sos pomidorowy do pizzy",g,100,7.0,40.0,2,"Haiku",true,7.0,50.0,100.0,YELLOW,"",1902
+"sos pomidorowy do pizzy",g,100,7.0,40.0,2,"G3.6 Flash",true,7.5,51.0,100.0,YELLOW,"",1205
+"sos pomidorowy do pizzy",g,100,7.0,40.0,2,"G3.5 Lite",true,8.5,65.0,100.0,GREEN,"",699
+"sos pomidorowy do pizzy",g,100,7.0,40.0,2,"G3.1 Lite",true,8.5,75.0,100.0,YELLOW,"",1036
+"sos pomidorowy do pizzy",g,100,7.0,40.0,2,"Sonnet",true,8.0,57.0,100.0,YELLOW,"",1065
+"sos pomidorowy do pizzy",g,100,7.0,40.0,2,"G3.7 Flash",true,6.2,48.0,100.0,GREEN,"",3954
+"barszcz ukraiński",g,100,8.0,37.0,1,"Haiku",true,3.5,38.0,100.0,YELLOW,"",1038
+"barszcz ukraiński",g,100,8.0,37.0,1,"G3.6 Flash",true,5.5,43.0,100.0,YELLOW,"",1017
+"barszcz ukraiński",g,100,8.0,37.0,1,"G3.5 Lite",true,7.5,60.0,100.0,GREEN,"",623
+"barszcz ukraiński",g,100,8.0,37.0,1,"G3.1 Lite",true,8.5,60.0,100.0,YELLOW,"",1424
+"barszcz ukraiński",g,100,8.0,37.0,1,"Sonnet",true,5.5,47.0,100.0,YELLOW,"",1000
+"barszcz ukraiński",g,100,8.0,37.0,1,"G3.7 Flash",true,6.1,47.0,100.0,YELLOW,"",3033
+"barszcz ukraiński",g,100,8.0,37.0,2,"Haiku",true,3.5,40.0,100.0,YELLOW,"",1010
+"barszcz ukraiński",g,100,8.0,37.0,2,"G3.6 Flash",true,6.2,46.0,100.0,YELLOW,"",1442
+"barszcz ukraiński",g,100,8.0,37.0,2,"G3.5 Lite",true,9.5,75.0,100.0,GREEN,"",635
+"barszcz ukraiński",g,100,8.0,37.0,2,"G3.1 Lite",true,7.5,58.0,100.0,YELLOW,"",1114
+"barszcz ukraiński",g,100,8.0,37.0,2,"Sonnet",true,5.5,47.0,100.0,YELLOW,"",954
+"barszcz ukraiński",g,100,8.0,37.0,2,"G3.7 Flash",true,5.6,45.0,100.0,YELLOW,"",4030
+"czekolada z orzechami",g,100,45.0,570.0,1,"Haiku",true,52.0,550.0,100.0,YELLOW,"",1358
+"czekolada z orzechami",g,100,45.0,570.0,1,"G3.6 Flash",true,48.0,550.0,100.0,GREEN,"",1179
+"czekolada z orzechami",g,100,45.0,570.0,1,"G3.5 Lite",true,53.0,535.0,100.0,GREEN,"",754
+"czekolada z orzechami",g,100,45.0,570.0,1,"G3.1 Lite",true,52.0,555.0,100.0,GREEN,"",1146
+"czekolada z orzechami",g,100,45.0,570.0,1,"Sonnet",true,50.0,545.0,100.0,YELLOW,"",1630
+"czekolada z orzechami",g,100,45.0,570.0,1,"G3.7 Flash",true,51.5,566.0,100.0,GREEN,"",2820
+"czekolada z orzechami",g,100,45.0,570.0,2,"Haiku",true,52.0,567.0,100.0,YELLOW,"",843
+"czekolada z orzechami",g,100,45.0,570.0,2,"G3.6 Flash",true,48.0,550.0,100.0,GREEN,"",1247
+"czekolada z orzechami",g,100,45.0,570.0,2,"G3.5 Lite",true,53.0,540.0,100.0,GREEN,"",611
+"czekolada z orzechami",g,100,45.0,570.0,2,"G3.1 Lite",true,52.0,560.0,100.0,GREEN,"",2245
+"czekolada z orzechami",g,100,45.0,570.0,2,"Sonnet",true,48.0,545.0,100.0,YELLOW,"",1024
+"czekolada z orzechami",g,100,45.0,570.0,2,"G3.7 Flash",true,51.0,560.0,100.0,GREEN,"",6109
+"tarta",g,100,18.0,274.0,1,"Haiku",true,24.0,270.0,100.0,YELLOW,"",882
+"tarta",g,100,18.0,274.0,1,"G3.6 Flash",true,28.5,277.0,100.0,YELLOW,"",1140
+"tarta",g,100,18.0,274.0,1,"G3.5 Lite",true,35.0,326.0,100.0,YELLOW,"",511
+"tarta",g,100,18.0,274.0,1,"G3.1 Lite",true,28.0,294.0,100.0,YELLOW,"",2356
+"tarta",g,100,18.0,274.0,1,"Sonnet",true,30.0,226.0,100.0,RED,"",953
+"tarta",g,100,18.0,274.0,1,"G3.7 Flash",true,28.5,277.0,100.0,YELLOW,"",3185
+"tarta",g,100,18.0,274.0,2,"Haiku",true,25.0,205.0,100.0,YELLOW,"",1827
+"tarta",g,100,18.0,274.0,2,"G3.6 Flash",true,22.5,226.0,100.0,YELLOW,"",1072
+"tarta",g,100,18.0,274.0,2,"G3.5 Lite",true,35.0,322.0,100.0,YELLOW,"",683
+"tarta",g,100,18.0,274.0,2,"G3.1 Lite",true,35.0,322.0,100.0,YELLOW,"",1161
+"tarta",g,100,18.0,274.0,2,"Sonnet",true,30.0,226.0,100.0,RED,"",980
+"tarta",g,100,18.0,274.0,2,"G3.7 Flash",true,28.0,269.0,100.0,YELLOW,"",1560
+"miód",g,100,80.0,0.0,1,"Haiku",true,82.4,329.0,100.0,GREEN,"",1009
+"miód",g,100,80.0,0.0,1,"G3.6 Flash",true,79.5,319.0,100.0,GREEN,"",996
+"miód",g,100,80.0,0.0,1,"G3.5 Lite",true,79.5,324.0,100.0,GREEN,"",585
+"miód",g,100,80.0,0.0,1,"G3.1 Lite",true,82.4,329.0,100.0,GREEN,"",2483
+"miód",g,100,80.0,0.0,1,"Sonnet",true,79.5,324.0,100.0,GREEN,"",1060
+"miód",g,100,80.0,0.0,1,"G3.7 Flash",true,82.4,331.0,100.0,GREEN,"",2218
+"miód",g,100,80.0,0.0,2,"Haiku",true,82.4,329.0,100.0,GREEN,"",903
+"miód",g,100,80.0,0.0,2,"G3.6 Flash",true,79.5,319.0,100.0,GREEN,"",936
+"miód",g,100,80.0,0.0,2,"G3.5 Lite",true,79.5,324.0,100.0,GREEN,"",645
+"miód",g,100,80.0,0.0,2,"G3.1 Lite",true,81.5,329.0,100.0,GREEN,"",2835
+"miód",g,100,80.0,0.0,2,"Sonnet",true,79.5,324.0,100.0,GREEN,"",954
+"miód",g,100,80.0,0.0,2,"G3.7 Flash",true,82.4,331.0,100.0,GREEN,"",1981
+"fasolka szparagowa",g,100,5.0,33.0,1,"Haiku",true,4.0,24.0,100.0,GREEN,"",1289
+"fasolka szparagowa",g,100,5.0,33.0,1,"G3.6 Flash",true,3.3,31.0,100.0,GREEN,"",1191
+"fasolka szparagowa",g,100,5.0,33.0,1,"G3.5 Lite",true,4.5,27.0,100.0,GREEN,"",746
+"fasolka szparagowa",g,100,5.0,33.0,1,"G3.1 Lite",true,4.5,26.0,100.0,GREEN,"",1085
+"fasolka szparagowa",g,100,5.0,33.0,1,"Sonnet",true,3.6,22.0,100.0,GREEN,"",911
+"fasolka szparagowa",g,100,5.0,33.0,1,"G3.7 Flash",true,4.1,31.0,100.0,GREEN,"",6906
+"fasolka szparagowa",g,100,5.0,33.0,2,"Haiku",true,4.0,25.0,100.0,GREEN,"",1390
+"fasolka szparagowa",g,100,5.0,33.0,2,"G3.6 Flash",true,3.3,31.0,100.0,GREEN,"",947
+"fasolka szparagowa",g,100,5.0,33.0,2,"G3.5 Lite",true,4.5,31.0,100.0,GREEN,"",753
+"fasolka szparagowa",g,100,5.0,33.0,2,"G3.1 Lite",true,7.0,31.0,100.0,GREEN,"",1468
+"fasolka szparagowa",g,100,5.0,33.0,2,"Sonnet",true,3.6,24.0,100.0,GREEN,"",1080
+"fasolka szparagowa",g,100,5.0,33.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12001
+"pasta wawrzyniec z grillowanym bakłażanem",g,100,6.0,213.0,1,"Haiku",true,6.0,119.0,100.0,YELLOW,"",2688
+"pasta wawrzyniec z grillowanym bakłażanem",g,100,6.0,213.0,1,"G3.6 Flash",true,8.0,226.0,100.0,GREEN,"",1110
+"pasta wawrzyniec z grillowanym bakłażanem",g,100,6.0,213.0,1,"G3.5 Lite",true,15.0,266.0,100.0,GREEN,"",577
+"pasta wawrzyniec z grillowanym bakłażanem",g,100,6.0,213.0,1,"G3.1 Lite",true,16.0,260.0,100.0,GREEN,"",2878
+"pasta wawrzyniec z grillowanym bakłażanem",g,100,6.0,213.0,1,"Sonnet",true,4.5,134.0,100.0,RED,"",1067
+"pasta wawrzyniec z grillowanym bakłażanem",g,100,6.0,213.0,1,"G3.7 Flash",true,6.8,272.0,100.0,GREEN,"",3151
+"pasta wawrzyniec z grillowanym bakłażanem",g,100,6.0,213.0,2,"Haiku",true,6.0,122.0,100.0,YELLOW,"",2358
+"pasta wawrzyniec z grillowanym bakłażanem",g,100,6.0,213.0,2,"G3.6 Flash",true,8.5,310.0,100.0,GREEN,"",1228
+"pasta wawrzyniec z grillowanym bakłażanem",g,100,6.0,213.0,2,"G3.5 Lite",true,14.0,254.0,100.0,GREEN,"",695
+"pasta wawrzyniec z grillowanym bakłażanem",g,100,6.0,213.0,2,"G3.1 Lite",true,16.0,225.0,100.0,GREEN,"",2349
+"pasta wawrzyniec z grillowanym bakłażanem",g,100,6.0,213.0,2,"Sonnet",true,4.5,126.0,100.0,RED,"",1134
+"pasta wawrzyniec z grillowanym bakłażanem",g,100,6.0,213.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12006
+"pasta wawrzyniec z suszonymi pomidorami żurawiną",g,100,11.0,244.0,1,"Haiku",true,15.0,180.0,100.0,YELLOW,"",2928
+"pasta wawrzyniec z suszonymi pomidorami żurawiną",g,100,11.0,244.0,1,"G3.6 Flash",true,11.0,269.0,100.0,GREEN,"",1385
+"pasta wawrzyniec z suszonymi pomidorami żurawiną",g,100,11.0,244.0,1,"G3.5 Lite",true,25.0,300.0,100.0,GREEN,"",764
+"pasta wawrzyniec z suszonymi pomidorami żurawiną",g,100,11.0,244.0,1,"G3.1 Lite",true,19.5,335.0,100.0,GREEN,"",2120
+"pasta wawrzyniec z suszonymi pomidorami żurawiną",g,100,11.0,244.0,1,"Sonnet",true,9.0,187.0,100.0,RED,"",1425
+"pasta wawrzyniec z suszonymi pomidorami żurawiną",g,100,11.0,244.0,1,"G3.7 Flash",true,18.0,306.0,100.0,GREEN,"",4456
+"pasta wawrzyniec z suszonymi pomidorami żurawiną",g,100,11.0,244.0,2,"Haiku",true,15.0,215.0,100.0,YELLOW,"",2375
+"pasta wawrzyniec z suszonymi pomidorami żurawiną",g,100,11.0,244.0,2,"G3.6 Flash",true,16.0,280.0,100.0,GREEN,"",1440
+"pasta wawrzyniec z suszonymi pomidorami żurawiną",g,100,11.0,244.0,2,"G3.5 Lite",true,24.0,278.0,100.0,GREEN,"",709
+"pasta wawrzyniec z suszonymi pomidorami żurawiną",g,100,11.0,244.0,2,"G3.1 Lite",true,16.0,335.0,100.0,GREEN,"",1295
+"pasta wawrzyniec z suszonymi pomidorami żurawiną",g,100,11.0,244.0,2,"Sonnet",true,12.0,184.0,100.0,RED,"",1513
+"pasta wawrzyniec z suszonymi pomidorami żurawiną",g,100,11.0,244.0,2,"G3.7 Flash",true,14.0,297.0,100.0,GREEN,"",4202
+"pasta wawrzyniec z burakiem nutą goździka",g,100,11.0,248.0,1,"Haiku",true,10.0,135.0,100.0,RED,"",2916
+"pasta wawrzyniec z burakiem nutą goździka",g,100,11.0,248.0,1,"G3.6 Flash",true,6.2,181.0,100.0,GREEN,"",1440
+"pasta wawrzyniec z burakiem nutą goździka",g,100,11.0,248.0,1,"G3.5 Lite",true,18.0,228.0,100.0,YELLOW,"",614
+"pasta wawrzyniec z burakiem nutą goździka",g,100,11.0,248.0,1,"G3.1 Lite",true,16.5,196.0,100.0,GREEN,"",1891
+"pasta wawrzyniec z burakiem nutą goździka",g,100,11.0,248.0,1,"Sonnet",false,,,,,"",1464
+"pasta wawrzyniec z burakiem nutą goździka",g,100,11.0,248.0,1,"G3.7 Flash",true,7.8,298.0,100.0,GREEN,"",11302
+"pasta wawrzyniec z burakiem nutą goździka",g,100,11.0,248.0,2,"Haiku",true,10.0,128.0,100.0,RED,"",2712
+"pasta wawrzyniec z burakiem nutą goździka",g,100,11.0,248.0,2,"G3.6 Flash",true,7.3,232.0,100.0,GREEN,"",1977
+"pasta wawrzyniec z burakiem nutą goździka",g,100,11.0,248.0,2,"G3.5 Lite",true,16.0,240.0,100.0,YELLOW,"",599
+"pasta wawrzyniec z burakiem nutą goździka",g,100,11.0,248.0,2,"G3.1 Lite",true,16.0,188.0,100.0,GREEN,"",3193
+"pasta wawrzyniec z burakiem nutą goździka",g,100,11.0,248.0,2,"Sonnet",false,,,,,"",1207
+"pasta wawrzyniec z burakiem nutą goździka",g,100,11.0,248.0,2,"G3.7 Flash",true,8.6,294.0,100.0,GREEN,"",6082
+"czekolada",g,100,58.0,530.0,1,"Haiku",true,56.0,550.0,100.0,YELLOW,"",953
+"czekolada",g,100,58.0,530.0,1,"G3.6 Flash",true,56.5,541.0,100.0,GREEN,"",1095
+"czekolada",g,100,58.0,530.0,1,"G3.5 Lite",true,59.0,535.0,100.0,GREEN,"",587
+"czekolada",g,100,58.0,530.0,1,"G3.1 Lite",true,59.0,535.0,100.0,GREEN,"",936
+"czekolada",g,100,58.0,530.0,1,"Sonnet",true,56.0,540.0,100.0,YELLOW,"",1730
+"czekolada",g,100,58.0,530.0,1,"G3.7 Flash",true,56.5,539.0,100.0,YELLOW,"",2592
+"czekolada",g,100,58.0,530.0,2,"Haiku",true,56.0,545.0,100.0,YELLOW,"",943
+"czekolada",g,100,58.0,530.0,2,"G3.6 Flash",true,56.5,539.0,100.0,GREEN,"",1258
+"czekolada",g,100,58.0,530.0,2,"G3.5 Lite",true,56.0,535.0,100.0,GREEN,"",584
+"czekolada",g,100,58.0,530.0,2,"G3.1 Lite",true,56.0,540.0,100.0,GREEN,"",2327
+"czekolada",g,100,58.0,530.0,2,"Sonnet",true,56.0,545.0,100.0,YELLOW,"",1035
+"czekolada",g,100,58.0,530.0,2,"G3.7 Flash",true,56.0,535.0,100.0,GREEN,"",1816
+"pyzy z mięsem",g,100,27.0,146.0,1,"Haiku",true,21.0,162.0,100.0,YELLOW,"",2257
+"pyzy z mięsem",g,100,27.0,146.0,1,"G3.6 Flash",true,28.0,170.0,100.0,YELLOW,"",1278
+"pyzy z mięsem",g,100,27.0,146.0,1,"G3.5 Lite",true,26.5,180.0,100.0,GREEN,"",710
+"pyzy z mięsem",g,100,27.0,146.0,1,"G3.1 Lite",true,22.0,155.0,100.0,YELLOW,"",3091
+"pyzy z mięsem",g,100,27.0,146.0,1,"Sonnet",true,26.0,173.0,100.0,YELLOW,"",977
+"pyzy z mięsem",g,100,27.0,146.0,1,"G3.7 Flash",true,25.0,160.0,100.0,GREEN,"",4055
+"pyzy z mięsem",g,100,27.0,146.0,2,"Haiku",true,22.0,166.0,100.0,YELLOW,"",1960
+"pyzy z mięsem",g,100,27.0,146.0,2,"G3.6 Flash",true,25.2,157.0,100.0,YELLOW,"",1099
+"pyzy z mięsem",g,100,27.0,146.0,2,"G3.5 Lite",true,26.5,165.0,100.0,YELLOW,"",722
+"pyzy z mięsem",g,100,27.0,146.0,2,"G3.1 Lite",true,26.5,161.0,100.0,YELLOW,"",2609
+"pyzy z mięsem",g,100,27.0,146.0,2,"Sonnet",true,28.0,176.0,100.0,YELLOW,"",966
+"pyzy z mięsem",g,100,27.0,146.0,2,"G3.7 Flash",true,25.0,165.0,100.0,GREEN,"",1999
+"Czereśnie",g,100,13.0,63.0,1,"Haiku",true,16.0,63.0,100.0,GREEN,"",844
+"Czereśnie",g,100,13.0,63.0,1,"G3.6 Flash",true,13.3,63.0,100.0,GREEN,"",1288
+"Czereśnie",g,100,13.0,63.0,1,"G3.5 Lite",true,14.2,63.0,100.0,GREEN,"",651
+"Czereśnie",g,100,13.0,63.0,1,"G3.1 Lite",true,12.2,63.0,100.0,GREEN,"",1334
+"Czereśnie",g,100,13.0,63.0,1,"Sonnet",true,14.6,63.0,100.0,GREEN,"",1544
+"Czereśnie",g,100,13.0,63.0,1,"G3.7 Flash",true,13.3,63.0,100.0,GREEN,"",1413
+"Czereśnie",g,100,13.0,63.0,2,"Haiku",true,16.0,63.0,100.0,GREEN,"",898
+"Czereśnie",g,100,13.0,63.0,2,"G3.6 Flash",true,13.3,63.0,100.0,GREEN,"",1342
+"Czereśnie",g,100,13.0,63.0,2,"G3.5 Lite",true,14.2,63.0,100.0,GREEN,"",623
+"Czereśnie",g,100,13.0,63.0,2,"G3.1 Lite",true,16.0,63.0,100.0,GREEN,"",3200
+"Czereśnie",g,100,13.0,63.0,2,"Sonnet",true,14.0,63.0,100.0,GREEN,"",1347
+"Czereśnie",g,100,13.0,63.0,2,"G3.7 Flash",true,13.3,63.0,100.0,GREEN,"",2201
+"spaghetti pełnoziarniste z mięsem drobiowym",g,100,16.0,150.0,1,"Haiku",true,13.0,123.0,100.0,YELLOW,"",2302
+"spaghetti pełnoziarniste z mięsem drobiowym",g,100,16.0,150.0,1,"G3.6 Flash",true,15.2,129.0,100.0,YELLOW,"",1253
+"spaghetti pełnoziarniste z mięsem drobiowym",g,100,16.0,150.0,1,"G3.5 Lite",true,22.5,165.0,100.0,YELLOW,"",620
+"spaghetti pełnoziarniste z mięsem drobiowym",g,100,16.0,150.0,1,"G3.1 Lite",true,18.5,145.0,100.0,YELLOW,"",2007
+"spaghetti pełnoziarniste z mięsem drobiowym",g,100,16.0,150.0,1,"Sonnet",true,16.5,128.0,100.0,YELLOW,"",1301
+"spaghetti pełnoziarniste z mięsem drobiowym",g,100,16.0,150.0,1,"G3.7 Flash",true,16.5,135.0,100.0,YELLOW,"",1722
+"spaghetti pełnoziarniste z mięsem drobiowym",g,100,16.0,150.0,2,"Haiku",true,14.0,120.0,100.0,YELLOW,"",976
+"spaghetti pełnoziarniste z mięsem drobiowym",g,100,16.0,150.0,2,"G3.6 Flash",true,16.5,125.0,100.0,YELLOW,"",2369
+"spaghetti pełnoziarniste z mięsem drobiowym",g,100,16.0,150.0,2,"G3.5 Lite",true,22.5,161.0,100.0,YELLOW,"",657
+"spaghetti pełnoziarniste z mięsem drobiowym",g,100,16.0,150.0,2,"G3.1 Lite",true,18.5,145.0,100.0,YELLOW,"",1691
+"spaghetti pełnoziarniste z mięsem drobiowym",g,100,16.0,150.0,2,"Sonnet",true,17.5,135.0,100.0,YELLOW,"",1555
+"spaghetti pełnoziarniste z mięsem drobiowym",g,100,16.0,150.0,2,"G3.7 Flash",true,16.2,134.0,100.0,YELLOW,"",2499
+"borówki amerykańskie",g,100,14.0,57.0,1,"Haiku",true,12.0,57.0,100.0,GREEN,"",981
+"borówki amerykańskie",g,100,14.0,57.0,1,"G3.6 Flash",true,12.1,57.0,100.0,GREEN,"",1307
+"borówki amerykańskie",g,100,14.0,57.0,1,"G3.5 Lite",true,12.1,57.0,100.0,GREEN,"",769
+"borówki amerykańskie",g,100,14.0,57.0,1,"G3.1 Lite",true,12.1,57.0,100.0,GREEN,"",2601
+"borówki amerykańskie",g,100,14.0,57.0,1,"Sonnet",true,12.1,57.0,100.0,GREEN,"",1241
+"borówki amerykańskie",g,100,14.0,57.0,1,"G3.7 Flash",true,12.1,57.0,100.0,GREEN,"",2320
+"borówki amerykańskie",g,100,14.0,57.0,2,"Haiku",true,12.0,57.0,100.0,GREEN,"",1038
+"borówki amerykańskie",g,100,14.0,57.0,2,"G3.6 Flash",true,12.2,57.0,100.0,GREEN,"",846
+"borówki amerykańskie",g,100,14.0,57.0,2,"G3.5 Lite",true,12.2,57.0,100.0,GREEN,"",733
+"borówki amerykańskie",g,100,14.0,57.0,2,"G3.1 Lite",true,12.2,57.0,100.0,GREEN,"",1374
+"borówki amerykańskie",g,100,14.0,57.0,2,"Sonnet",true,12.1,57.0,100.0,GREEN,"",1148
+"borówki amerykańskie",g,100,14.0,57.0,2,"G3.7 Flash",true,12.1,57.0,100.0,GREEN,"",3710
+"Zupa kalafiorowa",g,100,5.0,63.0,1,"Haiku",true,4.0,49.0,100.0,YELLOW,"",2200
+"Zupa kalafiorowa",g,100,5.0,63.0,1,"G3.6 Flash",true,2.5,31.0,100.0,YELLOW,"",1368
+"Zupa kalafiorowa",g,100,5.0,63.0,1,"G3.5 Lite",true,5.5,59.0,100.0,YELLOW,"",594
+"Zupa kalafiorowa",g,100,5.0,63.0,1,"G3.1 Lite",true,6.5,55.0,100.0,YELLOW,"",9523
+"Zupa kalafiorowa",g,100,5.0,63.0,1,"Sonnet",true,3.5,38.0,100.0,YELLOW,"",1457
+"Zupa kalafiorowa",g,100,5.0,63.0,1,"G3.7 Flash",true,3.2,34.0,100.0,YELLOW,"",5310
+"Zupa kalafiorowa",g,100,5.0,63.0,2,"Haiku",true,4.5,46.0,100.0,YELLOW,"",2195
+"Zupa kalafiorowa",g,100,5.0,63.0,2,"G3.6 Flash",true,2.5,31.0,100.0,YELLOW,"",1162
+"Zupa kalafiorowa",g,100,5.0,63.0,2,"G3.5 Lite",true,5.5,60.0,100.0,GREEN,"",612
+"Zupa kalafiorowa",g,100,5.0,63.0,2,"G3.1 Lite",true,6.5,63.0,100.0,YELLOW,"",1687
+"Zupa kalafiorowa",g,100,5.0,63.0,2,"Sonnet",true,3.5,36.0,100.0,YELLOW,"",1067
+"Zupa kalafiorowa",g,100,5.0,63.0,2,"G3.7 Flash",true,3.3,34.2,100.0,YELLOW,"",2749
+"pizza Guseppe",g,100,28.0,213.0,1,"Haiku",true,29.0,250.0,100.0,YELLOW,"",1718
+"pizza Guseppe",g,100,28.0,213.0,1,"G3.6 Flash",true,31.0,240.0,100.0,GREEN,"",1056
+"pizza Guseppe",g,100,28.0,213.0,1,"G3.5 Lite",true,28.0,250.0,100.0,GREEN,"",643
+"pizza Guseppe",g,100,28.0,213.0,1,"G3.1 Lite",true,25.0,220.0,100.0,GREEN,"",1064
+"pizza Guseppe",g,100,28.0,213.0,1,"Sonnet",true,28.0,233.0,100.0,YELLOW,"",1586
+"pizza Guseppe",g,100,28.0,213.0,1,"G3.7 Flash",true,31.0,245.0,100.0,GREEN,"",2330
+"pizza Guseppe",g,100,28.0,213.0,2,"Haiku",true,30.0,254.0,100.0,YELLOW,"",1706
+"pizza Guseppe",g,100,28.0,213.0,2,"G3.6 Flash",true,31.0,245.0,100.0,GREEN,"",1326
+"pizza Guseppe",g,100,28.0,213.0,2,"G3.5 Lite",true,28.0,240.0,100.0,GREEN,"",608
+"pizza Guseppe",g,100,28.0,213.0,2,"G3.1 Lite",true,23.0,210.0,100.0,GREEN,"",1509
+"pizza Guseppe",g,100,28.0,213.0,2,"Sonnet",true,27.0,229.0,100.0,YELLOW,"",1110
+"pizza Guseppe",g,100,28.0,213.0,2,"G3.7 Flash",true,29.5,241.4,100.0,GREEN,"",4169
+"kebab pita mieszany",sztuka,1,54.0,567.0,1,"Haiku",true,38.0,510.0,400.0,YELLOW,"",1766
+"kebab pita mieszany",sztuka,1,54.0,567.0,1,"G3.6 Flash",true,75.0,740.0,450.0,YELLOW,"",1252
+"kebab pita mieszany",sztuka,1,54.0,567.0,1,"G3.5 Lite",true,55.0,565.0,350.0,YELLOW,"",536
+"kebab pita mieszany",sztuka,1,54.0,567.0,1,"G3.1 Lite",true,45.0,572.0,350.0,YELLOW,"",2395
+"kebab pita mieszany",sztuka,1,54.0,567.0,1,"Sonnet",true,55.0,630.0,400.0,YELLOW,"",947
+"kebab pita mieszany",sztuka,1,54.0,567.0,1,"G3.7 Flash",true,68.5,750.0,450.0,YELLOW,"",2164
+"kebab pita mieszany",sztuka,1,54.0,567.0,2,"Haiku",true,38.0,510.0,350.0,YELLOW,"",959
+"kebab pita mieszany",sztuka,1,54.0,567.0,2,"G3.6 Flash",true,75.0,740.0,450.0,YELLOW,"",1424
+"kebab pita mieszany",sztuka,1,54.0,567.0,2,"G3.5 Lite",true,55.0,565.0,350.0,YELLOW,"",528
+"kebab pita mieszany",sztuka,1,54.0,567.0,2,"G3.1 Lite",true,45.0,545.0,350.0,YELLOW,"",2213
+"kebab pita mieszany",sztuka,1,54.0,567.0,2,"Sonnet",true,55.0,625.0,400.0,YELLOW,"",957
+"kebab pita mieszany",sztuka,1,54.0,567.0,2,"G3.7 Flash",true,74.5,774.0,450.0,YELLOW,"",2053
+"orzeszki ziemne",garść,1,4.0,185.0,1,"Haiku",true,2.4,172.0,30.0,GREEN,"",2944
+"orzeszki ziemne",garść,1,4.0,185.0,1,"G3.6 Flash",true,4.8,177.6,30.0,GREEN,"",1332
+"orzeszki ziemne",garść,1,4.0,185.0,1,"G3.5 Lite",true,8.5,327.0,50.0,GREEN,"",554
+"orzeszki ziemne",garść,1,4.0,185.0,1,"G3.1 Lite",true,4.8,177.0,30.0,GREEN,"",1662
+"orzeszki ziemne",garść,1,4.0,185.0,1,"Sonnet",true,3.0,167.0,30.0,GREEN,"",927
+"orzeszki ziemne",garść,1,4.0,185.0,1,"G3.7 Flash",true,3.5,178.0,30.0,GREEN,"",2200
+"orzeszki ziemne",garść,1,4.0,185.0,2,"Haiku",true,2.3,172.0,30.0,GREEN,"",2152
+"orzeszki ziemne",garść,1,4.0,185.0,2,"G3.6 Flash",true,4.8,179.0,30.0,GREEN,"",1177
+"orzeszki ziemne",garść,1,4.0,185.0,2,"G3.5 Lite",true,4.6,164.0,30.0,GREEN,"",567
+"orzeszki ziemne",garść,1,4.0,185.0,2,"G3.1 Lite",true,4.5,175.0,30.0,GREEN,"",2647
+"orzeszki ziemne",garść,1,4.0,185.0,2,"Sonnet",true,3.0,170.0,30.0,GREEN,"",998
+"orzeszki ziemne",garść,1,4.0,185.0,2,"G3.7 Flash",true,3.5,178.0,30.0,GREEN,"",2260
+"Zupka zupa chińska vifon złoty kurczak",sztuka,1,41.0,320.0,1,"Haiku",true,42.0,305.0,70.0,YELLOW,"",2794
+"Zupka zupa chińska vifon złoty kurczak",sztuka,1,41.0,320.0,1,"G3.6 Flash",true,42.5,337.0,70.0,GREEN,"",1256
+"Zupka zupa chińska vifon złoty kurczak",sztuka,1,41.0,320.0,1,"G3.5 Lite",false,,,,,"nierealna waga porcji: 70.0 g",613
+"Zupka zupa chińska vifon złoty kurczak",sztuka,1,41.0,320.0,1,"G3.1 Lite",false,,,,,"nierealna waga porcji: 70.0 g",1307
+"Zupka zupa chińska vifon złoty kurczak",sztuka,1,41.0,320.0,1,"Sonnet",true,41.0,233.0,65.0,YELLOW,"",1018
+"Zupka zupa chińska vifon złoty kurczak",sztuka,1,41.0,320.0,1,"G3.7 Flash",true,42.0,310.0,70.0,GREEN,"",2550
+"Zupka zupa chińska vifon złoty kurczak",sztuka,1,41.0,320.0,2,"Haiku",true,40.0,285.0,70.0,YELLOW,"",3202
+"Zupka zupa chińska vifon złoty kurczak",sztuka,1,41.0,320.0,2,"G3.6 Flash",true,43.2,340.0,70.0,GREEN,"",1200
+"Zupka zupa chińska vifon złoty kurczak",sztuka,1,41.0,320.0,2,"G3.5 Lite",false,,,,,"nierealna waga porcji: 70.0 g",613
+"Zupka zupa chińska vifon złoty kurczak",sztuka,1,41.0,320.0,2,"G3.1 Lite",true,44.0,290.0,70.0,GREEN,"",2532
+"Zupka zupa chińska vifon złoty kurczak",sztuka,1,41.0,320.0,2,"Sonnet",true,40.0,340.0,67.0,YELLOW,"",983
+"Zupka zupa chińska vifon złoty kurczak",sztuka,1,41.0,320.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12002
+"płatki orkiszowe gotowane",łyżeczka,1,2.0,12.0,1,"Haiku",true,0.9,5.0,7.0,YELLOW,"",3402
+"płatki orkiszowe gotowane",łyżeczka,1,2.0,12.0,1,"G3.6 Flash",true,0.7,4.0,5.0,YELLOW,"",1906
+"płatki orkiszowe gotowane",łyżeczka,1,2.0,12.0,1,"G3.5 Lite",true,3.5,18.0,10.0,GREEN,"",772
+"płatki orkiszowe gotowane",łyżeczka,1,2.0,12.0,1,"G3.1 Lite",true,2.5,13.0,15.0,YELLOW,"",1457
+"płatki orkiszowe gotowane",łyżeczka,1,2.0,12.0,1,"Sonnet",true,2.5,13.4,15.0,YELLOW,"",1375
+"płatki orkiszowe gotowane",łyżeczka,1,2.0,12.0,1,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12001
+"płatki orkiszowe gotowane",łyżeczka,1,2.0,12.0,2,"Haiku",true,2.3,13.0,15.0,YELLOW,"",3314
+"płatki orkiszowe gotowane",łyżeczka,1,2.0,12.0,2,"G3.6 Flash",true,0.8,5.0,5.0,YELLOW,"",1292
+"płatki orkiszowe gotowane",łyżeczka,1,2.0,12.0,2,"G3.5 Lite",true,4.0,21.0,15.0,GREEN,"",583
+"płatki orkiszowe gotowane",łyżeczka,1,2.0,12.0,2,"G3.1 Lite",true,1.5,8.5,10.0,YELLOW,"",1559
+"płatki orkiszowe gotowane",łyżeczka,1,2.0,12.0,2,"Sonnet",true,2.5,13.0,15.0,YELLOW,"",1089
+"płatki orkiszowe gotowane",łyżeczka,1,2.0,12.0,2,"G3.7 Flash",true,1.5,9.0,8.0,GREEN,"",2326
+"miód",łyżeczka,1,10.0,0.0,1,"Haiku",true,5.7,21.5,7.0,GREEN,"",925
+"miód",łyżeczka,1,10.0,0.0,1,"G3.6 Flash",true,8.1,32.0,10.0,GREEN,"",874
+"miód",łyżeczka,1,10.0,0.0,1,"G3.5 Lite",true,7.9,32.4,10.0,GREEN,"",485
+"miód",łyżeczka,1,10.0,0.0,1,"G3.1 Lite",true,6.0,24.0,7.0,GREEN,"",2882
+"miód",łyżeczka,1,10.0,0.0,1,"Sonnet",true,6.8,26.0,8.0,GREEN,"",881
+"miód",łyżeczka,1,10.0,0.0,1,"G3.7 Flash",true,9.7,39.0,12.0,GREEN,"",3520
+"miód",łyżeczka,1,10.0,0.0,2,"Haiku",true,5.7,21.5,7.0,GREEN,"",911
+"miód",łyżeczka,1,10.0,0.0,2,"G3.6 Flash",true,8.2,33.0,10.0,GREEN,"",1242
+"miód",łyżeczka,1,10.0,0.0,2,"G3.5 Lite",true,7.9,32.4,10.0,GREEN,"",591
+"miód",łyżeczka,1,10.0,0.0,2,"G3.1 Lite",true,6.4,26.0,8.0,GREEN,"",3471
+"miód",łyżeczka,1,10.0,0.0,2,"Sonnet",true,6.8,26.0,8.0,GREEN,"",890
+"miód",łyżeczka,1,10.0,0.0,2,"G3.7 Flash",true,9.8,40.0,12.0,GREEN,"",2299
+"Cukierek",sztuka,1,8.0,82.0,1,"Haiku",true,5.0,22.0,6.0,YELLOW,"",1788
+"Cukierek",sztuka,1,8.0,82.0,1,"G3.6 Flash",true,6.8,36.0,8.0,YELLOW,"",1199
+"Cukierek",sztuka,1,8.0,82.0,1,"G3.5 Lite",true,4.5,18.0,5.0,YELLOW,"",590
+"Cukierek",sztuka,1,8.0,82.0,1,"G3.1 Lite",true,4.5,18.0,5.0,YELLOW,"",10788
+"Cukierek",sztuka,1,8.0,82.0,1,"Sonnet",false,,,,,"nierealna waga porcji: 6.0 g",1423
+"Cukierek",sztuka,1,8.0,82.0,1,"G3.7 Flash",true,4.9,20.0,5.0,YELLOW,"",1929
+"Cukierek",sztuka,1,8.0,82.0,2,"Haiku",true,6.5,29.0,8.0,YELLOW,"",2200
+"Cukierek",sztuka,1,8.0,82.0,2,"G3.6 Flash",true,6.8,33.0,8.0,YELLOW,"",1339
+"Cukierek",sztuka,1,8.0,82.0,2,"G3.5 Lite",true,4.5,20.0,5.0,YELLOW,"",564
+"Cukierek",sztuka,1,8.0,82.0,2,"G3.1 Lite",true,7.5,35.0,8.0,YELLOW,"",1222
+"Cukierek",sztuka,1,8.0,82.0,2,"Sonnet",true,5.0,24.0,6.0,YELLOW,"",934
+"Cukierek",sztuka,1,8.0,82.0,2,"G3.7 Flash",true,6.8,30.0,7.5,YELLOW,"",1815
+"ciastko bonitki kruszynki",sztuka,1,14.0,131.0,1,"Haiku",true,5.2,38.5,8.0,YELLOW,"",3259
+"ciastko bonitki kruszynki",sztuka,1,14.0,131.0,1,"G3.6 Flash",true,8.8,70.0,13.5,GREEN,"",1276
+"ciastko bonitki kruszynki",sztuka,1,14.0,131.0,1,"G3.5 Lite",true,12.5,93.0,20.0,YELLOW,"",647
+"ciastko bonitki kruszynki",sztuka,1,14.0,131.0,1,"G3.1 Lite",true,7.2,61.0,12.0,GREEN,"",1194
+"ciastko bonitki kruszynki",sztuka,1,14.0,131.0,1,"Sonnet",false,,,,,"nierealna waga porcji: 12.0 g",1004
+"ciastko bonitki kruszynki",sztuka,1,14.0,131.0,1,"G3.7 Flash",true,9.3,75.0,15.0,GREEN,"",7983
+"ciastko bonitki kruszynki",sztuka,1,14.0,131.0,2,"Haiku",false,,,,,"nierealna waga porcji: 10.0 g",2312
+"ciastko bonitki kruszynki",sztuka,1,14.0,131.0,2,"G3.6 Flash",true,11.2,93.0,18.0,GREEN,"",1236
+"ciastko bonitki kruszynki",sztuka,1,14.0,131.0,2,"G3.5 Lite",true,6.2,48.0,10.0,GREEN,"",540
+"ciastko bonitki kruszynki",sztuka,1,14.0,131.0,2,"G3.1 Lite",true,7.6,65.0,12.5,GREEN,"",1197
+"ciastko bonitki kruszynki",sztuka,1,14.0,131.0,2,"Sonnet",false,,,,,"nierealna waga porcji: 12.0 g",1008
+"ciastko bonitki kruszynki",sztuka,1,14.0,131.0,2,"G3.7 Flash",true,8.3,67.0,13.0,GREEN,"",3985
+"kabanos",sztuka,1,0.0,49.0,1,"Haiku",true,0.4,106.0,25.0,YELLOW,"",2827
+"kabanos",sztuka,1,0.0,49.0,1,"G3.6 Flash",true,0.6,95.0,25.0,GREEN,"",1032
+"kabanos",sztuka,1,0.0,49.0,1,"G3.5 Lite",true,0.5,170.0,25.0,GREEN,"",567
+"kabanos",sztuka,1,0.0,49.0,1,"G3.1 Lite",true,0.3,110.0,25.0,GREEN,"",1266
+"kabanos",sztuka,1,0.0,49.0,1,"Sonnet",true,0.5,150.0,25.0,YELLOW,"",941
+"kabanos",sztuka,1,0.0,49.0,1,"G3.7 Flash",true,0.7,117.0,25.0,GREEN,"",2337
+"kabanos",sztuka,1,0.0,49.0,2,"Haiku",true,0.5,114.0,25.0,YELLOW,"",2383
+"kabanos",sztuka,1,0.0,49.0,2,"G3.6 Flash",true,0.6,93.0,20.0,GREEN,"",1061
+"kabanos",sztuka,1,0.0,49.0,2,"G3.5 Lite",false,,,,,"nierealna waga porcji: 20.0 g",621
+"kabanos",sztuka,1,0.0,49.0,2,"G3.1 Lite",true,0.3,84.4,25.0,GREEN,"",1444
+"kabanos",sztuka,1,0.0,49.0,2,"Sonnet",true,0.3,150.0,25.0,YELLOW,"",983
+"kabanos",sztuka,1,0.0,49.0,2,"G3.7 Flash",true,0.6,123.0,25.0,YELLOW,"",3262
+"bułka grahamka",sztuka,1,45.0,236.0,1,"Haiku",true,27.3,150.0,65.0,GREEN,"",2148
+"bułka grahamka",sztuka,1,45.0,236.0,1,"G3.6 Flash",true,36.3,194.0,70.0,GREEN,"",1339
+"bułka grahamka",sztuka,1,45.0,236.0,1,"G3.5 Lite",true,42.5,220.0,70.0,GREEN,"",607
+"bułka grahamka",sztuka,1,45.0,236.0,1,"G3.1 Lite",true,42.5,220.0,85.0,GREEN,"",3677
+"bułka grahamka",sztuka,1,45.0,236.0,1,"Sonnet",true,33.0,181.0,70.0,GREEN,"",1236
+"bułka grahamka",sztuka,1,45.0,236.0,1,"G3.7 Flash",true,35.2,179.0,70.0,GREEN,"",2972
+"bułka grahamka",sztuka,1,45.0,236.0,2,"Haiku",true,28.0,147.0,65.0,GREEN,"",2478
+"bułka grahamka",sztuka,1,45.0,236.0,2,"G3.6 Flash",true,32.4,177.0,70.0,GREEN,"",1436
+"bułka grahamka",sztuka,1,45.0,236.0,2,"G3.5 Lite",true,42.5,210.0,70.0,GREEN,"",630
+"bułka grahamka",sztuka,1,45.0,236.0,2,"G3.1 Lite",true,34.0,185.0,70.0,GREEN,"",8316
+"bułka grahamka",sztuka,1,45.0,236.0,2,"Sonnet",true,33.0,182.0,70.0,GREEN,"",1262
+"bułka grahamka",sztuka,1,45.0,236.0,2,"G3.7 Flash",true,36.1,178.0,70.0,GREEN,"",8843
+"knoppers baton orzechowy",sztuka,1,22.0,219.0,1,"Haiku",true,10.0,130.0,25.0,GREEN,"",2278
+"knoppers baton orzechowy",sztuka,1,22.0,219.0,1,"G3.6 Flash",true,21.4,215.0,40.0,GREEN,"",1225
+"knoppers baton orzechowy",sztuka,1,22.0,219.0,1,"G3.5 Lite",true,16.5,174.0,40.0,GREEN,"",530
+"knoppers baton orzechowy",sztuka,1,22.0,219.0,1,"G3.1 Lite",true,18.4,216.0,40.0,GREEN,"",2473
+"knoppers baton orzechowy",sztuka,1,22.0,219.0,1,"Sonnet",false,,,,,"nierealna waga porcji: 25.0 g",1627
+"knoppers baton orzechowy",sztuka,1,22.0,219.0,1,"G3.7 Flash",true,21.4,219.0,40.0,GREEN,"",6095
+"knoppers baton orzechowy",sztuka,1,22.0,219.0,2,"Haiku",true,10.2,128.0,25.0,GREEN,"",2208
+"knoppers baton orzechowy",sztuka,1,22.0,219.0,2,"G3.6 Flash",true,21.1,213.0,40.0,GREEN,"",1158
+"knoppers baton orzechowy",sztuka,1,22.0,219.0,2,"G3.5 Lite",true,16.4,172.0,40.0,GREEN,"",683
+"knoppers baton orzechowy",sztuka,1,22.0,219.0,2,"G3.1 Lite",true,22.8,223.6,40.0,GREEN,"",2075
+"knoppers baton orzechowy",sztuka,1,22.0,219.0,2,"Sonnet",true,13.5,144.0,25.0,GREEN,"",951
+"knoppers baton orzechowy",sztuka,1,22.0,219.0,2,"G3.7 Flash",true,20.7,216.0,40.0,GREEN,"",1827
+"parówki",sztuka,1,2.0,130.0,1,"Haiku",true,1.0,130.0,50.0,YELLOW,"",927
+"parówki",sztuka,1,2.0,130.0,1,"G3.6 Flash",true,0.7,128.0,50.0,GREEN,"",1379
+"parówki",sztuka,1,2.0,130.0,1,"G3.5 Lite",true,0.5,190.0,50.0,GREEN,"",535
+"parówki",sztuka,1,2.0,130.0,1,"G3.1 Lite",true,0.5,125.0,45.0,GREEN,"",1222
+"parówki",sztuka,1,2.0,130.0,1,"Sonnet",true,1.0,165.0,50.0,YELLOW,"",925
+"parówki",sztuka,1,2.0,130.0,1,"G3.7 Flash",true,0.5,128.0,50.0,GREEN,"",1894
+"parówki",sztuka,1,2.0,130.0,2,"Haiku",true,0.8,140.0,50.0,YELLOW,"",2362
+"parówki",sztuka,1,2.0,130.0,2,"G3.6 Flash",true,0.7,128.0,50.0,GREEN,"",1413
+"parówki",sztuka,1,2.0,130.0,2,"G3.5 Lite",true,0.5,160.0,45.0,GREEN,"",624
+"parówki",sztuka,1,2.0,130.0,2,"G3.1 Lite",true,0.5,130.0,45.0,YELLOW,"",4222
+"parówki",sztuka,1,2.0,130.0,2,"Sonnet",true,1.0,165.0,50.0,YELLOW,"",989
+"parówki",sztuka,1,2.0,130.0,2,"G3.7 Flash",true,0.8,129.0,50.0,GREEN,"",1806
+"barszcz ukraiński",porcja,1,21.0,93.0,1,"Haiku",true,17.0,207.0,350.0,YELLOW,"",2950
+"barszcz ukraiński",porcja,1,21.0,93.0,1,"G3.6 Flash",true,21.0,184.0,350.0,YELLOW,"",997
+"barszcz ukraiński",porcja,1,21.0,93.0,1,"G3.5 Lite",true,18.5,135.0,350.0,YELLOW,"",682
+"barszcz ukraiński",porcja,1,21.0,93.0,1,"G3.1 Lite",true,22.0,150.0,350.0,YELLOW,"",1896
+"barszcz ukraiński",porcja,1,21.0,93.0,1,"Sonnet",true,17.0,154.0,350.0,YELLOW,"",959
+"barszcz ukraiński",porcja,1,21.0,93.0,1,"G3.7 Flash",true,16.1,165.4,350.0,YELLOW,"",2966
+"barszcz ukraiński",porcja,1,21.0,93.0,2,"Haiku",true,8.0,95.0,350.0,YELLOW,"",943
+"barszcz ukraiński",porcja,1,21.0,93.0,2,"G3.6 Flash",true,16.5,137.0,350.0,YELLOW,"",1155
+"barszcz ukraiński",porcja,1,21.0,93.0,2,"G3.5 Lite",true,18.5,130.0,350.0,YELLOW,"",563
+"barszcz ukraiński",porcja,1,21.0,93.0,2,"G3.1 Lite",true,18.5,150.0,350.0,YELLOW,"",8278
+"barszcz ukraiński",porcja,1,21.0,93.0,2,"Sonnet",true,16.0,146.0,350.0,YELLOW,"",1034
+"barszcz ukraiński",porcja,1,21.0,93.0,2,"G3.7 Flash",true,21.4,183.8,350.0,YELLOW,"",3721
+"bułka kajzerka",sztuka,1,34.0,178.0,1,"Haiku",true,28.0,152.0,50.0,GREEN,"",911
+"bułka kajzerka",sztuka,1,34.0,178.0,1,"G3.6 Flash",true,29.7,150.0,50.0,GREEN,"",1141
+"bułka kajzerka",sztuka,1,34.0,178.0,1,"G3.5 Lite",true,31.5,155.0,50.0,GREEN,"",673
+"bułka kajzerka",sztuka,1,34.0,178.0,1,"G3.1 Lite",true,26.5,135.0,50.0,GREEN,"",2337
+"bułka kajzerka",sztuka,1,34.0,178.0,1,"Sonnet",true,29.0,153.0,50.0,GREEN,"",1606
+"bułka kajzerka",sztuka,1,34.0,178.0,1,"G3.7 Flash",true,31.8,166.0,55.0,GREEN,"",1714
+"bułka kajzerka",sztuka,1,34.0,178.0,2,"Haiku",true,29.5,160.0,60.0,GREEN,"",1884
+"bułka kajzerka",sztuka,1,34.0,178.0,2,"G3.6 Flash",true,29.5,155.0,50.0,GREEN,"",1186
+"bułka kajzerka",sztuka,1,34.0,178.0,2,"G3.5 Lite",true,29.5,140.0,50.0,GREEN,"",548
+"bułka kajzerka",sztuka,1,34.0,178.0,2,"G3.1 Lite",true,26.5,133.0,50.0,GREEN,"",5056
+"bułka kajzerka",sztuka,1,34.0,178.0,2,"Sonnet",true,29.0,153.0,50.0,GREEN,"",944
+"bułka kajzerka",sztuka,1,34.0,178.0,2,"G3.7 Flash",true,31.2,160.0,55.0,GREEN,"",2040
+"Musztarda",łyżka,1,2.0,19.0,1,"Haiku",true,1.0,30.0,15.0,YELLOW,"",824
+"Musztarda",łyżka,1,2.0,19.0,1,"G3.6 Flash",true,1.1,18.0,15.0,GREEN,"",1048
+"Musztarda",łyżka,1,2.0,19.0,1,"G3.5 Lite",true,2.2,20.0,15.0,GREEN,"",584
+"Musztarda",łyżka,1,2.0,19.0,1,"G3.1 Lite",true,1.5,15.0,15.0,GREEN,"",2915
+"Musztarda",łyżka,1,2.0,19.0,1,"Sonnet",true,0.9,15.0,15.0,GREEN,"",889
+"Musztarda",łyżka,1,2.0,19.0,1,"G3.7 Flash",true,1.8,23.0,20.0,GREEN,"",2426
+"Musztarda",łyżka,1,2.0,19.0,2,"Haiku",true,1.0,30.0,15.0,YELLOW,"",851
+"Musztarda",łyżka,1,2.0,19.0,2,"G3.6 Flash",true,1.1,18.0,20.0,GREEN,"",1319
+"Musztarda",łyżka,1,2.0,19.0,2,"G3.5 Lite",true,1.5,13.0,10.0,GREEN,"",663
+"Musztarda",łyżka,1,2.0,19.0,2,"G3.1 Lite",true,2.5,22.0,15.0,GREEN,"",9208
+"Musztarda",łyżka,1,2.0,19.0,2,"Sonnet",true,0.8,15.0,15.0,GREEN,"",943
+"Musztarda",łyżka,1,2.0,19.0,2,"G3.7 Flash",true,1.3,24.0,20.0,GREEN,"",2251
+"budyń",porcja,1,51.0,294.0,1,"Haiku",true,22.0,147.0,150.0,YELLOW,"",3220
+"budyń",porcja,1,51.0,294.0,1,"G3.6 Flash",true,32.5,190.0,250.0,YELLOW,"",1185
+"budyń",porcja,1,51.0,294.0,1,"G3.5 Lite",true,22.5,125.0,150.0,YELLOW,"",492
+"budyń",porcja,1,51.0,294.0,1,"G3.1 Lite",true,28.5,176.0,200.0,YELLOW,"",3095
+"budyń",porcja,1,51.0,294.0,1,"Sonnet",true,28.0,170.0,200.0,YELLOW,"",988
+"budyń",porcja,1,51.0,294.0,1,"G3.7 Flash",true,34.2,198.0,200.0,GREEN,"",3459
+"budyń",porcja,1,51.0,294.0,2,"Haiku",true,22.5,145.0,150.0,YELLOW,"",2341
+"budyń",porcja,1,51.0,294.0,2,"G3.6 Flash",true,28.5,174.0,200.0,YELLOW,"",1032
+"budyń",porcja,1,51.0,294.0,2,"G3.5 Lite",true,21.5,122.0,150.0,YELLOW,"",641
+"budyń",porcja,1,51.0,294.0,2,"G3.1 Lite",true,24.5,145.0,200.0,YELLOW,"",2062
+"budyń",porcja,1,51.0,294.0,2,"Sonnet",true,28.0,170.0,200.0,YELLOW,"",994
+"budyń",porcja,1,51.0,294.0,2,"G3.7 Flash",true,32.5,191.0,200.0,YELLOW,"",2086
+"Kiełbasa",sztuka,1,0.0,188.0,1,"Haiku",true,1.0,250.0,100.0,YELLOW,"",988
+"Kiełbasa",sztuka,1,0.0,188.0,1,"G3.6 Flash",true,1.2,340.0,120.0,YELLOW,"",1174
+"Kiełbasa",sztuka,1,0.0,188.0,1,"G3.5 Lite",true,1.0,266.0,100.0,YELLOW,"",675
+"Kiełbasa",sztuka,1,0.0,188.0,1,"G3.1 Lite",false,,,,,"brak odpowiedzi (przekroczono czas)",12005
+"Kiełbasa",sztuka,1,0.0,188.0,1,"Sonnet",true,2.0,415.0,150.0,YELLOW,"",1634
+"Kiełbasa",sztuka,1,0.0,188.0,1,"G3.7 Flash",true,1.5,406.0,120.0,YELLOW,"",1940
+"Kiełbasa",sztuka,1,0.0,188.0,2,"Haiku",true,1.0,250.0,100.0,YELLOW,"",1158
+"Kiełbasa",sztuka,1,0.0,188.0,2,"G3.6 Flash",true,1.5,321.0,150.0,YELLOW,"",1256
+"Kiełbasa",sztuka,1,0.0,188.0,2,"G3.5 Lite",true,1.0,266.0,100.0,YELLOW,"",546
+"Kiełbasa",sztuka,1,0.0,188.0,2,"G3.1 Lite",true,1.5,280.0,100.0,YELLOW,"",1867
+"Kiełbasa",sztuka,1,0.0,188.0,2,"Sonnet",true,2.0,415.0,150.0,YELLOW,"",917
+"Kiełbasa",sztuka,1,0.0,188.0,2,"G3.7 Flash",true,1.2,336.0,120.0,YELLOW,"",10689
+"kukurydza konserwowa",łyżeczka,1,1.0,5.0,1,"Haiku",true,0.8,4.5,5.0,YELLOW,"",2662
+"kukurydza konserwowa",łyżeczka,1,1.0,5.0,1,"G3.6 Flash",true,1.6,9.0,10.0,GREEN,"",1417
+"kukurydza konserwowa",łyżeczka,1,1.0,5.0,1,"G3.5 Lite",true,2.5,13.0,5.0,GREEN,"",1001
+"kukurydza konserwowa",łyżeczka,1,1.0,5.0,1,"G3.1 Lite",true,2.2,11.0,10.0,GREEN,"",1890
+"kukurydza konserwowa",łyżeczka,1,1.0,5.0,1,"Sonnet",true,2.6,15.0,15.0,GREEN,"",1373
+"kukurydza konserwowa",łyżeczka,1,1.0,5.0,1,"G3.7 Flash",true,1.2,7.0,8.0,GREEN,"",4436
+"kukurydza konserwowa",łyżeczka,1,1.0,5.0,2,"Haiku",true,0.8,4.8,5.0,YELLOW,"",2895
+"kukurydza konserwowa",łyżeczka,1,1.0,5.0,2,"G3.6 Flash",true,1.3,7.0,8.0,GREEN,"",1207
+"kukurydza konserwowa",łyżeczka,1,1.0,5.0,2,"G3.5 Lite",true,2.5,12.0,5.0,GREEN,"",567
+"kukurydza konserwowa",łyżeczka,1,1.0,5.0,2,"G3.1 Lite",true,2.0,10.0,10.0,GREEN,"",3190
+"kukurydza konserwowa",łyżeczka,1,1.0,5.0,2,"Sonnet",true,2.6,14.0,15.0,GREEN,"",1458
+"kukurydza konserwowa",łyżeczka,1,1.0,5.0,2,"G3.7 Flash",true,1.2,7.0,7.0,GREEN,"",3211
+"nektarynka",sztuka,1,12.0,58.0,1,"Haiku",true,9.6,44.0,140.0,GREEN,"",1007
+"nektarynka",sztuka,1,12.0,58.0,1,"G3.6 Flash",true,11.8,59.0,140.0,GREEN,"",1289
+"nektarynka",sztuka,1,12.0,58.0,1,"G3.5 Lite",true,11.8,54.0,120.0,GREEN,"",672
+"nektarynka",sztuka,1,12.0,58.0,1,"G3.1 Lite",true,15.0,66.0,150.0,GREEN,"",1093
+"nektarynka",sztuka,1,12.0,58.0,1,"Sonnet",true,13.5,66.0,140.0,GREEN,"",1495
+"nektarynka",sztuka,1,12.0,58.0,1,"G3.7 Flash",true,13.3,66.0,140.0,GREEN,"",2051
+"nektarynka",sztuka,1,12.0,58.0,2,"Haiku",true,11.9,60.0,140.0,GREEN,"",2401
+"nektarynka",sztuka,1,12.0,58.0,2,"G3.6 Flash",true,13.6,66.0,150.0,GREEN,"",1084
+"nektarynka",sztuka,1,12.0,58.0,2,"G3.5 Lite",true,11.8,54.0,120.0,GREEN,"",552
+"nektarynka",sztuka,1,12.0,58.0,2,"G3.1 Lite",true,14.5,65.0,140.0,GREEN,"",4911
+"nektarynka",sztuka,1,12.0,58.0,2,"Sonnet",true,13.5,66.0,140.0,GREEN,"",907
+"nektarynka",sztuka,1,12.0,58.0,2,"G3.7 Flash",true,12.4,62.4,140.0,GREEN,"",2253
+"milka oreo",pasek,1,11.0,112.0,1,"Haiku",true,21.5,188.0,37.0,YELLOW,"",3022
+"milka oreo",pasek,1,11.0,112.0,1,"G3.6 Flash",true,11.2,110.0,20.0,GREEN,"",1078
+"milka oreo",pasek,1,11.0,112.0,1,"G3.5 Lite",false,,,,,"nierealna waga porcji: 11.0 g",593
+"milka oreo",pasek,1,11.0,112.0,1,"G3.1 Lite",true,8.6,84.0,15.0,GREEN,"",3556
+"milka oreo",pasek,1,11.0,112.0,1,"Sonnet",true,8.5,79.0,15.0,YELLOW,"",1713
+"milka oreo",pasek,1,11.0,112.0,1,"G3.7 Flash",true,11.2,111.0,20.0,GREEN,"",3734
+"milka oreo",pasek,1,11.0,112.0,2,"Haiku",true,14.5,125.0,25.0,YELLOW,"",3456
+"milka oreo",pasek,1,11.0,112.0,2,"G3.6 Flash",true,11.2,110.0,20.0,GREEN,"",1123
+"milka oreo",pasek,1,11.0,112.0,2,"G3.5 Lite",false,,,,,"nierealna waga porcji: 11.0 g",588
+"milka oreo",pasek,1,11.0,112.0,2,"G3.1 Lite",false,,,,,"nierealna waga porcji: 16.7 g",3184
+"milka oreo",pasek,1,11.0,112.0,2,"Sonnet",true,8.1,79.0,14.0,YELLOW,"",969
+"milka oreo",pasek,1,11.0,112.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12001
+"spaghetti pełnoziarniste z mięsem drobiowym",porcja,1,43.0,405.0,1,"Haiku",true,50.0,410.0,350.0,YELLOW,"",3222
+"spaghetti pełnoziarniste z mięsem drobiowym",porcja,1,43.0,405.0,1,"G3.6 Flash",true,55.0,440.0,350.0,YELLOW,"",1291
+"spaghetti pełnoziarniste z mięsem drobiowym",porcja,1,43.0,405.0,1,"G3.5 Lite",true,65.0,515.0,400.0,YELLOW,"",645
+"spaghetti pełnoziarniste z mięsem drobiowym",porcja,1,43.0,405.0,1,"G3.1 Lite",true,58.0,450.0,350.0,YELLOW,"",1802
+"spaghetti pełnoziarniste z mięsem drobiowym",porcja,1,43.0,405.0,1,"Sonnet",true,62.0,474.0,380.0,YELLOW,"",1007
+"spaghetti pełnoziarniste z mięsem drobiowym",porcja,1,43.0,405.0,1,"G3.7 Flash",true,62.5,465.5,380.0,YELLOW,"",2488
+"spaghetti pełnoziarniste z mięsem drobiowym",porcja,1,43.0,405.0,2,"Haiku",true,45.0,410.0,300.0,YELLOW,"",3042
+"spaghetti pełnoziarniste z mięsem drobiowym",porcja,1,43.0,405.0,2,"G3.6 Flash",true,52.5,448.0,350.0,YELLOW,"",1407
+"spaghetti pełnoziarniste z mięsem drobiowym",porcja,1,43.0,405.0,2,"G3.5 Lite",true,65.0,510.0,350.0,YELLOW,"",782
+"spaghetti pełnoziarniste z mięsem drobiowym",porcja,1,43.0,405.0,2,"G3.1 Lite",true,65.0,480.0,350.0,YELLOW,"",1607
+"spaghetti pełnoziarniste z mięsem drobiowym",porcja,1,43.0,405.0,2,"Sonnet",true,62.0,478.0,400.0,YELLOW,"",999
+"spaghetti pełnoziarniste z mięsem drobiowym",porcja,1,43.0,405.0,2,"G3.7 Flash",true,58.5,460.0,380.0,YELLOW,"",2272
+"słonecznik",łyżeczka,1,1.0,29.0,1,"Haiku",true,0.5,23.0,4.0,YELLOW,"",3672
+"słonecznik",łyżeczka,1,1.0,29.0,1,"G3.6 Flash",true,0.5,30.0,5.0,GREEN,"",3002
+"słonecznik",łyżeczka,1,1.0,29.0,1,"G3.5 Lite",true,0.5,17.0,3.0,GREEN,"",579
+"słonecznik",łyżeczka,1,1.0,29.0,1,"G3.1 Lite",false,,,,,"nierealna waga porcji: 5.0 g",1581
+"słonecznik",łyżeczka,1,1.0,29.0,1,"Sonnet",true,0.7,29.0,5.0,YELLOW,"",1167
+"słonecznik",łyżeczka,1,1.0,29.0,1,"G3.7 Flash",true,0.6,30.0,5.0,GREEN,"",1762
+"słonecznik",łyżeczka,1,1.0,29.0,2,"Haiku",true,0.3,17.5,3.0,YELLOW,"",2683
+"słonecznik",łyżeczka,1,1.0,29.0,2,"G3.6 Flash",true,0.5,30.0,5.0,GREEN,"",1301
+"słonecznik",łyżeczka,1,1.0,29.0,2,"G3.5 Lite",true,0.5,29.0,5.0,GREEN,"",613
+"słonecznik",łyżeczka,1,1.0,29.0,2,"G3.1 Lite",true,0.7,22.0,4.0,GREEN,"",1721
+"słonecznik",łyżeczka,1,1.0,29.0,2,"Sonnet",true,0.7,30.0,5.0,YELLOW,"",1093
+"słonecznik",łyżeczka,1,1.0,29.0,2,"G3.7 Flash",true,0.6,30.0,5.0,GREEN,"",2385
+"ciastko jeżyk",sztuka,1,9.0,71.0,1,"Haiku",true,15.5,108.0,25.0,YELLOW,"",3019
+"ciastko jeżyk",sztuka,1,9.0,71.0,1,"G3.6 Flash",false,,,,,"nierealna waga porcji: 16.0 g",1154
+"ciastko jeżyk",sztuka,1,9.0,71.0,1,"G3.5 Lite",false,,,,,"nierealna waga porcji: 12.0 g",563
+"ciastko jeżyk",sztuka,1,9.0,71.0,1,"G3.1 Lite",true,11.8,90.0,18.0,GREEN,"",5218
+"ciastko jeżyk",sztuka,1,9.0,71.0,1,"Sonnet",true,17.0,115.0,25.0,YELLOW,"",1688
+"ciastko jeżyk",sztuka,1,9.0,71.0,1,"G3.7 Flash",true,9.8,81.0,16.7,GREEN,"",2277
+"ciastko jeżyk",sztuka,1,9.0,71.0,2,"Haiku",true,24.0,218.0,60.0,YELLOW,"",3717
+"ciastko jeżyk",sztuka,1,9.0,71.0,2,"G3.6 Flash",false,,,,,"nierealna waga porcji: 17.0 g",1304
+"ciastko jeżyk",sztuka,1,9.0,71.0,2,"G3.5 Lite",false,,,,,"nierealna waga porcji: 12.5 g",568
+"ciastko jeżyk",sztuka,1,9.0,71.0,2,"G3.1 Lite",true,9.5,79.0,16.0,GREEN,"",1983
+"ciastko jeżyk",sztuka,1,9.0,71.0,2,"Sonnet",true,17.0,115.0,25.0,YELLOW,"",1013
+"ciastko jeżyk",sztuka,1,9.0,71.0,2,"G3.7 Flash",true,9.5,78.0,16.0,GREEN,"",2434
+"Lorenz Curly",sztuka,1,61.0,594.0,1,"Haiku",true,2.8,26.0,5.0,YELLOW,"",2768
+"Lorenz Curly",sztuka,1,61.0,594.0,1,"G3.6 Flash",true,64.8,432.0,120.0,GREEN,"",1583
+"Lorenz Curly",sztuka,1,61.0,594.0,1,"G3.5 Lite",false,,,,,"",627
+"Lorenz Curly",sztuka,1,61.0,594.0,1,"G3.1 Lite",false,,,,,"brak odpowiedzi (przekroczono czas)",12006
+"Lorenz Curly",sztuka,1,61.0,594.0,1,"Sonnet",true,0.6,6.5,1.2,YELLOW,"",1037
+"Lorenz Curly",sztuka,1,61.0,594.0,1,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12006
+"Lorenz Curly",sztuka,1,61.0,594.0,2,"Haiku",true,0.8,8.0,1.5,YELLOW,"",3083
+"Lorenz Curly",sztuka,1,61.0,594.0,2,"G3.6 Flash",true,62.0,435.0,100.0,GREEN,"",1453
+"Lorenz Curly",sztuka,1,61.0,594.0,2,"G3.5 Lite",false,,,,,"",547
+"Lorenz Curly",sztuka,1,61.0,594.0,2,"G3.1 Lite",true,0.5,5.0,0.9,GREEN,"",1259
+"Lorenz Curly",sztuka,1,61.0,594.0,2,"Sonnet",true,0.6,6.5,1.2,YELLOW,"",1024
+"Lorenz Curly",sztuka,1,61.0,594.0,2,"G3.7 Flash",true,0.8,8.0,1.5,YELLOW,"",4234
+"czekolada z orzechami",pasek,1,8.0,97.0,1,"Haiku",true,27.5,275.0,50.0,YELLOW,"",2669
+"czekolada z orzechami",pasek,1,8.0,97.0,1,"G3.6 Flash",true,9.2,101.0,18.0,GREEN,"",1151
+"czekolada z orzechami",pasek,1,8.0,97.0,1,"G3.5 Lite",false,,,,,"nierealna waga porcji: 10.0 g",585
+"czekolada z orzechami",pasek,1,8.0,97.0,1,"G3.1 Lite",true,5.2,58.0,10.0,YELLOW,"",3239
+"czekolada z orzechami",pasek,1,8.0,97.0,1,"Sonnet",true,14.0,160.0,28.0,YELLOW,"",1442
+"czekolada z orzechami",pasek,1,8.0,97.0,1,"G3.7 Flash",true,10.6,116.0,20.0,GREEN,"",1986
+"czekolada z orzechami",pasek,1,8.0,97.0,2,"Haiku",true,52.0,540.0,100.0,YELLOW,"",2510
+"czekolada z orzechami",pasek,1,8.0,97.0,2,"G3.6 Flash",true,10.8,117.0,20.0,GREEN,"",1318
+"czekolada z orzechami",pasek,1,8.0,97.0,2,"G3.5 Lite",false,,,,,"nierealna waga porcji: 12.0 g",555
+"czekolada z orzechami",pasek,1,8.0,97.0,2,"G3.1 Lite",false,,,,,"nierealna waga porcji: 15.0 g",2981
+"czekolada z orzechami",pasek,1,8.0,97.0,2,"Sonnet",false,,,,,"nierealna waga porcji: 25.0 g",1025
+"czekolada z orzechami",pasek,1,8.0,97.0,2,"G3.7 Flash",true,10.6,115.0,20.0,GREEN,"",3397
+"śmietana",łyżka,1,1.0,47.0,1,"Haiku",true,0.5,28.0,15.0,GREEN,"",2186
+"śmietana",łyżka,1,1.0,47.0,1,"G3.6 Flash",true,0.6,29.0,15.0,GREEN,"",1250
+"śmietana",łyżka,1,1.0,47.0,1,"G3.5 Lite",true,0.7,54.0,15.0,GREEN,"",539
+"śmietana",łyżka,1,1.0,47.0,1,"G3.1 Lite",true,0.8,30.0,15.0,GREEN,"",1515
+"śmietana",łyżka,1,1.0,47.0,1,"Sonnet",true,0.7,29.0,15.0,YELLOW,"",965
+"śmietana",łyżka,1,1.0,47.0,1,"G3.7 Flash",true,0.8,38.0,20.0,GREEN,"",3586
+"śmietana",łyżka,1,1.0,47.0,2,"Haiku",true,0.6,37.0,20.0,YELLOW,"",1936
+"śmietana",łyżka,1,1.0,47.0,2,"G3.6 Flash",true,0.6,29.0,15.0,GREEN,"",1263
+"śmietana",łyżka,1,1.0,47.0,2,"G3.5 Lite",true,0.5,52.2,15.0,GREEN,"",618
+"śmietana",łyżka,1,1.0,47.0,2,"G3.1 Lite",true,0.6,30.0,15.0,GREEN,"",2591
+"śmietana",łyżka,1,1.0,47.0,2,"Sonnet",true,0.6,28.0,15.0,YELLOW,"",937
+"śmietana",łyżka,1,1.0,47.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12001
+"surówka marchewkowa",porcja,1,7.0,43.0,1,"Haiku",true,8.0,60.0,100.0,YELLOW,"",1736
+"surówka marchewkowa",porcja,1,7.0,43.0,1,"G3.6 Flash",true,9.5,74.0,100.0,YELLOW,"",1091
+"surówka marchewkowa",porcja,1,7.0,43.0,1,"G3.5 Lite",true,9.5,75.0,100.0,GREEN,"",605
+"surówka marchewkowa",porcja,1,7.0,43.0,1,"G3.1 Lite",true,10.5,78.0,150.0,YELLOW,"",3367
+"surówka marchewkowa",porcja,1,7.0,43.0,1,"Sonnet",true,9.0,87.0,120.0,YELLOW,"",1062
+"surówka marchewkowa",porcja,1,7.0,43.0,1,"G3.7 Flash",true,11.3,85.0,150.0,YELLOW,"",3933
+"surówka marchewkowa",porcja,1,7.0,43.0,2,"Haiku",true,8.0,60.0,100.0,YELLOW,"",1036
+"surówka marchewkowa",porcja,1,7.0,43.0,2,"G3.6 Flash",true,8.5,70.0,120.0,YELLOW,"",1148
+"surówka marchewkowa",porcja,1,7.0,43.0,2,"G3.5 Lite",true,11.5,80.0,150.0,GREEN,"",593
+"surówka marchewkowa",porcja,1,7.0,43.0,2,"G3.1 Lite",true,11.5,85.0,150.0,YELLOW,"",3386
+"surówka marchewkowa",porcja,1,7.0,43.0,2,"Sonnet",true,9.0,84.0,150.0,YELLOW,"",1042
+"surówka marchewkowa",porcja,1,7.0,43.0,2,"G3.7 Flash",true,9.5,84.0,120.0,YELLOW,"",2136
+"sernik",porcja,1,12.0,105.0,1,"Haiku",true,30.0,340.0,120.0,YELLOW,"",2804
+"sernik",porcja,1,12.0,105.0,1,"G3.6 Flash",true,28.0,281.0,100.0,YELLOW,"",1359
+"sernik",porcja,1,12.0,105.0,1,"G3.5 Lite",true,25.0,263.0,120.0,YELLOW,"",571
+"sernik",porcja,1,12.0,105.0,1,"G3.1 Lite",true,32.5,295.0,100.0,YELLOW,"",5255
+"sernik",porcja,1,12.0,105.0,1,"Sonnet",true,28.0,274.0,120.0,YELLOW,"",1548
+"sernik",porcja,1,12.0,105.0,1,"G3.7 Flash",true,32.4,335.0,120.0,YELLOW,"",3402
+"sernik",porcja,1,12.0,105.0,2,"Haiku",true,26.0,340.0,125.0,YELLOW,"",1336
+"sernik",porcja,1,12.0,105.0,2,"G3.6 Flash",true,28.0,286.0,120.0,YELLOW,"",1333
+"sernik",porcja,1,12.0,105.0,2,"G3.5 Lite",true,25.0,266.0,120.0,YELLOW,"",654
+"sernik",porcja,1,12.0,105.0,2,"G3.1 Lite",true,38.5,340.0,120.0,YELLOW,"",1100
+"sernik",porcja,1,12.0,105.0,2,"Sonnet",true,27.0,261.0,120.0,YELLOW,"",967
+"sernik",porcja,1,12.0,105.0,2,"G3.7 Flash",true,32.5,310.0,120.0,YELLOW,"",9094
+"Wiśnie",garść,1,7.0,34.0,1,"Haiku",true,12.8,50.0,80.0,YELLOW,"",2212
+"Wiśnie",garść,1,7.0,34.0,1,"G3.6 Flash",true,7.1,35.0,70.0,GREEN,"",1049
+"Wiśnie",garść,1,7.0,34.0,1,"G3.5 Lite",true,10.6,47.0,70.0,GREEN,"",606
+"Wiśnie",garść,1,7.0,34.0,1,"G3.1 Lite",true,10.5,50.0,80.0,GREEN,"",2834
+"Wiśnie",garść,1,7.0,34.0,1,"Sonnet",true,12.0,55.0,100.0,YELLOW,"",993
+"Wiśnie",garść,1,7.0,34.0,1,"G3.7 Flash",true,7.0,35.0,70.0,GREEN,"",3569
+"Wiśnie",garść,1,7.0,34.0,2,"Haiku",true,8.6,40.0,80.0,YELLOW,"",2668
+"Wiśnie",garść,1,7.0,34.0,2,"G3.6 Flash",true,7.1,35.0,70.0,GREEN,"",1313
+"Wiśnie",garść,1,7.0,34.0,2,"G3.5 Lite",true,12.2,50.0,50.0,GREEN,"",476
+"Wiśnie",garść,1,7.0,34.0,2,"G3.1 Lite",true,7.3,34.0,60.0,GREEN,"",2372
+"Wiśnie",garść,1,7.0,34.0,2,"Sonnet",true,12.0,55.0,100.0,YELLOW,"",1002
+"Wiśnie",garść,1,7.0,34.0,2,"G3.7 Flash",true,7.4,35.0,70.0,GREEN,"",8022
+"gruszka",sztuka,1,16.0,0.0,1,"Haiku",true,10.7,43.0,150.0,GREEN,"",1565
+"gruszka",sztuka,1,16.0,0.0,1,"G3.6 Flash",true,18.8,82.0,150.0,GREEN,"",1153
+"gruszka",sztuka,1,16.0,0.0,1,"G3.5 Lite",true,12.4,57.0,140.0,GREEN,"",603
+"gruszka",sztuka,1,16.0,0.0,1,"G3.1 Lite",true,22.5,96.0,150.0,GREEN,"",3174
+"gruszka",sztuka,1,16.0,0.0,1,"Sonnet",true,22.0,93.0,170.0,GREEN,"",1463
+"gruszka",sztuka,1,16.0,0.0,1,"G3.7 Flash",true,15.7,66.6,130.0,GREEN,"",6569
+"gruszka",sztuka,1,16.0,0.0,2,"Haiku",true,9.8,42.0,150.0,GREEN,"",1362
+"gruszka",sztuka,1,16.0,0.0,2,"G3.6 Flash",true,18.6,84.0,150.0,GREEN,"",1392
+"gruszka",sztuka,1,16.0,0.0,2,"G3.5 Lite",true,12.4,54.0,140.0,GREEN,"",683
+"gruszka",sztuka,1,16.0,0.0,2,"G3.1 Lite",true,23.5,96.0,160.0,GREEN,"",1437
+"gruszka",sztuka,1,16.0,0.0,2,"Sonnet",true,23.0,97.0,170.0,GREEN,"",1739
+"gruszka",sztuka,1,16.0,0.0,2,"G3.7 Flash",true,18.2,77.0,150.0,GREEN,"",3766
+"cukier",łyżka,1,12.0,0.0,1,"Haiku",true,15.0,60.0,15.0,GREEN,"",1857
+"cukier",łyżka,1,12.0,0.0,1,"G3.6 Flash",true,12.0,48.0,12.0,GREEN,"",1284
+"cukier",łyżka,1,12.0,0.0,1,"G3.5 Lite",true,10.0,40.0,10.0,GREEN,"",513
+"cukier",łyżka,1,12.0,0.0,1,"G3.1 Lite",false,,,,,"brak odpowiedzi (przekroczono czas)",12001
+"cukier",łyżka,1,12.0,0.0,1,"Sonnet",true,12.5,50.0,12.5,GREEN,"",1401
+"cukier",łyżka,1,12.0,0.0,1,"G3.7 Flash",true,12.0,48.0,12.0,GREEN,"",1337
+"cukier",łyżka,1,12.0,0.0,2,"Haiku",true,12.0,48.0,12.0,GREEN,"",1312
+"cukier",łyżka,1,12.0,0.0,2,"G3.6 Flash",true,12.0,48.0,12.0,GREEN,"",1059
+"cukier",łyżka,1,12.0,0.0,2,"G3.5 Lite",true,10.0,40.0,10.0,GREEN,"",571
+"cukier",łyżka,1,12.0,0.0,2,"G3.1 Lite",true,12.0,48.0,12.0,GREEN,"",2378
+"cukier",łyżka,1,12.0,0.0,2,"Sonnet",true,12.5,50.0,12.5,GREEN,"",2118
+"cukier",łyżka,1,12.0,0.0,2,"G3.7 Flash",true,12.0,48.0,12.0,GREEN,"",3723
+"orzechy włoskie",sztuka,1,1.0,53.0,1,"Haiku",true,0.4,34.0,5.0,YELLOW,"",2913
+"orzechy włoskie",sztuka,1,1.0,53.0,1,"G3.6 Flash",true,0.6,28.0,4.0,GREEN,"",1129
+"orzechy włoskie",sztuka,1,1.0,53.0,1,"G3.5 Lite",true,0.4,22.0,4.0,GREEN,"",600
+"orzechy włoskie",sztuka,1,1.0,53.0,1,"G3.1 Lite",true,0.6,35.0,5.0,GREEN,"",901
+"orzechy włoskie",sztuka,1,1.0,53.0,1,"Sonnet",true,0.4,40.0,6.0,YELLOW,"",980
+"orzechy włoskie",sztuka,1,1.0,53.0,1,"G3.7 Flash",true,0.3,27.0,4.0,GREEN,"",3470
+"orzechy włoskie",sztuka,1,1.0,53.0,2,"Haiku",true,0.4,34.0,5.0,YELLOW,"",2597
+"orzechy włoskie",sztuka,1,1.0,53.0,2,"G3.6 Flash",true,0.6,26.0,4.0,GREEN,"",1157
+"orzechy włoskie",sztuka,1,1.0,53.0,2,"G3.5 Lite",true,0.4,17.0,3.0,GREEN,"",586
+"orzechy włoskie",sztuka,1,1.0,53.0,2,"G3.1 Lite",true,0.4,26.0,4.0,GREEN,"",984
+"orzechy włoskie",sztuka,1,1.0,53.0,2,"Sonnet",true,0.4,47.0,7.0,YELLOW,"",1006
+"orzechy włoskie",sztuka,1,1.0,53.0,2,"G3.7 Flash",true,0.5,27.0,4.0,GREEN,"",3574
+"marchew z groszkiem",łyżka,1,1.0,5.0,1,"Haiku",true,1.2,7.0,15.0,YELLOW,"",2680
+"marchew z groszkiem",łyżka,1,1.0,5.0,1,"G3.6 Flash",true,1.5,13.4,15.0,YELLOW,"",1382
+"marchew z groszkiem",łyżka,1,1.0,5.0,1,"G3.5 Lite",true,3.5,28.0,25.0,GREEN,"",580
+"marchew z groszkiem",łyżka,1,1.0,5.0,1,"G3.1 Lite",true,4.5,35.0,30.0,YELLOW,"",3437
+"marchew z groszkiem",łyżka,1,1.0,5.0,1,"Sonnet",true,1.9,13.0,25.0,YELLOW,"",1760
+"marchew z groszkiem",łyżka,1,1.0,5.0,1,"G3.7 Flash",true,2.2,20.0,25.0,GREEN,"",2733
+"marchew z groszkiem",łyżka,1,1.0,5.0,2,"Haiku",true,1.2,8.0,15.0,GREEN,"",2932
+"marchew z groszkiem",łyżka,1,1.0,5.0,2,"G3.6 Flash",true,1.5,14.0,15.0,GREEN,"",1167
+"marchew z groszkiem",łyżka,1,1.0,5.0,2,"G3.5 Lite",true,3.5,28.0,25.0,GREEN,"",581
+"marchew z groszkiem",łyżka,1,1.0,5.0,2,"G3.1 Lite",true,4.5,35.0,30.0,YELLOW,"",1747
+"marchew z groszkiem",łyżka,1,1.0,5.0,2,"Sonnet",true,1.8,11.0,25.0,YELLOW,"",937
+"marchew z groszkiem",łyżka,1,1.0,5.0,2,"G3.7 Flash",true,1.8,17.0,25.0,GREEN,"",3613
+"burak gotowany",sztuka,1,8.0,44.0,1,"Haiku",true,6.8,37.0,100.0,YELLOW,"",1040
+"burak gotowany",sztuka,1,8.0,44.0,1,"G3.6 Flash",true,9.6,44.0,100.0,GREEN,"",1293
+"burak gotowany",sztuka,1,8.0,44.0,1,"G3.5 Lite",true,8.5,43.0,100.0,GREEN,"",576
+"burak gotowany",sztuka,1,8.0,44.0,1,"G3.1 Lite",true,17.6,81.0,180.0,GREEN,"",2834
+"burak gotowany",sztuka,1,8.0,44.0,1,"Sonnet",true,8.5,43.0,100.0,YELLOW,"",1309
+"burak gotowany",sztuka,1,8.0,44.0,1,"G3.7 Flash",true,7.0,44.0,100.0,GREEN,"",4373
+"burak gotowany",sztuka,1,8.0,44.0,2,"Haiku",true,6.0,32.0,100.0,YELLOW,"",990
+"burak gotowany",sztuka,1,8.0,44.0,2,"G3.6 Flash",true,9.6,44.0,100.0,GREEN,"",1326
+"burak gotowany",sztuka,1,8.0,44.0,2,"G3.5 Lite",true,9.6,44.0,100.0,GREEN,"",488
+"burak gotowany",sztuka,1,8.0,44.0,2,"G3.1 Lite",true,9.6,44.0,150.0,GREEN,"",1288
+"burak gotowany",sztuka,1,8.0,44.0,2,"Sonnet",true,7.5,38.0,80.0,YELLOW,"",1171
+"burak gotowany",sztuka,1,8.0,44.0,2,"G3.7 Flash",true,7.0,44.0,100.0,GREEN,"",7828
+"zupa krupnik",porcja,1,20.0,129.0,1,"Haiku",true,9.5,85.0,350.0,YELLOW,"",929
+"zupa krupnik",porcja,1,20.0,129.0,1,"G3.6 Flash",true,21.5,157.0,350.0,YELLOW,"",1140
+"zupa krupnik",porcja,1,20.0,129.0,1,"G3.5 Lite",true,18.5,130.0,400.0,GREEN,"",674
+"zupa krupnik",porcja,1,20.0,129.0,1,"G3.1 Lite",true,22.5,155.0,350.0,YELLOW,"",2023
+"zupa krupnik",porcja,1,20.0,129.0,1,"Sonnet",true,19.0,146.0,300.0,YELLOW,"",1029
+"zupa krupnik",porcja,1,20.0,129.0,1,"G3.7 Flash",true,22.8,179.0,350.0,YELLOW,"",3514
+"zupa krupnik",porcja,1,20.0,129.0,2,"Haiku",true,20.0,185.0,350.0,YELLOW,"",2033
+"zupa krupnik",porcja,1,20.0,129.0,2,"G3.6 Flash",true,22.5,161.0,250.0,YELLOW,"",1166
+"zupa krupnik",porcja,1,20.0,129.0,2,"G3.5 Lite",true,18.5,130.0,400.0,GREEN,"",505
+"zupa krupnik",porcja,1,20.0,129.0,2,"G3.1 Lite",true,24.5,165.0,400.0,YELLOW,"",933
+"zupa krupnik",porcja,1,20.0,129.0,2,"Sonnet",true,18.0,146.0,300.0,YELLOW,"",1009
+"zupa krupnik",porcja,1,20.0,129.0,2,"G3.7 Flash",true,21.5,154.0,350.0,YELLOW,"",2773
+"baton Chocapic",sztuka,1,16.0,99.0,1,"Haiku",true,16.5,105.0,25.0,YELLOW,"",2799
+"baton Chocapic",sztuka,1,16.0,99.0,1,"G3.6 Flash",true,16.3,104.0,25.0,GREEN,"",1311
+"baton Chocapic",sztuka,1,16.0,99.0,1,"G3.5 Lite",true,16.5,95.0,25.0,GREEN,"",639
+"baton Chocapic",sztuka,1,16.0,99.0,1,"G3.1 Lite",true,16.5,92.0,22.0,GREEN,"",2214
+"baton Chocapic",sztuka,1,16.0,99.0,1,"Sonnet",true,17.5,120.0,25.0,YELLOW,"",917
+"baton Chocapic",sztuka,1,16.0,99.0,1,"G3.7 Flash",true,16.3,104.0,25.0,GREEN,"",4793
+"baton Chocapic",sztuka,1,16.0,99.0,2,"Haiku",true,16.3,110.0,25.0,YELLOW,"",2527
+"baton Chocapic",sztuka,1,16.0,99.0,2,"G3.6 Flash",true,16.3,103.0,25.0,GREEN,"",1326
+"baton Chocapic",sztuka,1,16.0,99.0,2,"G3.5 Lite",true,17.5,103.0,25.0,GREEN,"",510
+"baton Chocapic",sztuka,1,16.0,99.0,2,"G3.1 Lite",true,18.5,105.0,25.0,GREEN,"",2812
+"baton Chocapic",sztuka,1,16.0,99.0,2,"Sonnet",true,17.0,120.0,25.0,YELLOW,"",918
+"baton Chocapic",sztuka,1,16.0,99.0,2,"G3.7 Flash",true,16.3,105.0,25.0,GREEN,"",2113
+"masło orzechowe",łyżka,1,2.0,139.0,1,"Haiku",true,2.5,98.0,16.0,YELLOW,"",2637
+"masło orzechowe",łyżka,1,2.0,139.0,1,"G3.6 Flash",true,2.2,92.0,15.0,GREEN,"",1208
+"masło orzechowe",łyżka,1,2.0,139.0,1,"G3.5 Lite",false,,,,,"nierealna waga porcji: 15.0 g",615
+"masło orzechowe",łyżka,1,2.0,139.0,1,"G3.1 Lite",true,3.2,135.0,20.0,GREEN,"",1031
+"masło orzechowe",łyżka,1,2.0,139.0,1,"Sonnet",true,3.0,96.0,16.0,GREEN,"",1011
+"masło orzechowe",łyżka,1,2.0,139.0,1,"G3.7 Flash",true,2.6,120.0,20.0,GREEN,"",8600
+"masło orzechowe",łyżka,1,2.0,139.0,2,"Haiku",true,3.2,95.0,16.0,GREEN,"",2714
+"masło orzechowe",łyżka,1,2.0,139.0,2,"G3.6 Flash",true,2.2,99.0,15.0,GREEN,"",1125
+"masło orzechowe",łyżka,1,2.0,139.0,2,"G3.5 Lite",false,,,,,"nierealna waga porcji: 20.0 g",643
+"masło orzechowe",łyżka,1,2.0,139.0,2,"G3.1 Lite",true,3.0,125.0,20.0,GREEN,"",3339
+"masło orzechowe",łyżka,1,2.0,139.0,2,"Sonnet",true,3.0,99.0,16.0,GREEN,"",882
+"masło orzechowe",łyżka,1,2.0,139.0,2,"G3.7 Flash",true,2.6,120.0,20.0,GREEN,"",8510
+"czekolada gorzka",pasek,1,5.0,76.0,1,"Haiku",true,3.6,61.0,12.0,YELLOW,"",3469
+"czekolada gorzka",pasek,1,5.0,76.0,1,"G3.6 Flash",true,8.8,104.0,20.0,GREEN,"",1271
+"czekolada gorzka",pasek,1,5.0,76.0,1,"G3.5 Lite",false,,,,,"nierealna waga porcji: 7.0 g",590
+"czekolada gorzka",pasek,1,5.0,76.0,1,"G3.1 Lite",true,8.0,98.0,18.0,YELLOW,"",1048
+"czekolada gorzka",pasek,1,5.0,76.0,1,"Sonnet",false,,,,,"nierealna waga porcji: 16.0 g",1254
+"czekolada gorzka",pasek,1,5.0,76.0,1,"G3.7 Flash",true,7.0,97.0,20.0,GREEN,"",9145
+"czekolada gorzka",pasek,1,5.0,76.0,2,"Haiku",true,3.5,53.0,10.0,YELLOW,"",3374
+"czekolada gorzka",pasek,1,5.0,76.0,2,"G3.6 Flash",true,9.3,105.0,18.0,GREEN,"",1310
+"czekolada gorzka",pasek,1,5.0,76.0,2,"G3.5 Lite",true,5.0,55.0,10.0,GREEN,"",619
+"czekolada gorzka",pasek,1,5.0,76.0,2,"G3.1 Lite",true,4.5,52.0,10.0,GREEN,"",1195
+"czekolada gorzka",pasek,1,5.0,76.0,2,"Sonnet",true,8.5,97.0,17.0,YELLOW,"",975
+"czekolada gorzka",pasek,1,5.0,76.0,2,"G3.7 Flash",true,7.0,108.0,20.0,GREEN,"",5524
+"Piątnica serek wiejski z truskawkami",sztuka,1,15.0,165.0,1,"Haiku",true,13.5,160.5,150.0,YELLOW,"",3493
+"Piątnica serek wiejski z truskawkami",sztuka,1,15.0,165.0,1,"G3.6 Flash",true,17.3,145.0,150.0,GREEN,"",1111
+"Piątnica serek wiejski z truskawkami",sztuka,1,15.0,165.0,1,"G3.5 Lite",true,16.5,150.0,150.0,GREEN,"",580
+"Piątnica serek wiejski z truskawkami",sztuka,1,15.0,165.0,1,"G3.1 Lite",true,18.0,154.0,150.0,GREEN,"",9068
+"Piątnica serek wiejski z truskawkami",sztuka,1,15.0,165.0,1,"Sonnet",true,15.0,146.0,150.0,YELLOW,"",1775
+"Piątnica serek wiejski z truskawkami",sztuka,1,15.0,165.0,1,"G3.7 Flash",true,15.0,154.0,150.0,GREEN,"",3468
+"Piątnica serek wiejski z truskawkami",sztuka,1,15.0,165.0,2,"Haiku",true,13.5,161.0,150.0,YELLOW,"",2807
+"Piątnica serek wiejski z truskawkami",sztuka,1,15.0,165.0,2,"G3.6 Flash",true,18.0,153.0,150.0,GREEN,"",1519
+"Piątnica serek wiejski z truskawkami",sztuka,1,15.0,165.0,2,"G3.5 Lite",true,16.5,156.0,150.0,GREEN,"",508
+"Piątnica serek wiejski z truskawkami",sztuka,1,15.0,165.0,2,"G3.1 Lite",true,19.5,177.0,150.0,GREEN,"",3776
+"Piątnica serek wiejski z truskawkami",sztuka,1,15.0,165.0,2,"Sonnet",true,13.5,132.0,150.0,YELLOW,"",1317
+"Piątnica serek wiejski z truskawkami",sztuka,1,15.0,165.0,2,"G3.7 Flash",true,16.5,161.0,150.0,GREEN,"",2075
+"pistacje z łupinkami",łyżka,1,2.0,51.0,1,"Haiku",true,1.2,39.0,15.0,YELLOW,"",2617
+"pistacje z łupinkami",łyżka,1,2.0,51.0,1,"G3.6 Flash",true,1.1,33.9,6.0,GREEN,"",1243
+"pistacje z łupinkami",łyżka,1,2.0,51.0,1,"G3.5 Lite",true,0.8,34.0,10.0,YELLOW,"",647
+"pistacje z łupinkami",łyżka,1,2.0,51.0,1,"G3.1 Lite",true,1.5,34.0,10.0,GREEN,"",1284
+"pistacje z łupinkami",łyżka,1,2.0,51.0,1,"Sonnet",false,,,,,"nierealna waga porcji: 10.0 g",1000
+"pistacje z łupinkami",łyżka,1,2.0,51.0,1,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12013
+"pistacje z łupinkami",łyżka,1,2.0,51.0,2,"Haiku",true,1.7,55.0,20.0,YELLOW,"",3147
+"pistacje z łupinkami",łyżka,1,2.0,51.0,2,"G3.6 Flash",true,1.8,56.0,10.0,YELLOW,"",1214
+"pistacje z łupinkami",łyżka,1,2.0,51.0,2,"G3.5 Lite",true,0.9,32.0,10.0,GREEN,"",532
+"pistacje z łupinkami",łyżka,1,2.0,51.0,2,"G3.1 Lite",true,2.5,55.0,10.0,YELLOW,"",2751
+"pistacje z łupinkami",łyżka,1,2.0,51.0,2,"Sonnet",false,,,,,"nierealna waga porcji: 10.0 g",1004
+"pistacje z łupinkami",łyżka,1,2.0,51.0,2,"G3.7 Flash",true,1.1,34.0,10.0,YELLOW,"",11573
+"słonecznik",łyżka,1,2.0,58.0,1,"Haiku",true,1.1,59.0,10.0,YELLOW,"",2731
+"słonecznik",łyżka,1,2.0,58.0,1,"G3.6 Flash",true,1.2,59.0,10.0,GREEN,"",1165
+"słonecznik",łyżka,1,2.0,58.0,1,"G3.5 Lite",true,0.8,54.0,10.0,GREEN,"",487
+"słonecznik",łyżka,1,2.0,58.0,1,"G3.1 Lite",true,2.4,70.0,12.0,GREEN,"",1119
+"słonecznik",łyżka,1,2.0,58.0,1,"Sonnet",true,1.5,80.0,12.0,YELLOW,"",1387
+"słonecznik",łyżka,1,2.0,58.0,1,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12002
+"słonecznik",łyżka,1,2.0,58.0,2,"Haiku",true,1.1,58.0,10.0,YELLOW,"",2344
+"słonecznik",łyżka,1,2.0,58.0,2,"G3.6 Flash",true,2.0,58.0,10.0,GREEN,"",1355
+"słonecznik",łyżka,1,2.0,58.0,2,"G3.5 Lite",false,,,,,"nierealna waga porcji: 10.0 g",538
+"słonecznik",łyżka,1,2.0,58.0,2,"G3.1 Lite",true,2.0,60.0,10.0,GREEN,"",2643
+"słonecznik",łyżka,1,2.0,58.0,2,"Sonnet",true,1.2,66.0,11.0,YELLOW,"",1326
+"słonecznik",łyżka,1,2.0,58.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12005
+"gołąbek z ryżem mięsem",sztuka,1,16.0,173.0,1,"Haiku",true,14.0,200.0,200.0,YELLOW,"",1127
+"gołąbek z ryżem mięsem",sztuka,1,16.0,173.0,1,"G3.6 Flash",true,16.5,215.0,150.0,YELLOW,"",1270
+"gołąbek z ryżem mięsem",sztuka,1,16.0,173.0,1,"G3.5 Lite",true,16.5,160.0,200.0,YELLOW,"",599
+"gołąbek z ryżem mięsem",sztuka,1,16.0,173.0,1,"G3.1 Lite",true,16.0,196.0,200.0,YELLOW,"",3326
+"gołąbek z ryżem mięsem",sztuka,1,16.0,173.0,1,"Sonnet",true,11.0,128.0,120.0,YELLOW,"",1767
+"gołąbek z ryżem mięsem",sztuka,1,16.0,173.0,1,"G3.7 Flash",true,16.4,239.0,200.0,YELLOW,"",2610
+"gołąbek z ryżem mięsem",sztuka,1,16.0,173.0,2,"Haiku",true,14.0,178.0,180.0,YELLOW,"",1196
+"gołąbek z ryżem mięsem",sztuka,1,16.0,173.0,2,"G3.6 Flash",true,13.5,196.5,150.0,YELLOW,"",1154
+"gołąbek z ryżem mięsem",sztuka,1,16.0,173.0,2,"G3.5 Lite",true,15.0,172.0,200.0,YELLOW,"",639
+"gołąbek z ryżem mięsem",sztuka,1,16.0,173.0,2,"G3.1 Lite",true,18.5,202.0,200.0,YELLOW,"",1136
+"gołąbek z ryżem mięsem",sztuka,1,16.0,173.0,2,"Sonnet",true,11.0,127.0,120.0,YELLOW,"",1000
+"gołąbek z ryżem mięsem",sztuka,1,16.0,173.0,2,"G3.7 Flash",true,16.0,232.0,200.0,YELLOW,"",8410
+"Krasnystaw serek czekoladowy",sztuka,1,19.0,180.0,1,"Haiku",true,21.0,146.0,150.0,YELLOW,"",3349
+"Krasnystaw serek czekoladowy",sztuka,1,19.0,180.0,1,"G3.6 Flash",true,25.5,209.0,150.0,GREEN,"",1315
+"Krasnystaw serek czekoladowy",sztuka,1,19.0,180.0,1,"G3.5 Lite",true,21.0,153.0,150.0,GREEN,"",616
+"Krasnystaw serek czekoladowy",sztuka,1,19.0,180.0,1,"G3.1 Lite",true,18.0,147.0,150.0,GREEN,"",985
+"Krasnystaw serek czekoladowy",sztuka,1,19.0,180.0,1,"Sonnet",true,14.5,165.0,100.0,YELLOW,"",1111
+"Krasnystaw serek czekoladowy",sztuka,1,19.0,180.0,1,"G3.7 Flash",true,21.0,207.0,150.0,GREEN,"",5747
+"Krasnystaw serek czekoladowy",sztuka,1,19.0,180.0,2,"Haiku",true,14.0,99.0,100.0,YELLOW,"",2675
+"Krasnystaw serek czekoladowy",sztuka,1,19.0,180.0,2,"G3.6 Flash",true,23.3,212.0,175.0,GREEN,"",1206
+"Krasnystaw serek czekoladowy",sztuka,1,19.0,180.0,2,"G3.5 Lite",true,18.5,145.0,150.0,GREEN,"",658
+"Krasnystaw serek czekoladowy",sztuka,1,19.0,180.0,2,"G3.1 Lite",true,23.5,177.0,150.0,GREEN,"",3369
+"Krasnystaw serek czekoladowy",sztuka,1,19.0,180.0,2,"Sonnet",true,14.5,187.0,100.0,YELLOW,"",929
+"Krasnystaw serek czekoladowy",sztuka,1,19.0,180.0,2,"G3.7 Flash",true,23.3,223.4,150.0,GREEN,"",2125
+"krakers",sztuka,1,3.0,24.0,1,"Haiku",true,6.8,42.0,10.0,YELLOW,"",2284
+"krakers",sztuka,1,3.0,24.0,1,"G3.6 Flash",true,2.6,20.1,4.0,GREEN,"",1406
+"krakers",sztuka,1,3.0,24.0,1,"G3.5 Lite",true,0.7,6.0,1.5,GREEN,"",534
+"krakers",sztuka,1,3.0,24.0,1,"G3.1 Lite",false,,,,,"nierealna waga porcji: 5.0 g",1677
+"krakers",sztuka,1,3.0,24.0,1,"Sonnet",false,,,,,"nierealna waga porcji: 5.0 g",991
+"krakers",sztuka,1,3.0,24.0,1,"G3.7 Flash",true,2.4,19.0,4.0,GREEN,"",2547
+"krakers",sztuka,1,3.0,24.0,2,"Haiku",true,3.9,26.0,6.0,YELLOW,"",1706
+"krakers",sztuka,1,3.0,24.0,2,"G3.6 Flash",true,2.2,17.0,3.5,GREEN,"",1121
+"krakers",sztuka,1,3.0,24.0,2,"G3.5 Lite",true,0.7,5.6,1.5,GREEN,"",580
+"krakers",sztuka,1,3.0,24.0,2,"G3.1 Lite",true,3.3,25.0,5.0,GREEN,"",6669
+"krakers",sztuka,1,3.0,24.0,2,"Sonnet",false,,,,,"nierealna waga porcji: 5.0 g",930
+"krakers",sztuka,1,3.0,24.0,2,"G3.7 Flash",true,2.5,20.0,4.0,GREEN,"",8358
+"Kukurydza",sztuka,1,36.0,207.0,1,"Haiku",true,24.5,133.0,150.0,YELLOW,"",3832
+"Kukurydza",sztuka,1,36.0,207.0,1,"G3.6 Flash",true,27.3,150.0,140.0,YELLOW,"",1129
+"Kukurydza",sztuka,1,36.0,207.0,1,"G3.5 Lite",true,21.0,110.0,100.0,YELLOW,"",606
+"Kukurydza",sztuka,1,36.0,207.0,1,"G3.1 Lite",true,21.0,110.0,150.0,GREEN,"",2091
+"Kukurydza",sztuka,1,36.0,207.0,1,"Sonnet",true,29.0,158.0,150.0,YELLOW,"",1744
+"Kukurydza",sztuka,1,36.0,207.0,1,"G3.7 Flash",true,32.0,178.0,160.0,YELLOW,"",6307
+"Kukurydza",sztuka,1,36.0,207.0,2,"Haiku",true,25.0,138.0,150.0,YELLOW,"",3682
+"Kukurydza",sztuka,1,36.0,207.0,2,"G3.6 Flash",true,28.5,150.0,150.0,YELLOW,"",1262
+"Kukurydza",sztuka,1,36.0,207.0,2,"G3.5 Lite",true,21.0,110.0,100.0,GREEN,"",538
+"Kukurydza",sztuka,1,36.0,207.0,2,"G3.1 Lite",true,18.0,96.0,150.0,YELLOW,"",967
+"Kukurydza",sztuka,1,36.0,207.0,2,"Sonnet",true,29.0,150.0,200.0,YELLOW,"",1098
+"Kukurydza",sztuka,1,36.0,207.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12007
+"ketchup",łyżka,1,3.0,15.0,1,"Haiku",true,3.6,16.0,15.0,GREEN,"",2116
+"ketchup",łyżka,1,3.0,15.0,1,"G3.6 Flash",true,3.8,17.0,15.0,GREEN,"",1331
+"ketchup",łyżka,1,3.0,15.0,1,"G3.5 Lite",true,4.2,18.0,15.0,GREEN,"",554
+"ketchup",łyżka,1,3.0,15.0,1,"G3.1 Lite",true,4.6,20.0,20.0,GREEN,"",1996
+"ketchup",łyżka,1,3.0,15.0,1,"Sonnet",true,4.5,19.0,17.0,GREEN,"",1011
+"ketchup",łyżka,1,3.0,15.0,1,"G3.7 Flash",true,3.5,15.0,15.0,GREEN,"",6620
+"ketchup",łyżka,1,3.0,15.0,2,"Haiku",true,3.8,16.0,15.0,GREEN,"",2464
+"ketchup",łyżka,1,3.0,15.0,2,"G3.6 Flash",true,3.8,17.0,15.0,GREEN,"",1208
+"ketchup",łyżka,1,3.0,15.0,2,"G3.5 Lite",true,4.5,20.0,15.0,GREEN,"",571
+"ketchup",łyżka,1,3.0,15.0,2,"G3.1 Lite",true,3.5,15.0,15.0,GREEN,"",913
+"ketchup",łyżka,1,3.0,15.0,2,"Sonnet",true,4.5,19.0,17.0,GREEN,"",1017
+"ketchup",łyżka,1,3.0,15.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12001
+"ptasie mleczko",sztuka,1,7.0,53.0,1,"Haiku",true,7.4,42.0,12.0,GREEN,"",2748
+"ptasie mleczko",sztuka,1,7.0,53.0,1,"G3.6 Flash",true,7.1,54.0,12.0,GREEN,"",1374
+"ptasie mleczko",sztuka,1,7.0,53.0,1,"G3.5 Lite",true,4.6,45.0,13.3,GREEN,"",637
+"ptasie mleczko",sztuka,1,7.0,53.0,1,"G3.1 Lite",false,,,,,"brak odpowiedzi (przekroczono czas)",12001
+"ptasie mleczko",sztuka,1,7.0,53.0,1,"Sonnet",true,10.5,79.0,17.0,YELLOW,"",1032
+"ptasie mleczko",sztuka,1,7.0,53.0,1,"G3.7 Flash",true,6.0,47.0,10.5,GREEN,"",11091
+"ptasie mleczko",sztuka,1,7.0,53.0,2,"Haiku",true,6.9,41.0,11.0,GREEN,"",3153
+"ptasie mleczko",sztuka,1,7.0,53.0,2,"G3.6 Flash",true,7.1,54.0,12.0,GREEN,"",1357
+"ptasie mleczko",sztuka,1,7.0,53.0,2,"G3.5 Lite",true,4.5,43.0,13.0,GREEN,"",711
+"ptasie mleczko",sztuka,1,7.0,53.0,2,"G3.1 Lite",true,11.5,94.0,18.0,GREEN,"",2708
+"ptasie mleczko",sztuka,1,7.0,53.0,2,"Sonnet",true,10.5,79.0,17.0,YELLOW,"",940
+"ptasie mleczko",sztuka,1,7.0,53.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12001
+"chleb żytni razowy",kromka,1,15.0,79.0,1,"Haiku",true,21.0,115.0,40.0,YELLOW,"",1351
+"chleb żytni razowy",kromka,1,15.0,79.0,1,"G3.6 Flash",true,17.3,89.0,40.0,GREEN,"",1123
+"chleb żytni razowy",kromka,1,15.0,79.0,1,"G3.5 Lite",true,13.5,70.0,35.0,GREEN,"",540
+"chleb żytni razowy",kromka,1,15.0,79.0,1,"G3.1 Lite",true,24.5,120.0,45.0,GREEN,"",1370
+"chleb żytni razowy",kromka,1,15.0,79.0,1,"Sonnet",true,22.0,112.0,45.0,GREEN,"",1009
+"chleb żytni razowy",kromka,1,15.0,79.0,1,"G3.7 Flash",true,18.2,90.0,40.0,GREEN,"",7216
+"chleb żytni razowy",kromka,1,15.0,79.0,2,"Haiku",true,21.0,115.0,40.0,YELLOW,"",1423
+"chleb żytni razowy",kromka,1,15.0,79.0,2,"G3.6 Flash",true,16.7,88.0,35.0,GREEN,"",999
+"chleb żytni razowy",kromka,1,15.0,79.0,2,"G3.5 Lite",true,14.5,75.0,35.0,GREEN,"",601
+"chleb żytni razowy",kromka,1,15.0,79.0,2,"G3.1 Lite",true,23.5,125.0,45.0,GREEN,"",1000
+"chleb żytni razowy",kromka,1,15.0,79.0,2,"Sonnet",true,22.0,112.0,45.0,GREEN,"",987
+"chleb żytni razowy",kromka,1,15.0,79.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12004
+"drożdżówka z serem",sztuka,1,51.0,307.0,1,"Haiku",true,38.0,316.0,120.0,YELLOW,"",1067
+"drożdżówka z serem",sztuka,1,51.0,307.0,1,"G3.6 Flash",true,48.0,293.5,100.0,YELLOW,"",1745
+"drożdżówka z serem",sztuka,1,51.0,307.0,1,"G3.5 Lite",true,48.0,325.0,100.0,GREEN,"",498
+"drożdżówka z serem",sztuka,1,51.0,307.0,1,"G3.1 Lite",true,48.0,323.0,100.0,YELLOW,"",1095
+"drożdżówka z serem",sztuka,1,51.0,307.0,1,"Sonnet",true,41.0,288.0,100.0,YELLOW,"",1083
+"drożdżówka z serem",sztuka,1,51.0,307.0,1,"G3.7 Flash",true,54.0,342.0,120.0,YELLOW,"",11614
+"drożdżówka z serem",sztuka,1,51.0,307.0,2,"Haiku",true,38.0,304.0,120.0,YELLOW,"",972
+"drożdżówka z serem",sztuka,1,51.0,307.0,2,"G3.6 Flash",true,48.0,293.5,100.0,YELLOW,"",1270
+"drożdżówka z serem",sztuka,1,51.0,307.0,2,"G3.5 Lite",true,50.0,340.0,100.0,GREEN,"",553
+"drożdżówka z serem",sztuka,1,51.0,307.0,2,"G3.1 Lite",true,48.5,305.0,90.0,YELLOW,"",1103
+"drożdżówka z serem",sztuka,1,51.0,307.0,2,"Sonnet",true,42.0,295.0,100.0,YELLOW,"",984
+"drożdżówka z serem",sztuka,1,51.0,307.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12004
+"Truskawki",garść,1,4.0,23.0,1,"Haiku",true,4.5,21.0,80.0,GREEN,"",1073
+"Truskawki",garść,1,4.0,23.0,1,"G3.6 Flash",true,4.1,24.0,70.0,GREEN,"",1355
+"Truskawki",garść,1,4.0,23.0,1,"G3.5 Lite",true,7.5,32.0,100.0,GREEN,"",688
+"Truskawki",garść,1,4.0,23.0,1,"G3.1 Lite",true,7.7,32.0,100.0,GREEN,"",1763
+"Truskawki",garść,1,4.0,23.0,1,"Sonnet",true,6.0,28.0,80.0,GREEN,"",1493
+"Truskawki",garść,1,4.0,23.0,1,"G3.7 Flash",true,3.8,22.0,70.0,GREEN,"",2248
+"Truskawki",garść,1,4.0,23.0,2,"Haiku",true,4.5,21.0,80.0,YELLOW,"",956
+"Truskawki",garść,1,4.0,23.0,2,"G3.6 Flash",true,4.3,24.0,70.0,GREEN,"",1101
+"Truskawki",garść,1,4.0,23.0,2,"G3.5 Lite",true,7.5,35.0,100.0,GREEN,"",592
+"Truskawki",garść,1,4.0,23.0,2,"G3.1 Lite",true,7.0,35.0,100.0,GREEN,"",1567
+"Truskawki",garść,1,4.0,23.0,2,"Sonnet",true,5.5,28.0,80.0,GREEN,"",1307
+"Truskawki",garść,1,4.0,23.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12003
+"pizza Guseppe z szynką",sztuka,1,118.0,910.0,1,"Haiku",true,121.5,1090.0,450.0,YELLOW,"",2855
+"pizza Guseppe z szynką",sztuka,1,118.0,910.0,1,"G3.6 Flash",true,108.5,908.0,425.0,GREEN,"",1289
+"pizza Guseppe z szynką",sztuka,1,118.0,910.0,1,"G3.5 Lite",true,78.0,663.0,380.0,GREEN,"",671
+"pizza Guseppe z szynką",sztuka,1,118.0,910.0,1,"G3.1 Lite",true,65.0,480.0,380.0,GREEN,"",1001
+"pizza Guseppe z szynką",sztuka,1,118.0,910.0,1,"Sonnet",true,90.0,750.0,350.0,YELLOW,"",1464
+"pizza Guseppe z szynką",sztuka,1,118.0,910.0,1,"G3.7 Flash",true,111.4,934.0,425.0,GREEN,"",2076
+"pizza Guseppe z szynką",sztuka,1,118.0,910.0,2,"Haiku",true,150.0,1270.0,500.0,YELLOW,"",2859
+"pizza Guseppe z szynką",sztuka,1,118.0,910.0,2,"G3.6 Flash",true,108.8,870.0,425.0,GREEN,"",1320
+"pizza Guseppe z szynką",sztuka,1,118.0,910.0,2,"G3.5 Lite",true,72.0,639.0,380.0,GREEN,"",589
+"pizza Guseppe z szynką",sztuka,1,118.0,910.0,2,"G3.1 Lite",true,72.0,556.0,385.0,GREEN,"",4038
+"pizza Guseppe z szynką",sztuka,1,118.0,910.0,2,"Sonnet",true,85.0,720.0,350.0,YELLOW,"",1496
+"pizza Guseppe z szynką",sztuka,1,118.0,910.0,2,"G3.7 Flash",false,,,,,"brak odpowiedzi (przekroczono czas)",12011

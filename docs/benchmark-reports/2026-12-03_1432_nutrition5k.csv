@@ -1,0 +1,361 @@
+run,file,repeat,model,model_id,true_carbs_g,carbs_g,true_kcal,kcal,seconds,error,confidence
+1,dish_1561739212.png,1,Opus,claude-opus-5-5,23.8,23,134.0,167,6.777,,medium
+1,dish_1561739212.png,1,G3.7 Flash,gemini-3.7-flash,23.8,22,134.0,313,32.901,,medium
+1,dish_1561739212.png,1,G3.6 Flash,gemini-3.6-flash,23.8,17,134.0,230,4.197,,medium
+1,dish_1561739212.png,2,Opus,claude-opus-5-5,23.8,23,134.0,172,5.537,,medium
+1,dish_1561739212.png,2,G3.7 Flash,gemini-3.7-flash,23.8,20,134.0,301,34.972,,medium
+1,dish_1561739212.png,2,G3.6 Flash,gemini-3.6-flash,23.8,17,134.0,235,3.652,,medium
+1,dish_1561739212.png,3,Opus,claude-opus-5-5,23.8,26,134.0,197,4.644,,medium
+1,dish_1561739212.png,3,G3.7 Flash,gemini-3.7-flash,23.8,19,134.0,304,20.922,,medium
+1,dish_1561739212.png,3,G3.6 Flash,gemini-3.6-flash,23.8,15,134.0,240,3.505,,medium
+1,dish_1558549605.png,1,Opus,claude-opus-5-5,21.0,42,98.0,183,2.655,,medium
+1,dish_1558549605.png,1,G3.7 Flash,gemini-3.7-flash,21.0,42,98.0,193,60.153,,high
+1,dish_1558549605.png,1,G3.6 Flash,gemini-3.6-flash,21.0,36,98.0,165,4.256,,high
+1,dish_1558549605.png,2,Opus,claude-opus-5-5,21.0,42,98.0,183,2.86,,medium
+1,dish_1558549605.png,2,G3.7 Flash,gemini-3.7-flash,21.0,43,98.0,195,24.479,,high
+1,dish_1558549605.png,2,G3.6 Flash,gemini-3.6-flash,21.0,42,98.0,195,2.552,,high
+1,dish_1558549605.png,3,Opus,claude-opus-5-5,21.0,47,98.0,213,3.15,,medium
+1,dish_1558549605.png,3,G3.7 Flash,gemini-3.7-flash,21.0,37,98.0,168,13.207,,high
+1,dish_1558549605.png,3,G3.6 Flash,gemini-3.6-flash,21.0,37,98.0,168,3.123,,high
+1,dish_1563551164.png,1,Opus,claude-opus-5-5,46.8,26,340.0,293,4.996,,medium
+1,dish_1563551164.png,1,G3.7 Flash,gemini-3.7-flash,46.8,30,340.0,264,52.033,,medium
+1,dish_1563551164.png,1,G3.6 Flash,gemini-3.6-flash,46.8,29,340.0,247,6.812,,medium
+1,dish_1563551164.png,2,Opus,claude-opus-5-5,46.8,39,340.0,338,5.322,,medium
+1,dish_1563551164.png,2,G3.7 Flash,gemini-3.7-flash,46.8,28,340.0,213,12.908,,medium
+1,dish_1563551164.png,2,G3.6 Flash,gemini-3.6-flash,46.8,36,340.0,303,6.315,,medium
+1,dish_1563551164.png,3,Opus,claude-opus-5-5,46.8,29,340.0,350,5.346,,medium
+1,dish_1563551164.png,3,G3.7 Flash,gemini-3.7-flash,46.8,28,340.0,213,22.046,,medium
+1,dish_1563551164.png,3,G3.6 Flash,gemini-3.6-flash,46.8,30,340.0,200,3.575,,medium
+1,dish_1566590007.png,1,Opus,claude-opus-5-5,58.0,38,741.0,575,4.844,,medium
+1,dish_1566590007.png,1,G3.7 Flash,gemini-3.7-flash,58.0,61,741.0,558,28.141,,medium
+1,dish_1566590007.png,1,G3.6 Flash,gemini-3.6-flash,58.0,70,741.0,615,3.511,,medium
+1,dish_1566590007.png,2,Opus,claude-opus-5-5,58.0,38,741.0,572,5.291,,medium
+1,dish_1566590007.png,2,G3.7 Flash,gemini-3.7-flash,58.0,66,741.0,606,8.469,,low
+1,dish_1566590007.png,2,G3.6 Flash,gemini-3.6-flash,58.0,74,741.0,665,3.102,,medium
+1,dish_1566590007.png,3,Opus,claude-opus-5-5,58.0,39,741.0,570,4.857,,medium
+1,dish_1566590007.png,3,G3.7 Flash,gemini-3.7-flash,58.0,61,741.0,591,8.629,,medium
+1,dish_1566590007.png,3,G3.6 Flash,gemini-3.6-flash,58.0,58,741.0,510,28.443,,medium
+1,dish_1558717604.png,1,Opus,claude-opus-5-5,19.9,20,74.0,83,2.419,,medium
+1,dish_1558717604.png,1,G3.7 Flash,gemini-3.7-flash,19.9,21,74.0,93,2.843,,high
+1,dish_1558717604.png,1,G3.6 Flash,gemini-3.6-flash,19.9,20,74.0,85,3.145,,high
+1,dish_1558717604.png,2,Opus,claude-opus-5-5,19.9,20,74.0,84,2.534,,high
+1,dish_1558717604.png,2,G3.7 Flash,gemini-3.7-flash,19.9,21,74.0,93,2.845,,high
+1,dish_1558717604.png,2,G3.6 Flash,gemini-3.6-flash,19.9,18,74.0,85,3.083,,high
+1,dish_1558717604.png,3,Opus,claude-opus-5-5,19.9,18,74.0,78,2.614,,medium
+1,dish_1558717604.png,3,G3.7 Flash,gemini-3.7-flash,19.9,21,74.0,93,20.045,,high
+1,dish_1558717604.png,3,G3.6 Flash,gemini-3.6-flash,19.9,18,74.0,83,2.292,,high
+1,dish_1562786103.png,1,Opus,claude-opus-5-5,14.0,48,93.0,295,3.13,,low
+1,dish_1562786103.png,1,G3.7 Flash,gemini-3.7-flash,14.0,29,93.0,260,6.151,,low
+1,dish_1562786103.png,1,G3.6 Flash,gemini-3.6-flash,14.0,20,93.0,120,5.935,,low
+1,dish_1562786103.png,2,Opus,claude-opus-5-5,14.0,48,93.0,285,2.968,,low
+1,dish_1562786103.png,2,G3.7 Flash,gemini-3.7-flash,14.0,29,93.0,265,9.022,,low
+1,dish_1562786103.png,2,G3.6 Flash,gemini-3.6-flash,14.0,19,93.0,125,3.019,,low
+1,dish_1562786103.png,3,Opus,claude-opus-5-5,14.0,38,93.0,235,2.909,,low
+1,dish_1562786103.png,3,G3.7 Flash,gemini-3.7-flash,14.0,28,93.0,220,5.454,,low
+1,dish_1562786103.png,3,G3.6 Flash,gemini-3.6-flash,14.0,22,93.0,140,3.366,,low
+1,dish_1563998513.png,1,Opus,claude-opus-5-5,51.6,44,758.0,676,5.986,,medium
+1,dish_1563998513.png,1,G3.7 Flash,gemini-3.7-flash,51.6,23,758.0,611,13.153,,medium
+1,dish_1563998513.png,1,G3.6 Flash,gemini-3.6-flash,51.6,33,758.0,668,20.642,,medium
+1,dish_1563998513.png,2,Opus,claude-opus-5-5,51.6,48,758.0,709,6.13,,medium
+1,dish_1563998513.png,2,G3.7 Flash,gemini-3.7-flash,51.6,25,758.0,606,7.933,,medium
+1,dish_1563998513.png,2,G3.6 Flash,gemini-3.6-flash,51.6,35,758.0,603,2.675,,medium
+1,dish_1563998513.png,3,Opus,claude-opus-5-5,51.6,44,758.0,668,5.701,,medium
+1,dish_1563998513.png,3,G3.7 Flash,gemini-3.7-flash,51.6,26,758.0,616,11.045,,medium
+1,dish_1563998513.png,3,G3.6 Flash,gemini-3.6-flash,51.6,35,758.0,578,2.593,,medium
+1,dish_1562703345.png,1,Opus,claude-opus-5-5,19.1,25,154.0,230,2.82,,medium
+1,dish_1562703345.png,1,G3.7 Flash,gemini-3.7-flash,19.1,15,154.0,138,4.898,,medium
+1,dish_1562703345.png,1,G3.6 Flash,gemini-3.6-flash,19.1,16,154.0,155,4.995,,medium
+1,dish_1562703345.png,2,Opus,claude-opus-5-5,19.1,28,154.0,253,2.491,,medium
+1,dish_1562703345.png,2,G3.7 Flash,gemini-3.7-flash,19.1,16,154.0,140,2.888,,medium
+1,dish_1562703345.png,2,G3.6 Flash,gemini-3.6-flash,19.1,19,154.0,160,3.026,,medium
+1,dish_1562703345.png,3,Opus,claude-opus-5-5,19.1,32,154.0,280,2.735,,medium
+1,dish_1562703345.png,3,G3.7 Flash,gemini-3.7-flash,19.1,15,154.0,143,3.225,,medium
+1,dish_1562703345.png,3,G3.6 Flash,gemini-3.6-flash,19.1,20,154.0,180,3.334,,medium
+1,dish_1562963325.png,1,Opus,claude-opus-5-5,65.3,102,760.0,835,4.37,,medium
+1,dish_1562963325.png,1,G3.7 Flash,gemini-3.7-flash,65.3,83,760.0,680,7.425,,medium
+1,dish_1562963325.png,1,G3.6 Flash,gemini-3.6-flash,65.3,70,760.0,613,2.651,,medium
+1,dish_1562963325.png,2,Opus,claude-opus-5-5,65.3,100,760.0,835,4.991,,medium
+1,dish_1562963325.png,2,G3.7 Flash,gemini-3.7-flash,65.3,72,760.0,600,8.933,,medium
+1,dish_1562963325.png,2,G3.6 Flash,gemini-3.6-flash,65.3,69,760.0,555,5.338,,medium
+1,dish_1562963325.png,3,Opus,claude-opus-5-5,65.3,104,760.0,851,4.188,,medium
+1,dish_1562963325.png,3,G3.7 Flash,gemini-3.7-flash,65.3,63,760.0,564,5.612,,medium
+1,dish_1562963325.png,3,G3.6 Flash,gemini-3.6-flash,65.3,79,760.0,620,2.615,,medium
+1,dish_1562788536.png,1,Opus,claude-opus-5-5,44.8,62,245.0,331,5.193,,medium
+1,dish_1562788536.png,1,G3.7 Flash,gemini-3.7-flash,44.8,35,245.0,193,12.875,,medium
+1,dish_1562788536.png,1,G3.6 Flash,gemini-3.6-flash,44.8,34,245.0,188,4.146,,medium
+1,dish_1562788536.png,2,Opus,claude-opus-5-5,44.8,55,245.0,298,5.128,,medium
+1,dish_1562788536.png,2,G3.7 Flash,gemini-3.7-flash,44.8,43,245.0,248,3.342,,medium
+1,dish_1562788536.png,2,G3.6 Flash,gemini-3.6-flash,44.8,31,245.0,171,4.34,,medium
+1,dish_1562788536.png,3,Opus,claude-opus-5-5,44.8,55,245.0,310,5.435,,medium
+1,dish_1562788536.png,3,G3.7 Flash,gemini-3.7-flash,44.8,37,245.0,216,16.971,,medium
+1,dish_1562788536.png,3,G3.6 Flash,gemini-3.6-flash,44.8,35,245.0,200,22.441,,medium
+1,dish_1560444892.png,1,Opus,claude-opus-5-5,10.1,12,40.0,51,3.154,,medium
+1,dish_1560444892.png,1,G3.7 Flash,gemini-3.7-flash,10.1,12,40.0,50,40.451,,high
+1,dish_1560444892.png,1,G3.6 Flash,gemini-3.6-flash,10.1,7,40.0,32,3.212,,high
+1,dish_1560444892.png,2,Opus,claude-opus-5-5,10.1,12,40.0,51,3.381,,medium
+1,dish_1560444892.png,2,G3.7 Flash,gemini-3.7-flash,10.1,13,40.0,53,22.829,,high
+1,dish_1560444892.png,2,G3.6 Flash,gemini-3.6-flash,10.1,9,40.0,37,3.956,,high
+1,dish_1560444892.png,3,Opus,claude-opus-5-5,10.1,12,40.0,51,2.505,,medium
+1,dish_1560444892.png,3,G3.7 Flash,gemini-3.7-flash,10.1,13,40.0,53,23.504,,high
+1,dish_1560444892.png,3,G3.6 Flash,gemini-3.6-flash,10.1,7,40.0,32,3.112,,high
+1,dish_1561667207.png,1,Opus,claude-opus-5-5,13.4,30,249.0,398,3.562,,low
+1,dish_1561667207.png,1,G3.7 Flash,gemini-3.7-flash,13.4,3,249.0,317,24.144,,medium
+1,dish_1561667207.png,1,G3.6 Flash,gemini-3.6-flash,13.4,3,249.0,320,7.38,,medium
+1,dish_1561667207.png,2,Opus,claude-opus-5-5,13.4,36,249.0,435,3.766,,low
+1,dish_1561667207.png,2,G3.7 Flash,gemini-3.7-flash,13.4,3,249.0,391,29.087,,medium
+1,dish_1561667207.png,2,G3.6 Flash,gemini-3.6-flash,13.4,3,249.0,343,31.87,,medium
+1,dish_1561667207.png,3,Opus,claude-opus-5-5,13.4,36,249.0,428,3.888,,low
+1,dish_1561667207.png,3,G3.7 Flash,gemini-3.7-flash,13.4,3,249.0,361,48.252,,medium
+1,dish_1561667207.png,3,G3.6 Flash,gemini-3.6-flash,13.4,3,249.0,396,3.365,,medium
+1,dish_1565030391.png,1,Opus,claude-opus-5-5,12.1,39,609.0,390,5.448,,low
+1,dish_1565030391.png,1,G3.7 Flash,gemini-3.7-flash,12.1,19,609.0,287,57.634,,medium
+1,dish_1565030391.png,1,G3.6 Flash,gemini-3.6-flash,12.1,29,609.0,257,2.757,,medium
+1,dish_1565030391.png,2,Opus,claude-opus-5-5,12.1,42,609.0,383,5.623,,low
+1,dish_1565030391.png,2,G3.7 Flash,gemini-3.7-flash,12.1,17,609.0,253,25.056,,medium
+1,dish_1565030391.png,2,G3.6 Flash,gemini-3.6-flash,12.1,35,609.0,320,3.202,,medium
+1,dish_1565030391.png,3,Opus,claude-opus-5-5,12.1,43,609.0,371,5.091,,low
+1,dish_1565030391.png,3,G3.7 Flash,gemini-3.7-flash,12.1,20,609.0,315,51.301,,medium
+1,dish_1565030391.png,3,G3.6 Flash,gemini-3.6-flash,12.1,31,609.0,278,6.54,,medium
+1,dish_1566328805.png,1,Opus,claude-opus-5-5,85.1,92,928.0,927,4.95,,medium
+1,dish_1566328805.png,1,G3.7 Flash,gemini-3.7-flash,85.1,80,928.0,773,6.74,,medium
+1,dish_1566328805.png,1,G3.6 Flash,gemini-3.6-flash,85.1,61,928.0,658,4.504,,medium
+1,dish_1566328805.png,2,Opus,claude-opus-5-5,85.1,92,928.0,987,4.488,,medium
+1,dish_1566328805.png,2,G3.7 Flash,gemini-3.7-flash,85.1,82,928.0,783,25.536,,medium
+1,dish_1566328805.png,2,G3.6 Flash,gemini-3.6-flash,85.1,66,928.0,668,3.733,,medium
+1,dish_1566328805.png,3,Opus,claude-opus-5-5,85.1,80,928.0,851,4.506,,medium
+1,dish_1566328805.png,3,G3.7 Flash,gemini-3.7-flash,85.1,82,928.0,803,43.275,,medium
+1,dish_1566328805.png,3,G3.6 Flash,gemini-3.6-flash,85.1,,928.0,,90.007,brak odpowiedzi (przekroczono czas),
+1,dish_1566502573.png,1,Opus,claude-opus-5-5,60.7,44,822.0,579,6.564,,medium
+1,dish_1566502573.png,1,G3.7 Flash,gemini-3.7-flash,60.7,38,822.0,442,27.824,,medium
+1,dish_1566502573.png,1,G3.6 Flash,gemini-3.6-flash,60.7,35,822.0,428,2.609,,medium
+1,dish_1566502573.png,2,Opus,claude-opus-5-5,60.7,42,822.0,580,6.785,,medium
+1,dish_1566502573.png,2,G3.7 Flash,gemini-3.7-flash,60.7,37,822.0,415,19.652,,medium
+1,dish_1566502573.png,2,G3.6 Flash,gemini-3.6-flash,60.7,37,822.0,450,2.193,,medium
+1,dish_1566502573.png,3,Opus,claude-opus-5-5,60.7,43,822.0,607,6.875,,medium
+1,dish_1566502573.png,3,G3.7 Flash,gemini-3.7-flash,60.7,37,822.0,436,27.512,,medium
+1,dish_1566502573.png,3,G3.6 Flash,gemini-3.6-flash,60.7,35,822.0,438,2.61,,medium
+1,dish_1566502505.png,1,Opus,claude-opus-5-5,33.1,10,455.0,326,5.571,,medium
+1,dish_1566502505.png,1,G3.7 Flash,gemini-3.7-flash,33.1,15,455.0,308,4.641,,medium
+1,dish_1566502505.png,1,G3.6 Flash,gemini-3.6-flash,33.1,22,455.0,321,3.614,,medium
+1,dish_1566502505.png,2,Opus,claude-opus-5-5,33.1,12,455.0,346,4.982,,medium
+1,dish_1566502505.png,2,G3.7 Flash,gemini-3.7-flash,33.1,15,455.0,383,4.948,,medium
+1,dish_1566502505.png,2,G3.6 Flash,gemini-3.6-flash,33.1,16,455.0,388,5.36,,medium
+1,dish_1566502505.png,3,Opus,claude-opus-5-5,33.1,12,455.0,351,5.379,,medium
+1,dish_1566502505.png,3,G3.7 Flash,gemini-3.7-flash,33.1,10,455.0,326,4.365,,medium
+1,dish_1566502505.png,3,G3.6 Flash,gemini-3.6-flash,33.1,10,455.0,245,3.634,,medium
+1,dish_1558722207.png,1,Opus,claude-opus-5-5,22.4,20,83.0,85,2.348,,medium
+1,dish_1558722207.png,1,G3.7 Flash,gemini-3.7-flash,22.4,18,83.0,80,6.925,,high
+1,dish_1558722207.png,1,G3.6 Flash,gemini-3.6-flash,22.4,19,83.0,85,3.537,,high
+1,dish_1558722207.png,2,Opus,claude-opus-5-5,22.4,20,83.0,88,2.375,,medium
+1,dish_1558722207.png,2,G3.7 Flash,gemini-3.7-flash,22.4,19,83.0,83,11.629,,high
+1,dish_1558722207.png,2,G3.6 Flash,gemini-3.6-flash,22.4,18,83.0,80,3.293,,high
+1,dish_1558722207.png,3,Opus,claude-opus-5-5,22.4,20,83.0,85,2.488,,medium
+1,dish_1558722207.png,3,G3.7 Flash,gemini-3.7-flash,22.4,18,83.0,83,10.145,,high
+1,dish_1558722207.png,3,G3.6 Flash,gemini-3.6-flash,22.4,19,83.0,88,3.016,,high
+1,dish_1560444931.png,1,Opus,claude-opus-5-5,16.5,30,113.0,244,4.028,,medium
+1,dish_1560444931.png,1,G3.7 Flash,gemini-3.7-flash,16.5,21,113.0,185,51.489,,medium
+1,dish_1560444931.png,1,G3.6 Flash,gemini-3.6-flash,16.5,19,113.0,171,4.191,,medium
+1,dish_1560444931.png,2,Opus,claude-opus-5-5,16.5,31,113.0,246,4.283,,medium
+1,dish_1560444931.png,2,G3.7 Flash,gemini-3.7-flash,16.5,22,113.0,194,42.087,,medium
+1,dish_1560444931.png,2,G3.6 Flash,gemini-3.6-flash,16.5,18,113.0,156,2.853,,medium
+1,dish_1560444931.png,3,Opus,claude-opus-5-5,16.5,29,113.0,234,4.196,,medium
+1,dish_1560444931.png,3,G3.7 Flash,gemini-3.7-flash,16.5,20,113.0,188,27.563,,medium
+1,dish_1560444931.png,3,G3.6 Flash,gemini-3.6-flash,16.5,17,113.0,156,3.257,,high
+1,dish_1559849020.png,1,Opus,claude-opus-5-5,12.1,6,46.0,35,2.735,,medium
+1,dish_1559849020.png,1,G3.7 Flash,gemini-3.7-flash,12.1,12,46.0,50,27.454,,high
+1,dish_1559849020.png,1,G3.6 Flash,gemini-3.6-flash,12.1,15,46.0,63,4.25,,high
+1,dish_1559849020.png,2,Opus,claude-opus-5-5,12.1,7,46.0,38,2.16,,medium
+1,dish_1559849020.png,2,G3.7 Flash,gemini-3.7-flash,12.1,12,46.0,50,25.165,,high
+1,dish_1559849020.png,2,G3.6 Flash,gemini-3.6-flash,12.1,16,46.0,65,2.739,,high
+1,dish_1559849020.png,3,Opus,claude-opus-5-5,12.1,6,46.0,35,1.906,,medium
+1,dish_1559849020.png,3,G3.7 Flash,gemini-3.7-flash,12.1,15,46.0,64,20.992,,high
+1,dish_1559849020.png,3,G3.6 Flash,gemini-3.6-flash,12.1,15,46.0,63,2.536,,high
+1,dish_1562788601.png,1,Opus,claude-opus-5-5,48.8,62,413.0,633,6.171,,medium
+1,dish_1562788601.png,1,G3.7 Flash,gemini-3.7-flash,48.8,37,413.0,398,40.112,,medium
+1,dish_1562788601.png,1,G3.6 Flash,gemini-3.6-flash,48.8,32,413.0,296,4.3,,medium
+1,dish_1562788601.png,2,Opus,claude-opus-5-5,48.8,64,413.0,573,6.1,,medium
+1,dish_1562788601.png,2,G3.7 Flash,gemini-3.7-flash,48.8,35,413.0,358,10.8,,medium
+1,dish_1562788601.png,2,G3.6 Flash,gemini-3.6-flash,48.8,37,413.0,360,4.203,,medium
+1,dish_1562788601.png,3,Opus,claude-opus-5-5,48.8,63,413.0,581,5.759,,medium
+1,dish_1562788601.png,3,G3.7 Flash,gemini-3.7-flash,48.8,37,413.0,366,5.284,,medium
+1,dish_1562788601.png,3,G3.6 Flash,gemini-3.6-flash,48.8,36,413.0,331,3.339,,medium
+1,dish_1558639440.png,1,Opus,claude-opus-5-5,16.2,17,60.0,73,2.763,,medium
+1,dish_1558639440.png,1,G3.7 Flash,gemini-3.7-flash,16.2,21,60.0,93,9.372,,high
+1,dish_1558639440.png,1,G3.6 Flash,gemini-3.6-flash,16.2,17,60.0,75,3.295,,high
+1,dish_1558639440.png,2,Opus,claude-opus-5-5,16.2,18,60.0,78,2.791,,medium
+1,dish_1558639440.png,2,G3.7 Flash,gemini-3.7-flash,16.2,19,60.0,80,24.713,,high
+1,dish_1558639440.png,2,G3.6 Flash,gemini-3.6-flash,16.2,19,60.0,83,2.468,,high
+1,dish_1558639440.png,3,Opus,claude-opus-5-5,16.2,17,60.0,71,2.516,,medium
+1,dish_1558639440.png,3,G3.7 Flash,gemini-3.7-flash,16.2,21,60.0,93,17.596,,high
+1,dish_1558639440.png,3,G3.6 Flash,gemini-3.6-flash,16.2,17,60.0,78,2.786,,high
+1,dish_1559844490.png,1,Opus,claude-opus-5-5,27.5,30,108.0,128,3.799,,medium
+1,dish_1559844490.png,1,G3.7 Flash,gemini-3.7-flash,27.5,28,108.0,122,20.747,,high
+1,dish_1559844490.png,1,G3.6 Flash,gemini-3.6-flash,27.5,25,108.0,110,4.155,,high
+1,dish_1559844490.png,2,Opus,claude-opus-5-5,27.5,30,108.0,134,3.776,,medium
+1,dish_1559844490.png,2,G3.7 Flash,gemini-3.7-flash,27.5,25,108.0,112,32.17,,high
+1,dish_1559844490.png,2,G3.6 Flash,gemini-3.6-flash,27.5,27,108.0,122,2.193,,high
+1,dish_1559844490.png,3,Opus,claude-opus-5-5,27.5,29,108.0,126,4.089,,medium
+1,dish_1559844490.png,3,G3.7 Flash,gemini-3.7-flash,27.5,28,108.0,120,13.888,,high
+1,dish_1559844490.png,3,G3.6 Flash,gemini-3.6-flash,27.5,26,108.0,113,3.48,,high
+1,dish_1558031394.png,1,Opus,claude-opus-5-5,55.5,74,237.0,396,5.209,,medium
+1,dish_1558031394.png,1,G3.7 Flash,gemini-3.7-flash,55.5,46,237.0,257,32.864,,medium
+1,dish_1558031394.png,1,G3.6 Flash,gemini-3.6-flash,55.5,52,237.0,260,3.822,,medium
+1,dish_1558031394.png,2,Opus,claude-opus-5-5,55.5,81,237.0,429,4.786,,medium
+1,dish_1558031394.png,2,G3.7 Flash,gemini-3.7-flash,55.5,53,237.0,297,10.165,,medium
+1,dish_1558031394.png,2,G3.6 Flash,gemini-3.6-flash,55.5,55,237.0,295,2.409,,medium
+1,dish_1558031394.png,3,Opus,claude-opus-5-5,55.5,66,237.0,365,4.95,,medium
+1,dish_1558031394.png,3,G3.7 Flash,gemini-3.7-flash,55.5,56,237.0,305,15.521,,medium
+1,dish_1558031394.png,3,G3.6 Flash,gemini-3.6-flash,55.5,54,237.0,292,2.321,,medium
+1,dish_1566838378.png,1,Opus,claude-opus-5-5,49.1,29,286.0,272,5.326,,medium
+1,dish_1566838378.png,1,G3.7 Flash,gemini-3.7-flash,49.1,17,286.0,155,50.599,,medium
+1,dish_1566838378.png,1,G3.6 Flash,gemini-3.6-flash,49.1,17,286.0,153,6.188,,high
+1,dish_1566838378.png,2,Opus,claude-opus-5-5,49.1,35,286.0,325,5.32,,medium
+1,dish_1566838378.png,2,G3.7 Flash,gemini-3.7-flash,49.1,21,286.0,172,19.851,,medium
+1,dish_1566838378.png,2,G3.6 Flash,gemini-3.6-flash,49.1,19,286.0,165,3.058,,medium
+1,dish_1566838378.png,3,Opus,claude-opus-5-5,49.1,33,286.0,303,5.521,,medium
+1,dish_1566838378.png,3,G3.7 Flash,gemini-3.7-flash,49.1,21,286.0,182,45.426,,medium
+1,dish_1566838378.png,3,G3.6 Flash,gemini-3.6-flash,49.1,18,286.0,164,3.361,,medium
+1,dish_1561578865.png,1,Opus,claude-opus-5-5,49.7,66,417.0,600,5.95,,medium
+1,dish_1561578865.png,1,G3.7 Flash,gemini-3.7-flash,49.7,51,417.0,459,4.823,,medium
+1,dish_1561578865.png,1,G3.6 Flash,gemini-3.6-flash,49.7,49,417.0,440,3.037,,medium
+1,dish_1561578865.png,2,Opus,claude-opus-5-5,49.7,71,417.0,599,5.177,,medium
+1,dish_1561578865.png,2,G3.7 Flash,gemini-3.7-flash,49.7,57,417.0,491,3.813,,medium
+1,dish_1561578865.png,2,G3.6 Flash,gemini-3.6-flash,49.7,43,417.0,383,3.71,,medium
+1,dish_1561578865.png,3,Opus,claude-opus-5-5,49.7,74,417.0,614,5.282,,medium
+1,dish_1561578865.png,3,G3.7 Flash,gemini-3.7-flash,49.7,56,417.0,475,3.161,,medium
+1,dish_1561578865.png,3,G3.6 Flash,gemini-3.6-flash,49.7,49,417.0,443,2.93,,medium
+1,dish_1560975601.png,1,Opus,claude-opus-5-5,17.9,37,234.0,498,5.021,,medium
+1,dish_1560975601.png,1,G3.7 Flash,gemini-3.7-flash,17.9,22,234.0,340,28.107,,medium
+1,dish_1560975601.png,1,G3.6 Flash,gemini-3.6-flash,17.9,27,234.0,383,3.372,,medium
+1,dish_1560975601.png,2,Opus,claude-opus-5-5,17.9,38,234.0,557,5.224,,medium
+1,dish_1560975601.png,2,G3.7 Flash,gemini-3.7-flash,17.9,28,234.0,413,14.316,,medium
+1,dish_1560975601.png,2,G3.6 Flash,gemini-3.6-flash,17.9,25,234.0,364,2.759,,medium
+1,dish_1560975601.png,3,Opus,claude-opus-5-5,17.9,34,234.0,530,5.372,,medium
+1,dish_1560975601.png,3,G3.7 Flash,gemini-3.7-flash,17.9,26,234.0,408,14.02,,medium
+1,dish_1560975601.png,3,G3.6 Flash,gemini-3.6-flash,17.9,30,234.0,436,2.469,,medium
+1,dish_1565035774.png,1,Opus,claude-opus-5-5,12.2,11,58.0,64,4.913,,medium
+1,dish_1565035774.png,1,G3.7 Flash,gemini-3.7-flash,12.2,7,58.0,45,10.279,,high
+1,dish_1565035774.png,1,G3.6 Flash,gemini-3.6-flash,12.2,6,58.0,39,3.95,,high
+1,dish_1565035774.png,2,Opus,claude-opus-5-5,12.2,11,58.0,64,4.613,,medium
+1,dish_1565035774.png,2,G3.7 Flash,gemini-3.7-flash,12.2,8,58.0,46,11.347,,high
+1,dish_1565035774.png,2,G3.6 Flash,gemini-3.6-flash,12.2,7,58.0,43,3.217,,high
+1,dish_1565035774.png,3,Opus,claude-opus-5-5,12.2,11,58.0,61,4.722,,medium
+1,dish_1565035774.png,3,G3.7 Flash,gemini-3.7-flash,12.2,8,58.0,46,8.098,,high
+1,dish_1565035774.png,3,G3.6 Flash,gemini-3.6-flash,12.2,7,58.0,44,4.151,,high
+1,dish_1563998323.png,1,Opus,claude-opus-5-5,35.3,32,635.0,618,5.035,,medium
+1,dish_1563998323.png,1,G3.7 Flash,gemini-3.7-flash,35.3,26,635.0,496,37.321,,medium
+1,dish_1563998323.png,1,G3.6 Flash,gemini-3.6-flash,35.3,20,635.0,388,5.992,,high
+1,dish_1563998323.png,2,Opus,claude-opus-5-5,35.3,30,635.0,578,4.786,,medium
+1,dish_1563998323.png,2,G3.7 Flash,gemini-3.7-flash,35.3,25,635.0,491,20.322,,medium
+1,dish_1563998323.png,2,G3.6 Flash,gemini-3.6-flash,35.3,17,635.0,426,4.852,,medium
+1,dish_1563998323.png,3,Opus,claude-opus-5-5,35.3,32,635.0,631,5.109,,medium
+1,dish_1563998323.png,3,G3.7 Flash,gemini-3.7-flash,35.3,21,635.0,456,14.956,,medium
+1,dish_1563998323.png,3,G3.6 Flash,gemini-3.6-flash,35.3,22,635.0,413,2.771,,medium
+1,dish_1566838407.png,1,Opus,claude-opus-5-5,62.4,41,359.0,323,6.254,,medium
+1,dish_1566838407.png,1,G3.7 Flash,gemini-3.7-flash,62.4,33,359.0,264,23.99,,medium
+1,dish_1566838407.png,1,G3.6 Flash,gemini-3.6-flash,62.4,24,359.0,228,3.942,,medium
+1,dish_1566838407.png,2,Opus,claude-opus-5-5,62.4,41,359.0,354,5.418,,medium
+1,dish_1566838407.png,2,G3.7 Flash,gemini-3.7-flash,62.4,30,359.0,220,54.754,,medium
+1,dish_1566838407.png,2,G3.6 Flash,gemini-3.6-flash,62.4,26,359.0,233,2.755,,medium
+1,dish_1566838407.png,3,Opus,claude-opus-5-5,62.4,41,359.0,361,5.314,,medium
+1,dish_1566838407.png,3,G3.7 Flash,gemini-3.7-flash,62.4,27,359.0,218,28.45,,medium
+1,dish_1566838407.png,3,G3.6 Flash,gemini-3.6-flash,62.4,29,359.0,256,2.721,,medium
+1,dish_1563996485.png,1,Opus,claude-opus-5-5,16.6,21,178.0,184,4.813,,medium
+1,dish_1563996485.png,1,G3.7 Flash,gemini-3.7-flash,16.6,16,178.0,145,11.912,,medium
+1,dish_1563996485.png,1,G3.6 Flash,gemini-3.6-flash,16.6,17,178.0,127,3.63,,medium
+1,dish_1563996485.png,2,Opus,claude-opus-5-5,16.6,23,178.0,205,4.271,,medium
+1,dish_1563996485.png,2,G3.7 Flash,gemini-3.7-flash,16.6,15,178.0,136,22.697,,medium
+1,dish_1563996485.png,2,G3.6 Flash,gemini-3.6-flash,16.6,15,178.0,115,3.435,,high
+1,dish_1563996485.png,3,Opus,claude-opus-5-5,16.6,27,178.0,219,5.154,,medium
+1,dish_1563996485.png,3,G3.7 Flash,gemini-3.7-flash,16.6,17,178.0,155,20.716,,medium
+1,dish_1563996485.png,3,G3.6 Flash,gemini-3.6-flash,16.6,15,178.0,133,5.103,,medium
+1,dish_1562172600.png,1,Opus,claude-opus-5-5,16.4,30,264.0,315,7.039,,medium
+1,dish_1562172600.png,1,G3.7 Flash,gemini-3.7-flash,16.4,25,264.0,265,14.72,,medium
+1,dish_1562172600.png,1,G3.6 Flash,gemini-3.6-flash,16.4,18,264.0,190,4.259,,medium
+1,dish_1562172600.png,2,Opus,claude-opus-5-5,16.4,30,264.0,300,4.642,,medium
+1,dish_1562172600.png,2,G3.7 Flash,gemini-3.7-flash,16.4,21,264.0,240,17.216,,medium
+1,dish_1562172600.png,2,G3.6 Flash,gemini-3.6-flash,16.4,22,264.0,220,3.677,,medium
+1,dish_1562172600.png,3,Opus,claude-opus-5-5,16.4,32,264.0,310,4.941,,medium
+1,dish_1562172600.png,3,G3.7 Flash,gemini-3.7-flash,16.4,20,264.0,243,14.607,,medium
+1,dish_1562172600.png,3,G3.6 Flash,gemini-3.6-flash,16.4,22,264.0,233,3.165,,medium
+1,dish_1558114284.png,1,Opus,claude-opus-5-5,22.6,48,162.0,195,4.286,,medium
+1,dish_1558114284.png,1,G3.7 Flash,gemini-3.7-flash,22.6,46,162.0,188,26.176,,high
+1,dish_1558114284.png,1,G3.6 Flash,gemini-3.6-flash,22.6,38,162.0,168,6.377,,high
+1,dish_1558114284.png,2,Opus,claude-opus-5-5,22.6,48,162.0,202,4.208,,medium
+1,dish_1558114284.png,2,G3.7 Flash,gemini-3.7-flash,22.6,46,162.0,190,18.257,,high
+1,dish_1558114284.png,2,G3.6 Flash,gemini-3.6-flash,22.6,39,162.0,173,4.167,,high
+1,dish_1558114284.png,3,Opus,claude-opus-5-5,22.6,49,162.0,207,4.302,,medium
+1,dish_1558114284.png,3,G3.7 Flash,gemini-3.7-flash,22.6,43,162.0,185,21.637,,high
+1,dish_1558114284.png,3,G3.6 Flash,gemini-3.6-flash,22.6,43,162.0,184,3.237,,high
+1,dish_1562776497.png,1,Opus,claude-opus-5-5,32.8,40,292.0,476,4.748,,medium
+1,dish_1562776497.png,1,G3.7 Flash,gemini-3.7-flash,32.8,36,292.0,423,25.619,,medium
+1,dish_1562776497.png,1,G3.6 Flash,gemini-3.6-flash,32.8,34,292.0,418,4.957,,medium
+1,dish_1562776497.png,2,Opus,claude-opus-5-5,32.8,38,292.0,460,4.701,,medium
+1,dish_1562776497.png,2,G3.7 Flash,gemini-3.7-flash,32.8,35,292.0,426,15.115,,medium
+1,dish_1562776497.png,2,G3.6 Flash,gemini-3.6-flash,32.8,36,292.0,403,3.873,,medium
+1,dish_1562776497.png,3,Opus,claude-opus-5-5,32.8,40,292.0,456,3.982,,medium
+1,dish_1562776497.png,3,G3.7 Flash,gemini-3.7-flash,32.8,32,292.0,408,40.563,,medium
+1,dish_1562776497.png,3,G3.6 Flash,gemini-3.6-flash,32.8,29,292.0,353,4.413,,high
+1,dish_1562774206.png,1,Opus,claude-opus-5-5,26.3,39,299.0,445,6.121,,medium
+1,dish_1562774206.png,1,G3.7 Flash,gemini-3.7-flash,26.3,29,299.0,364,24.805,,medium
+1,dish_1562774206.png,1,G3.6 Flash,gemini-3.6-flash,26.3,29,299.0,347,4.838,,high
+1,dish_1562774206.png,2,Opus,claude-opus-5-5,26.3,46,299.0,497,6.055,,medium
+1,dish_1562774206.png,2,G3.7 Flash,gemini-3.7-flash,26.3,31,299.0,355,15.121,,medium
+1,dish_1562774206.png,2,G3.6 Flash,gemini-3.6-flash,26.3,24,299.0,324,2.991,,medium
+1,dish_1562774206.png,3,Opus,claude-opus-5-5,26.3,40,299.0,421,6.086,,medium
+1,dish_1562774206.png,3,G3.7 Flash,gemini-3.7-flash,26.3,31,299.0,349,23.869,,medium
+1,dish_1562774206.png,3,G3.6 Flash,gemini-3.6-flash,26.3,30,299.0,355,3.687,,medium
+1,dish_1563984296.png,1,Opus,claude-opus-5-5,44.6,55,436.0,372,6.096,,medium
+1,dish_1563984296.png,1,G3.7 Flash,gemini-3.7-flash,44.6,28,436.0,262,28.238,,medium
+1,dish_1563984296.png,1,G3.6 Flash,gemini-3.6-flash,44.6,23,436.0,216,6.463,,medium
+1,dish_1563984296.png,2,Opus,claude-opus-5-5,44.6,57,436.0,387,5.503,,medium
+1,dish_1563984296.png,2,G3.7 Flash,gemini-3.7-flash,44.6,28,436.0,236,52.321,,medium
+1,dish_1563984296.png,2,G3.6 Flash,gemini-3.6-flash,44.6,27,436.0,232,4.283,,medium
+1,dish_1563984296.png,3,Opus,claude-opus-5-5,44.6,57,436.0,381,5.89,,medium
+1,dish_1563984296.png,3,G3.7 Flash,gemini-3.7-flash,44.6,27,436.0,233,47.078,,medium
+1,dish_1563984296.png,3,G3.6 Flash,gemini-3.6-flash,44.6,31,436.0,253,5.018,,medium
+1,dish_1562099157.png,1,Opus,claude-opus-5-5,19.9,30,278.0,424,5.907,,low
+1,dish_1562099157.png,1,G3.7 Flash,gemini-3.7-flash,19.9,23,278.0,353,6.145,,medium
+1,dish_1562099157.png,1,G3.6 Flash,gemini-3.6-flash,19.9,25,278.0,336,5.462,,medium
+1,dish_1562099157.png,2,Opus,claude-opus-5-5,19.9,38,278.0,441,5.969,,low
+1,dish_1562099157.png,2,G3.7 Flash,gemini-3.7-flash,19.9,18,278.0,310,15.776,,medium
+1,dish_1562099157.png,2,G3.6 Flash,gemini-3.6-flash,19.9,22,278.0,356,5.012,,medium
+1,dish_1562099157.png,3,Opus,claude-opus-5-5,19.9,41,278.0,425,5.828,,low
+1,dish_1562099157.png,3,G3.7 Flash,gemini-3.7-flash,19.9,15,278.0,314,14.284,,medium
+1,dish_1562099157.png,3,G3.6 Flash,gemini-3.6-flash,19.9,22,278.0,326,4.629,,medium
+1,dish_1559850283.png,1,Opus,claude-opus-5-5,10.7,3,272.0,175,2.348,,medium
+1,dish_1559850283.png,1,G3.7 Flash,gemini-3.7-flash,10.7,2,272.0,145,25.582,,high
+1,dish_1559850283.png,1,G3.6 Flash,gemini-3.6-flash,10.7,3,272.0,205,3.668,,high
+1,dish_1559850283.png,2,Opus,claude-opus-5-5,10.7,7,272.0,218,2.252,,medium
+1,dish_1559850283.png,2,G3.7 Flash,gemini-3.7-flash,10.7,3,272.0,150,62.342,,high
+1,dish_1559850283.png,2,G3.6 Flash,gemini-3.6-flash,10.7,3,272.0,175,3.313,,high
+1,dish_1559850283.png,3,Opus,claude-opus-5-5,10.7,7,272.0,208,2.795,,medium
+1,dish_1559850283.png,3,G3.7 Flash,gemini-3.7-flash,10.7,2,272.0,150,34.802,,high
+1,dish_1559850283.png,3,G3.6 Flash,gemini-3.6-flash,10.7,3,272.0,170,59.425,,high
+1,dish_1565894910.png,1,Opus,claude-opus-5-5,67.9,94,537.0,770,3.047,,medium
+1,dish_1565894910.png,1,G3.7 Flash,gemini-3.7-flash,67.9,66,537.0,580,33.536,,medium
+1,dish_1565894910.png,1,G3.6 Flash,gemini-3.6-flash,67.9,68,537.0,585,5.974,,medium
+1,dish_1565894910.png,2,Opus,claude-opus-5-5,67.9,103,537.0,880,4.025,,medium
+1,dish_1565894910.png,2,G3.7 Flash,gemini-3.7-flash,67.9,67,537.0,585,30.461,,medium
+1,dish_1565894910.png,2,G3.6 Flash,gemini-3.6-flash,67.9,68,537.0,605,3.639,,medium
+1,dish_1565894910.png,3,Opus,claude-opus-5-5,67.9,83,537.0,703,3.436,,medium
+1,dish_1565894910.png,3,G3.7 Flash,gemini-3.7-flash,67.9,72,537.0,595,4.119,,medium
+1,dish_1565894910.png,3,G3.6 Flash,gemini-3.6-flash,67.9,74,537.0,640,4.126,,medium
+1,dish_1558114145.png,1,Opus,claude-opus-5-5,14.9,15,57.0,64,2.629,,medium
+1,dish_1558114145.png,1,G3.7 Flash,gemini-3.7-flash,14.9,13,57.0,55,11.733,,high
+1,dish_1558114145.png,1,G3.6 Flash,gemini-3.6-flash,14.9,14,57.0,60,4.292,,high
+1,dish_1558114145.png,2,Opus,claude-opus-5-5,14.9,15,57.0,64,2.145,,medium
+1,dish_1558114145.png,2,G3.7 Flash,gemini-3.7-flash,14.9,13,57.0,55,6.932,,high
+1,dish_1558114145.png,2,G3.6 Flash,gemini-3.6-flash,14.9,15,57.0,60,3.504,,high
+1,dish_1558114145.png,3,Opus,claude-opus-5-5,14.9,15,57.0,62,1.884,,medium
+1,dish_1558114145.png,3,G3.7 Flash,gemini-3.7-flash,14.9,13,57.0,55,41.497,,high
+1,dish_1558114145.png,3,G3.6 Flash,gemini-3.6-flash,14.9,15,57.0,64,2.592,,high
+1,dish_1559238993.png,1,Opus,claude-opus-5-5,15.1,7,62.0,34,2.904,,high
+1,dish_1559238993.png,1,G3.7 Flash,gemini-3.7-flash,15.1,8,62.0,39,5.127,,high
+1,dish_1559238993.png,1,G3.6 Flash,gemini-3.6-flash,15.1,9,62.0,41,3.539,,high
+1,dish_1559238993.png,2,Opus,claude-opus-5-5,15.1,6,62.0,34,3.041,,high
+1,dish_1559238993.png,2,G3.7 Flash,gemini-3.7-flash,15.1,8,62.0,40,36.749,,high
+1,dish_1559238993.png,2,G3.6 Flash,gemini-3.6-flash,15.1,10,62.0,49,1.879,,high
+1,dish_1559238993.png,3,Opus,claude-opus-5-5,15.1,7,62.0,37,3.166,,high
+1,dish_1559238993.png,3,G3.7 Flash,gemini-3.7-flash,15.1,7,62.0,36,16.893,,high
+1,dish_1559238993.png,3,G3.6 Flash,gemini-3.6-flash,15.1,6,62.0,29,8.12,,high

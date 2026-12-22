@@ -1,0 +1,365 @@
+spring:
+  application:
+    name: diabetes-calculator
+  # Weekly report mail (Gmail SMTP). User and app password only from environment variables of the Tomcat process.
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${REPORT_MAIL_USERNAME:}
+    password: ${REPORT_MAIL_PASSWORD:}
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true
+      mail.smtp.connectiontimeout: 20000
+      mail.smtp.timeout: 30000
+      mail.smtp.writetimeout: 30000
+  servlet:
+    multipart:
+      # meal photos (POST /meal/photo/estimate); phones send ~0.3 MB, raw camera files can be ~10 MB
+      max-file-size: 15MB
+      max-request-size: 16MB
+passNightscoutDbWriteRequests: false
+equipment:
+  # CGM sensor model; used in the Nightscout note "Zrestartowano sensor <model>"
+  sensor-name: Dexcom G6
+  # Manual bolus (U) shown in the app after adding an infusion set, to fill the needle
+  cannula-prime-bolus-units: 1.0
+# Hypo temporary target after an AndroidAPS Quick Wizard button (scheduler/HypoTempTargetScheduler, prod only).
+# AAPS stores the button as a "Carb Correction" whose notes are the button's name; within lookback of it, unless a
+# temporary target was set since, a "Temporary Target" is written to Nightscout and AAPS imports it (AAPS:
+# NSClient > synchronization > accept temp targets). Failures are reported once through Home Assistant.
+hypo-tt:
+  enabled: ${HYPO_TT_ENABLED:true}
+  # Quick Wizard button names, matched case-insensitively as a part of the notes
+  trigger-notes:
+    - tabletka z glukozą
+  # Same as the AAPS Hypo preset (report.aaps.temp-targets); 72-180 mg/dl, or AAPS ignores the target
+  target-mgdl: 160
+  duration-minutes: 120
+  reason: Hypo
+  lookback: PT10M
+  poll-interval: PT30S
+# Home Assistant notification when insulin is missing 5 min after a meal (scheduler/MealBolusReminder, AD-20).
+# Every added meal restarts the delay; foods in ignored-food-names (glucose tablets) need no bolus and are not
+# counted in the carb need (with AAPS Carb Correction and carbs eaten below 80 mg/dl).
+meal-bolus-reminder:
+  enabled: ${MEAL_BOLUS_REMINDER_ENABLED:true}
+  delay: PT5M
+  min-dose: 0.5
+  due-check-interval: PT5M # repeats only while a glucose rule blocks the dose (or Nightscout failed), AD-20
+  due-until: PT60M         # ... until this long after the newest meal
+  ignored-food-names:
+    - tabletka z glukozą
+# Check after a big meal (scheduler/MealFollowUp, bolus/MealFollowUpRule, AD-23): every interval from `from` to `until`
+# after the newest food of a meal of min-meal-carbs (foods less than meal-gap apart; a later small snack does not move
+# it), a Home Assistant notification with an extra dose when ALL hold: BG >= min-bg, risen >= min-rise15 in 15 min and
+# >= min-rise30 in 30 min, no reading < low-bg within no-low-within, the newest loop run expects eventualBG >=
+# min-eventual-bg and has insulinReq > 0, >= min-carbs-in-action g of carbs in action, no glucose safety rule. Dose =
+# min(calculator's dose, loop's insulinReq), sent from min-dose; one notification per meal. Every check is logged in
+# table meal_follow_up. Thresholds from a replay of 20 days (18.12.2026): 10 checks, 9 before a peak > 180, no hypo.
+# Snack signal from the watch (SnackSignalService, docs §8.5, AD-24): approximate carbs of a small unlogged snack.
+# Signals of the last window together may log at most max-grams (a misclick would make the loop give SMB for carbs
+# never eaten).
+snack-signal:
+  max-grams: 30
+  window: PT60M
+  # Bolus offered after a signal (GET /bolus/offer, AD-26): min(calculator's dose, the dose that keeps BG at about
+  # safe-bg when only eaten-share of the grams was eaten); not offered below min-dose. The weekly report proposes
+  # another eaten-share.
+  eaten-share: 0.5
+  safe-bg: 80
+  min-dose: 0.5
+
+meal-follow-up:
+  enabled: ${MEAL_FOLLOW_UP_ENABLED:true}
+  min-meal-carbs: 30
+  meal-gap: PT30M
+  from: PT60M
+  until: PT120M
+  interval: PT15M
+  min-bg: 140
+  min-rise15: 10
+  min-rise30: 20
+  low-bg: 70
+  no-low-within: PT3H
+  min-eventual-bg: 180
+  min-carbs-in-action: 10
+  min-dose: 1.0
+# WBT of a meal sent to AndroidAPS as extended carbs (equivalent.calculator.ExtendedCarbsPlanner, docs §8.2, AD-15).
+# AAPS Oref1 drains all COB through one rate (min_5m_carbimpact, ~20 g/h here when BG does not rise), so 100% WBT
+# sent 30 min after the meal kept COB high and the loop gave SMB for carbs that were not there (hypo 9-10.12.2026).
+# Since 2026-12-11: from 60 min after the first food, 2 h + 1 h/WBT (3-6 h), nothing below 1 WBT (the meal's foods
+# go to Nightscout as a note). Part of the WBT sent depends on the meal: factor (meal of 2 WBT with >= carb-ref g carbs,
+# Trio FPU default 50%) + per-wbt per WBT above 2 (fat/protein act more than linearly with size) + low-carb for a meal
+# without carbs (protein without carbs raises glucose more), limited to min-factor..max-factor. factor 0 = UAM only.
+# Set only here (no environment variables); the weekly report fits factor, per-wbt and low-carb to the meals of
+# 28 days and proposes changes to these keys (report.metrics.EcarbsModelFitter). A change needs a build and deploy.
+# Context-aware meal bolus as a balance (bolus.BolusCalculator, docs §8.2, AD-20).
+# Dose = carb need (carbs of the last DIA on the insulin curve) x fraction of the meal window + (BG - target)/ISF
+# + 30-min trend/ISF - (bolus IOB + basal IOB), with safety rules; "🧪 Sposób obliczenia" shows the terms; every dose
+# of an added meal is logged in table meal_bolus. The weekly report fits the fractions
+# (report.metrics.BolusCalibrationAnalyzer). enabled: false = no dose in the replies.
+meal-bolus:
+  enabled: true
+  fraction-breakfast: 0.9
+  fraction-lunch: 0.9
+  fraction-dinner: 0.9
+  fraction-late: 0.9
+  iob-weight: 1.0           # AD-20: all insulin on board comes off the balance; keep 1.0
+  trend-horizon-minutes: 30
+  trend-cap: 60
+  max-bg-age-minutes: 12
+  max-loop-age-minutes: 15
+  no-bolus-below: 80
+  predicted-low: 70
+  falling-below: 100
+  falling-factor: 0.7
+  cap-factor: 1.3
+  # A submission whose own carbs / IC exceed this (U) is rejected before it is saved or sent (typo guard, 21.12.2026;
+  # 20.12 a typo gave 4714 g of pizza = 742 IU). 0 = no limit.
+  max-meal-dose: 30
+  # AD-19 (replay 11-14.12.2026): correction and trend use the loop's 24 h average ISF (AAPS isfMgdlForCarbs, as its
+  # bolus wizard), not the newest Dynamic ISF, which falls 2-2.5x at high BG.
+  average-isf-for-correction: true
+  # Activity: steps of the last hour (phone Health Connect sensor in Home Assistant) lower the meal part; not with the
+  # Activity temp target (loop target >= activity-target-from). Stale sensor (> steps-max-age-minutes) = "brak: kroki".
+  activity-enabled: true
+  steps-entity: sensor.sm_g990b2_daily_steps
+  steps-max-age-minutes: 30
+  steps-low: 2000
+  steps-high: 4000
+  activity-factor-low: 0.9
+  activity-factor-high: 0.8
+  activity-target-from: 140
+
+# Nightscout access token (Admin Tools subject); env NIGHTSCOUT_ACCESS_TOKEN on the server.
+nightscout:
+  access-token: ${NIGHTSCOUT_ACCESS_TOKEN:}
+
+# Home Assistant REST API (read-only: Health Connect sensors). The long-lived token is env HA_TOKEN on the server.
+home-assistant:
+  # Id of the notification webhook (secret); env HA_NOTIFY_WEBHOOK_ID on the server.
+  notify-webhook-id: ${HA_NOTIFY_WEBHOOK_ID:}
+  url: ${HA_URL:http://192.168.1.40:8123}
+  token: ${HA_TOKEN:}
+  # Phone's Health Connect sensors (companion app); every night at 00:20 yesterday is copied into wearable_daily, only
+  # into empty fields (service.HomeAssistantWearableSync, AD-17).
+  health-prefix: sensor.sm_g990b2_
+  # Off since 2026-12-21: the phone app (Health Connect + Samsung Health SDK) sends everything; HA added almost nothing.
+  wearable-sync: false
+wbt-ecarbs:
+  factor: 0.4
+  per-wbt: 0.05
+  low-carb: 0.1
+  carb-ref: 30
+  min-factor: 0.3
+  max-factor: 0.6
+  start-delay: PT60M
+  min-wbt: 1.0
+  base-minutes: 120
+  minutes-per-wbt: 60
+  max-minutes: 360
+  # first day of these rules; extended carbs before it were 100% WBT (energy statistics use it)
+  since: 2026-12-11
+# Meal photo estimation (POST /meal/photo/estimate). Keys come only from environment variables of the Tomcat process.
+ai:
+  timeout-seconds: 45
+  # "Dodaj posiłek" with a food not in the DB asks the models below, stage 2 only when unsure (docs §8.16); HA waits for it
+  food-lookup-timeout-seconds: 12
+  max-carbs: 150
+  max-energy: 2000
+  min-image-short-side: 768
+  max-image-long-side: 1568
+  carbs-absolute-tolerance: 5
+  energy-absolute-tolerance: 50
+  green-max-percent: 15
+  yellow-max-percent: 30
+  # Every estimate is saved here for future benchmarks (images, prompt, CSV files; docs §8 "Benchmark data"). Empty = off.
+  capture-dir: ${AI_CAPTURE_DIR:}
+  anthropic-api-key: ${ANTHROPIC_API_KEY:}
+  gemini-api-key: ${GEMINI_API_KEY:}
+  # Two stages. Every enabled model without "escalation" gets the photo (stage 1). Only when they disagree on carbs
+  # (more than carbs-absolute-tolerance g and green-max-percent % apart), fewer than 2 of them answered or one of them
+  # reports low confidence, the enabled
+  # "escalation" models are asked too (stage 2); the answer is the mean of all models that answered.
+  # Switch a model on/off with AI_*_ENABLED and between the stages with AI_*_ESCALATION (environment of the Tomcat
+  # process, no rebuild needed). Default: G3.6 Flash + G3.5 Lite, then Sonnet + G3.7 Flash on disagreement
+  # (simulated on the 2026-12-03 benchmark: 9.2 g average carb error, about $0.0075 per photo with stage 2 for ~38%
+  # of photos; Opus + G3.7 Flash + G3.6 Flash for every photo: 8.9 g, $0.020).
+  # input/output-usd-per-mtok: list prices (as script/benchmark/prices.csv, checked 2026-12-03; Gemini 3.6-3.8 Flash
+  # double on 2027-01-01) for the cost shown with each estimate, in złoty at AiProperties.USD_TO_PLN.
+  models:
+    - provider: claude
+      model: claude-opus-5-5
+      label: Opus
+      effort: low
+      enabled: ${AI_OPUS_ENABLED:false}
+      input-usd-per-mtok: 4.00
+      output-usd-per-mtok: 20.00
+    - provider: claude
+      model: claude-sonnet-5-6
+      label: Sonnet
+      effort: low
+      enabled: ${AI_SONNET_ENABLED:true}
+      escalation: ${AI_SONNET_ESCALATION:true}
+      input-usd-per-mtok: 2.00
+      output-usd-per-mtok: 10.00
+    - provider: claude
+      model: claude-haiku-5-5
+      label: Haiku
+      effort: low
+      enabled: ${AI_HAIKU_ENABLED:false}
+      input-usd-per-mtok: 0.10
+      output-usd-per-mtok: 0.50
+    - provider: gemini
+      model: gemini-4-carbon
+      label: G4 Carbon
+      effort: low
+      enabled: ${AI_GEMINI_ENABLED:false}
+      input-usd-per-mtok: 4.00
+      output-usd-per-mtok: 20.00
+    - provider: gemini
+      model: gemini-3.8-flash
+      label: G3.8 Flash
+      effort: low
+      enabled: ${AI_GEMINI_38_FLASH_ENABLED:false}
+      input-usd-per-mtok: 0.75
+      output-usd-per-mtok: 3.75
+    - provider: gemini
+      model: gemini-3.7-flash
+      label: G3.7 Flash
+      effort: low
+      enabled: ${AI_GEMINI_37_FLASH_ENABLED:true}
+      escalation: ${AI_GEMINI_37_FLASH_ESCALATION:true}
+      input-usd-per-mtok: 0.75
+      output-usd-per-mtok: 3.75
+    - provider: gemini
+      model: gemini-3.6-flash
+      label: G3.6 Flash
+      effort: low
+      enabled: ${AI_GEMINI_36_FLASH_ENABLED:true}
+      input-usd-per-mtok: 0.75
+      output-usd-per-mtok: 3.75
+    - provider: gemini
+      model: gemini-3.5-flash-lite
+      label: G3.5 Lite
+      effort: low
+      enabled: ${AI_GEMINI_35_LITE_ENABLED:true}
+      input-usd-per-mtok: 0.30
+      output-usd-per-mtok: 2.50
+    - provider: gemini
+      model: gemini-3.1-flash-lite
+      label: G3.1 Lite
+      effort: low
+      enabled: ${AI_GEMINI_31_LITE_ENABLED:false}
+      input-usd-per-mtok: 0.25
+      output-usd-per-mtok: 1.50
+# Weekly glucose report (Sundays 18:00 Europe/Warsaw, scheduler/WeeklyReportScheduler). The Claude agent uses
+# ai.anthropic-api-key. GET /report/weekly/preview shows the statistics without AI and without mail.
+report:
+  enabled: ${REPORT_ENABLED:true}
+  # Monthly health report ("Przegląd zdrowia"), first Sunday of the month at 19:00
+  monthly-enabled: ${REPORT_MONTHLY_ENABLED:true}
+  monthly:
+    # The monthly agent writes all texts (tips, lessons, progress, cross-area links): more output than the weekly one.
+    # Thinking counts toward max-tokens; 32000 was cut off at xhigh (2026-12-06). Calls are streamed.
+    effort: ${REPORT_MONTHLY_EFFORT:high}   # A/B 2026-12-08: same content as xhigh, $1.39 vs $2.30
+    max-tokens: 64000
+    max-turns: 20
+    timeout-seconds: 900
+    # History the monthly agent reads: weekly reports of the last N weeks and N earlier monthly reports
+    weekly-history-weeks: 12
+    previous-monthly: 12
+  mail-to: ${REPORT_MAIL_TO:}
+  mail-from: ${REPORT_MAIL_FROM:}
+  zone: Europe/Warsaw
+  history-days: 90
+  model: ${REPORT_MODEL:claude-opus-5-5}
+  effort: ${REPORT_EFFORT:high}
+  max-turns: 15
+  max-tokens: 20000
+  timeout-seconds: 600
+  # Claude Opus 5.5 list prices in USD per million tokens (checked 2026-12-04)
+  input-usd-per-mtok: 4.00
+  output-usd-per-mtok: 20.00
+  cache-write-usd-per-mtok: 5.00
+  cache-read-usd-per-mtok: 0.20
+  patient:
+    birth-year: ${REPORT_PATIENT_BIRTH_YEAR:1992}
+    diagnosis-year: ${REPORT_PATIENT_DIAGNOSIS_YEAR:2017}
+    smoker: ${REPORT_PATIENT_SMOKER:false}
+    diabetes-type: typ 1
+    conditions: ${REPORT_PATIENT_CONDITIONS:nadciśnienie tętnicze,stłuszczenie wątroby}
+    # Height for BMI in the monthly report: hard-coded owner's height (no environment variable)
+    height-cm: 175
+    sex: mężczyzna
+    # Medicines and supplements are not here: the reports read them from the "Suplementy i leki" tile.
+  # Days of AndroidAPS loop results (Nightscout devicestatus: autosens ratio, Dynamic ISF) read for the report
+  loop-days: 28
+  # AndroidAPS version the loop runs; the report agent may read the AAPS source code of this tag
+  # (https://github.com/nightscout/AndroidAPS/tree/<version>) to check how a setting works.
+  aaps-version: 4.0.1
+  # AndroidAPS preferences Nightscout does not store, passed to the report agent with their meaning, unit and AAPS
+  # default (catalog: report.AapsSettings). Keys = AAPS 4.0.0 preference names (core/keys: DoubleKey, IntKey,
+  # BooleanKey, UnitDoubleKey) or the free-text keys at the top. Empty value = "nie podano" (the agent is told it is
+  # unknown). Insulin (name, DIA, peak, U100) is NOT set here: AAPS sends it with every Profile Switch.
+  aaps:
+    # --- free text ---
+    aps-plugin: "OpenAPS SMB"   # OpenAPS SMB / OpenAPS AutoISF / AMA
+    sensitivity-plugin: Sensitivity Oref1
+    pump: Accu-Chek Combo   # sterownik, jeśli ważny
+    bg-source: "xDrip+ with Dexcom G6"
+    bg-smoothing: "brak"   # brak / wykładnicze / UKF
+    temp-targets: "Eating Soon 90 mg/dl 45 min; Activity 160 mg/dl 150 min; Hypo 160 mg/dl 120 min"
+    # keep in sync with wbt-ecarbs above
+    wbt-ecarbs: "od 11.12.2026: część WBT zależna od posiłku (wbt-ecarbs.factor dla 2 WBT z co najmniej 30 g węglowodanów, + per-wbt na każde WBT ponad 2, + low-carb dla posiłku bez węglowodanów, 30-70%; notatka wpisu kończy się linią „〰 eCarbs N% z X WBT”), wpis startuje 60 min po pierwszym produkcie posiłku, trwa 2 h + 1 h na WBT (3-6 h), poniżej 1 WBT nic (tylko notatka); do 10.12.2026: 100% WBT (1 WBT = 10 g), start 30 min po posiłku, 30 min + 1 h na WBT (maks. 6 h; do 3.12 bez limitu i o 1 h dłużej). Ręczny bolus kalkulatora pokrywa tylko węglowodany (WW), WBT pokrywa pętla przez SMB."
+    # keep in sync with meal-bolus above
+    meal-bolus: "od 15.12.2026 kalkulator podaje dawkę jako bilans (AD-20): zapotrzebowanie z węglowodanów z ostatnich 7 h (wpisy w Nightscout, bez leczenia hipo i eCarbs, malejące według krzywej insuliny Fiasp 55 min / 7 h) × część dla pory dnia (meal-bolus.fraction-*, 0.9) × ruch + (BG − cel) / ISF (średni ISF z 24 h) + trend z 15 min rzutowany na 30 min / ISF − (IOB z bolusów i SMB na tej samej krzywej + IOB bazy z pętli, nie mniej niż 0); 0 U poniżej 80 mg/dl lub przy prognozie < 70, × 0.7 poniżej 100 i spada; bez profilu brak dawki. 11-14.12.2026: dawka dla posiłków od ostatniego ręcznego bolusa − wolne IOB (IOB − COB / IC) − SMB. Wcześniej zawsze węglowodany / ICR. Od 21.12.2026 posiłek, którego własne węglowodany / IC przekraczają 30 IU, jest odrzucany (ochrona przed literówką w ilości). Pacjent może podać inną dawkę."
+    # --- limits ---
+    ApsMaxBasal: 6                      # U/h
+    ApsSmbMaxIob: 30                    # U
+    ApsMaxDailyMultiplier: "3"
+    ApsMaxCurrentBasalMultiplier: "4"
+    SafetyMaxBolus: "30 U"
+    SafetyMaxCarbs: "250 g"
+    # --- sensitivity ---
+    ApsUseDynamicSensitivity: true
+    ApsDynIsfAdjustmentFactor: 90      # %
+    ApsDynIsfAdjustSensitivity: true
+    ApsUseAutosens: "true"   # true/false
+    AutosensMin: 0.7
+    AutosensMax: 1.5
+    ApsSensitivityRaisesTarget: true
+    ApsResistanceLowersTarget: true
+    # --- SMB / UAM ---
+    ApsUseSmb: true
+    ApsUseSmbAlways: true
+    ApsUseSmbWithCob: "true"   # true/false
+    ApsUseSmbWithLowTt: "true"   # true/false
+    ApsUseSmbAfterCarbs: "true"   # true/false
+    ApsUseSmbWithHighTt: false
+    ApsUseUam: true
+    ApsMaxSmbFrequency: 3               # min
+    ApsMaxMinutesOfBasalToLimitSmb: 60  # min; 30 until 21.12.2026
+    ApsUamMaxMinutesOfBasalToLimitSmb: 60  # min; 30 until 21.12.2026
+    ApsLgsThreshold: 65                 # mg/dl; 75 until 21.12.2026
+    # --- carbs ---
+    ApsSmbMin5MinCarbsImpact: 8.0       # mg/dl per 5 min
+    AbsorptionMaxTime: 6.0              # h
+    AbsorptionCutOff: "6"
+    ApsAlwaysUseShortDeltas: "false"   # true/false
+
+
+
+
+# The app's own log file next to Tomcat's logs. Tomcat's console.log is overwritten on every Tomcat start (12.12.2026
+# a restart erased the logs needed to check the missed-bolus reminder), so this file rolls daily and keeps 30 days.
+logging:
+  file:
+    name: ${catalina.base:build}/logs/diabetes-calculator.log
+  logback:
+    rollingpolicy:
+      file-name-pattern: ${catalina.base:build}/logs/diabetes-calculator.%d{yyyy-MM-dd}.%i.log
+      max-file-size: 50MB
+      max-history: 30
+      total-size-cap: 1GB

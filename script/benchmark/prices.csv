@@ -1,0 +1,11 @@
+model,input_usd_per_mtok,output_usd_per_mtok,note
+claude-opus-5-5,4.00,20.00,Anthropic list price (checked 2026-12-03)
+claude-sonnet-5-5,2.00,10.00,Anthropic list price (checked 2026-12-03)
+claude-sonnet-5-6,2.00,10.00,Anthropic list price (same as Sonnet 5.5; checked 2026-12-22)
+claude-haiku-5-5,0.10,0.50,Anthropic list price up to 100K input tokens (checked 2026-12-03)
+gemini-4-carbon,4.00,20.00,Google AI Studio paid tier (checked 2026-12-03)
+gemini-3.8-flash,0.75,3.75,introductory price until 2026-12-31; 1.50 / 7.50 from 2027-01-01
+gemini-3.7-flash,0.75,3.75,introductory price until 2026-12-31; 1.50 / 7.50 from 2027-01-01
+gemini-3.6-flash,0.75,3.75,introductory price until 2026-12-31; 1.50 / 7.50 from 2027-01-01
+gemini-3.5-flash-lite,0.30,2.50,Google AI Studio paid tier (checked 2026-12-03)
+gemini-3.1-flash-lite,0.25,1.50,Google AI Studio paid tier (checked 2026-12-03)
