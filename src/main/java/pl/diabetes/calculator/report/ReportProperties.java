@@ -45,6 +45,8 @@ public class ReportProperties {
     private double cacheWriteUsdPerMtok = 5.00;
     private double cacheReadUsdPerMtok = 0.20;
 
+    /** Public repository of this calculator; the monthly agent may read its code. Empty = not offered. */
+    private String calculatorSourceUrl = "https://github.com/Piotrek9945/diabetes-calculator";
     /** AndroidAPS version of the loop; the agent may read the AAPS source code of this tag on GitHub. */
     private String aapsVersion = "4.0.0";
     /** GitHub "latest release" of AndroidAPS, checked by the weekly report; empty = no check. */

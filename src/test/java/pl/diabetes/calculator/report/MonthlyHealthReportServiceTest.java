@@ -366,4 +366,28 @@ class MonthlyHealthReportServiceTest {
                                .containsEntry("jednostka", "%");
         assertThat(labs.get(1)).containsEntry("wynik", "brak wyniku");
     }
+
+    @Test
+    void agentMayReadTheCalculatorSourceCode() throws Exception {
+        HealthData data = loader.load(NOVEMBER, null);
+
+        String message = service.firstMessage(data, pl.diabetes.calculator.report.health.HealthAnalyzer.analyze(data));
+
+        assertThat(MonthlyHealthReportService.DEFINITION.web()).isTrue();
+        assertThat(message).contains("https://github.com/Piotrek9945/diabetes-calculator")
+                           .contains("https://raw.githubusercontent.com/Piotrek9945/diabetes-calculator/master/"
+                                     + "src/main/java/pl/diabetes/calculator/bolus/BolusCalculator.java");
+    }
+
+    @Test
+    void everyLinkedCalculatorFileExists() {
+        assertThat(CalculatorSources.FILES).isNotEmpty()
+                                           .allSatisfy(file -> assertThat(java.nio.file.Path.of(file)).exists());
+    }
+
+    @Test
+    void noCalculatorLinksWhenTheRepositoryIsNotSet() {
+        assertThat(CalculatorSources.describe("")).isNull();
+    }
 }
+

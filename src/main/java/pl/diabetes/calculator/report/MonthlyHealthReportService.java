@@ -47,7 +47,7 @@ public class MonthlyHealthReportService {
     public static final AgentLoop.Definition<HealthAnalysis> DEFINITION = new AgentLoop.Definition<>(
             HealthReportPrompt.SYSTEM, HealthAnalysis.SCHEMA, HealthAnalysis.class, HealthReportTools.SPECS,
             new AgentLoop.FollowUp("nutrition", HealthReportPrompt.NUTRITION_REQUEST,
-                                   HealthAnalysis.NUTRITION_SCHEMA));
+                                   HealthAnalysis.NUTRITION_SCHEMA), true);
     private static final String[] MONTHS = {"styczeń", "luty", "marzec", "kwiecień", "maj", "czerwiec", "lipiec",
             "sierpień", "wrzesień", "październik", "listopad", "grudzień"};
 
@@ -268,6 +268,10 @@ public class MonthlyHealthReportService {
         // the AndroidAPS automations that are on now, from the "Automatyzacje" tile
         therapy.put("automatyzacje", PatientAutomations.describe(automationRepository == null ? List.of()
                 : automationRepository.findAllByOrderBySinceDesc()));
+        Map<String, Object> code = CalculatorSources.describe(properties.getCalculatorSourceUrl());
+        if (code != null) {
+            therapy.put("kodKalkulatora", code);
+        }
         Map<String, Object> context = new LinkedHashMap<>();
         context.put("raportyTygodnioweWOkresie", data.weeklyInPeriod()
                                                      .size());

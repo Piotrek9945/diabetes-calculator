@@ -1013,6 +1013,11 @@ part when it fails.
   - `get_notes(days)`: the user notes of the period (or `days` back, up to the 90 days loaded).
   - `get_wellbeing(weeks)`: the wellbeing check-ins of the last 4 / 12 / 26 weeks up to the period end, labels
     instead of codes, newest first (§8.15).
+  Besides them the agent has the server tools web search (3 uses) and web fetch (4 uses) with the weekly agent's
+  domains, to read the calculator's own source code: `<terapia>.kodKalkulatora` (`CalculatorSources`) holds the public
+  repository (`report.calculator-source-url`, `master`; empty = not offered) and raw links to the bolus, follow-up
+  and WW/WBT classes, `application.yml` and §8, since web fetch opens only addresses present in the conversation. The
+  agent therefore sees what is pushed to GitHub, which may differ from the deployed version.
   The first message (stored in `monthly_health_report.first_message`) holds the data in XML tags – `<pacjent>`
   (sex, the medicines taken now from the "Suplementy i leki" tile), `<terapia>` (AAPS version, profile with insulin and DIA, the filled-in
   `report.aaps` values, `automatyzacje` from the "Automatyzacje" tile; context only, the monthly report does not change pump settings), `<kontekst>` (report and
