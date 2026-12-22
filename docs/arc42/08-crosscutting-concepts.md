@@ -822,13 +822,13 @@ states its direction, size, number of samples and confidence, and the user decid
   default), `max-tokens` 20000, own tool loop of at most `max-turns` = 15 calls. The first message (stored in
   `weekly_report.first_message`) starts with the daily profile chart (PNG), then the data in XML tags: `<pacjent>` (with the medicines and supplements taken now from the "Suplementy i leki"
   tile),
-  `<aaps>` (version, source links, the described `report.aaps`, `automatyzacje` from the "Automatyzacje" tile), `<poprzedni_raport>` (the last sent report's actions,
+  `<aaps>` (version, source links, the described `report.aaps`, `automatyzacje` from the "Automatyzacje" tile), `<kalkulator>` (the calculator's public repository and raw links, `CalculatorSources`, as in §8.13), `<poprzedni_raport>` (the last sent report's actions,
   progress and settings hints), `<odpowiedzi>` (its questions with the answers), `<juz_mowilem>` (diet and lifestyle
   tips of the last 2 reports), `<raport_miesieczny>` (§8.13: summary, actions, lesson titles, doctor topics),
   `<samopoczucie>` (the wellbeing check-in, §8.15) and
   `<podsumowanie>` (the summary JSON), and ends with the task. Besides its own tools the agent has the server tools
   web search (3 uses) and web fetch (4 uses), limited to github.com, raw.githubusercontent.com and
-  androidaps.readthedocs.io, to read the AndroidAPS source when a setting is unclear. 13 tools (`ReportTools`, not `strict`: 13 strict tools next to the output schema exceed the API's
+  androidaps.readthedocs.io, to read the AndroidAPS source when a setting is unclear or the calculator's code when a conclusion depends on how it computes. 13 tools (`ReportTools`, not `strict`: 13 strict tools next to the output schema exceed the API's
   compiled grammar limit, 400 "compiled grammar is too large"; bad input falls back to defaults or `is_error`) return details
   from the same data: day details, hourly pattern, meal outcomes, food impact, timing, factors, glucose events with
   3 h context, settings signals, loop state, watch data per day with the day's glucose, risk, notes, previous reports

@@ -198,6 +198,19 @@ class WeeklyReportServiceTest {
     }
 
     @Test
+    void firstMessageLinksTheCalculatorSourceCode() throws Exception {
+        ReportAnalysis analysis = new ReportAnalyzer(properties).analyze(fixture.build());
+
+        assertThat(service.firstMessage(analysis, List.of(), List.of()))
+                .contains("<kalkulator>")
+                .contains("https://raw.githubusercontent.com/Piotrek9945/diabetes-calculator/master/"
+                          + "src/main/java/pl/diabetes/calculator/bolus/BolusCalculator.java");
+
+        properties.setCalculatorSourceUrl("");
+        assertThat(service.firstMessage(analysis, List.of(), List.of())).doesNotContain("<kalkulator>");
+    }
+
+    @Test
     void firstMessagePairsPreviousQuestionsWithAnswers() throws Exception {
         WeeklyReport previous = new WeeklyReport();
         previous.setStatus(WeeklyReport.Status.SENT);

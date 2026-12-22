@@ -323,6 +323,7 @@ ma ok. 31 tys. znaków.
    automatyzacje AAPS włączone teraz z kafelka „Automatyzacje” (`PatientAutomations`: nazwa – reguła, od kiedy;
    nic nie wpisano = „brak wpisanych…”, co nie znaczy, że ich nie ma). AAPS nie wysyła automatyzacji do Nightscout,
    więc wpisuje je użytkownik. Raport miesięczny podaje je w `<terapia>`, w polu `automatyzacje`.
+   Po nim `<kalkulator>`: publiczne repozytorium kalkulatora i linki raw do plików z regułami bolusa i WW/WBT   (`CalculatorSources`); raport miesięczny dostaje to samo w `<terapia>.kodKalkulatora`.
 3. `<poprzedni_raport>`: rejestr działań ostatniego raportu `SENT` (data, `actions`, `progress`,
    `settingsRecommendations`).
 4. `<odpowiedzi>`: pytania ostatniego raportu z odpowiedziami.

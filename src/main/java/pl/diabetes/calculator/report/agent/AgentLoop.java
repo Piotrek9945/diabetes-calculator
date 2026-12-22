@@ -51,7 +51,8 @@ public class AgentLoop<T> {
     private static final String FALLBACK_BETA = "server-side-fallback-2026-07-01";
     /**
      * Sites the server-side web tools may open: the AndroidAPS source code and its documentation, so the agent can
-     * check how a setting works in the AAPS version the user runs.
+     * check how a setting works in the AAPS version the user runs; also the calculator's own public repository
+     * ({@code CalculatorSources}).
      */
     static final List<String> WEB_DOMAINS = List.of("github.com", "raw.githubusercontent.com",
                                                      "androidaps.readthedocs.io");

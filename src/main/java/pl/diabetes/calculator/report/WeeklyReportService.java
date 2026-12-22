@@ -267,6 +267,10 @@ public class WeeklyReportService {
         aaps.put("automatyzacje", PatientAutomations.describe(automationRepository == null ? List.of()
                 : automationRepository.findAllByOrderBySinceDesc()));
         tag(sb, "aaps", mapper.writeValueAsString(aaps));
+        Map<String, Object> code = CalculatorSources.describe(properties.getCalculatorSourceUrl());
+        if (code != null) {
+            tag(sb, "kalkulator", mapper.writeValueAsString(code));
+        }
         WeeklyReport last = previous.stream()
                                     .filter(r -> r.getStatus() == WeeklyReport.Status.SENT
                                             && r.getAnalysisJson() != null)
